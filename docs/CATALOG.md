@@ -43,3 +43,37 @@
 | 双儿、虚竹、风清扬 | 郭襄 | 按私教、教学、深度复盘区分来源；需星球帖时交给郭襄 |
 
 备选目录按名字第一段归入对应正式岗位。一次只启用同岗位的一个版本；旧版本未自动废弃，也未同步主版本修复。
+
+## 下载包名称对照
+
+GitHub 附件使用英文文件名，避免平台改写中文名称；压缩包内部保留中文岗位目录。
+
+| 岗位 | Release 附件 |
+|---|---|
+| 张三丰-战略决策官 | `01-zhang-sanfeng-strategy.zip` |
+| 张无忌-内容创作总控官 | `02-zhang-wuji-content-director.zip` |
+| 扫地僧-方法论总控官 | `03-saodi-seng-methodology.zip` |
+| 王语嫣-陪跑诊断总顾问 | `04-wang-yuyan-diagnosis.zip` |
+| 令狐冲-短视频全链路操盘官 | `05-linghu-chong-short-video.zip` |
+| 郭襄-知识星球发帖官 | `06-guo-xiang-knowledge-posts.zip` |
+| 阿朱-朋友圈文案师 | `07-azhu-moments.zip` |
+| 陈近南-GEO内容官 | `08-chen-jinnan-geo.zip` |
+| 韦小宝-每日热点选题侦察官 | `09-wei-xiaobao-trends.zip` |
+| 黄蓉-公众号文章制作官 | `10-huang-rong-articles.zip` |
+| 小龙女-视频剪辑师 | `11-xiaolongnv-video.zip` |
+| 杨过-访谈视频剪辑师 | `12-yang-guo-interview.zip` |
+| 双儿-私教会谈复盘官 | `13-shuang-er-coaching-recap.zip` |
+| 胡青牛-定位诊断官 | `14-hu-qingniu-positioning.zip` |
+| 萧峰-爆款短视频内容策略官 | `15-xiao-feng-content-strategy.zip` |
+| 虚竹-教学SOP整理官 | `16-xuzhu-teaching-sop.zip` |
+| 郭靖-产品阶梯教练 | `17-guo-jing-products.zip` |
+| 风清扬-深度复盘主编 | `18-feng-qingyang-recap.zip` |
+| 令狐冲-备选01-小满·短视频文案 | `19-linghu-chong-legacy01.zip` |
+| 令狐冲-备选02-小砚-短视频总编 | `20-linghu-chong-legacy02.zip` |
+| 令狐冲-备选03-阿深-短视频编导 | `21-linghu-chong-legacy03.zip` |
+| 小龙女-备选01-小映-口播视频剪辑与发布文案 | `22-xiaolongnv-legacy01.zip` |
+| 阿朱-备选01-小圈-写朋友圈 | `23-azhu-legacy01.zip` |
+| 阿朱-备选02-小墨-朋友圈文案官 | `24-azhu-legacy02.zip` |
+| 阿朱-备选03-小真-朋友圈文案师旧版 | `25-azhu-legacy03.zip` |
+| 风清扬-备选01-万米-深度复盘官 | `26-feng-qingyang-legacy01.zip` |
+| 风清扬-备选02-观澜-峰会复盘主编 | `27-feng-qingyang-legacy02.zip` |

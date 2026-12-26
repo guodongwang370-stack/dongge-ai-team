@@ -312,9 +312,9 @@
   "archive/05-同岗旧版备选（不计入18人）/风清扬-备选02-观澜-峰会复盘主编/先读我.md": "83423f161caa11f89ce5eb3ffa32643e3049a051b5b638d1b6af92675b358452",
   "archive/05-同岗旧版备选（不计入18人）/风清扬-备选02-观澜-峰会复盘主编/写峰会复盘·观澜-任务卡.md": "bb82da8f44c2dd05d9a3d3ed1558f83c69f6887f00ec0533b64a93cb31cf5e35",
   "archive/05-同岗旧版备选（不计入18人）/风清扬-备选02-观澜-峰会复盘主编/观澜·峰会复盘主编-SKILL.md": "1a7af3420496ede67e1b32fd2a89cf43d370c6edab23e3fed720f14995266042",
-  "catalog.json": "04f492f54fe45fb5128b01427cb5b428946a1122567cf947d73273642b127435",
+  "catalog.json": "5786e60491eaf7e951c778479720e107512ecdfac92bb8e65fd59eb310046765",
   "docs/AUDIT.md": "4e3560f24d2378bc982fc8b5c4359814f55d3120aef0e7b2e23ae475ba4cab45",
-  "docs/CATALOG.md": "5050b7d9afa22ceedcf41bda8ed2dee8a5f0459820143845c2f72ff31bb5e7f9",
+  "docs/CATALOG.md": "8b809909f21cc31334bc59fc3ca1905c0c085c7fbbce4c5c905adec7b4da6c40",
   "docs/PUBLIC-EDITION.md": "60844ce1ac0cb9a02ee1410d4d6a485a90141b93d6b3615c79a632cd2c226b7d",
   "docs/QUICKSTART.md": "ef8042aa438a24891489fac8c03ea18a47f0ad3bf9e02caea53ba263010c811e",
   "docs/publication-changes.json": "f7c36286deab794f5cbc7dad315048606c330fd3e3ebf4715cd2e2dea288dc9e",
@@ -938,5 +938,5 @@
   "employees/04-教学陪跑中心/风清扬-深度复盘主编/references/知识星球发帖SOP原文.md": "8e9c244fdbda48c640b703e461ab7e2a0403ebdd0feaf093fb2408b884edabfb",
   "employees/04-教学陪跑中心/风清扬-深度复盘主编/scripts/dongge_column.py": "aa093251b3106abb25b4281977af8bafe8c6c7edcf63d2fc36250153c4ae0df3",
   "employees/04-教学陪跑中心/风清扬-深度复盘主编/星野·复盘主编-SKILL.md": "9ce8eafbf7d0834d6d62ee31e55136849865a0e9a21d5822271e7289dadd7855",
-  "scripts/release.py": "c9247468145238e7a4e87ce10e99d1d72a369bc580f498ef4a4ae1ee13f9432b"
+  "scripts/release.py": "75fffe4ee3bbd7e4519f0f0c8761dae57ef489d735d869da40baa9e6dd777f7d"
 }

@@ -16,7 +16,8 @@
     "omitted": [],
     "risk": "需注意",
     "description": "把模糊战略问题转成决策，组织七位顾问审议。",
-    "type": "系统级"
+    "type": "系统级",
+    "download_filename": "01-zhang-sanfeng-strategy.zip"
   },
   {
     "name": "张无忌-内容创作总控官",
@@ -85,7 +86,8 @@
     ],
     "risk": "需注意",
     "description": "统筹平台、人群、选题、正文、标题、排版与复盘。",
-    "type": "路由型"
+    "type": "路由型",
+    "download_filename": "02-zhang-wuji-content-director.zip"
   },
   {
     "name": "扫地僧-方法论总控官",
@@ -127,7 +129,8 @@
     ],
     "risk": "需注意",
     "description": "统一方法论、事实口径与交付验收标准。",
-    "type": "系统级"
+    "type": "系统级",
+    "download_filename": "03-saodi-seng-methodology.zip"
   },
   {
     "name": "王语嫣-陪跑诊断总顾问",
@@ -149,7 +152,8 @@
     "omitted": [],
     "risk": "需注意",
     "description": "统看定位、产品、内容三份底稿，判断先修哪一环。",
-    "type": "路由型"
+    "type": "路由型",
+    "download_filename": "04-wang-yuyan-diagnosis.zip"
   },
   {
     "name": "令狐冲-短视频全链路操盘官",
@@ -251,7 +255,8 @@
     ],
     "risk": "需注意",
     "description": "完成短视频定位、选题、标题、口播与内容配比。",
-    "type": "流水线型"
+    "type": "流水线型",
+    "download_filename": "05-linghu-chong-short-video.zip"
   },
   {
     "name": "郭襄-知识星球发帖官",
@@ -280,7 +285,8 @@
     ],
     "risk": "需注意",
     "description": "将长文与复盘整理成知识星球发布草稿。",
-    "type": "专项型"
+    "type": "专项型",
+    "download_filename": "06-guo-xiang-knowledge-posts.zip"
   },
   {
     "name": "阿朱-朋友圈文案师",
@@ -330,7 +336,8 @@
     ],
     "risk": "需注意",
     "description": "从真实素材筛选选题，撰写朋友圈文案。",
-    "type": "流水线型"
+    "type": "流水线型",
+    "download_filename": "07-azhu-moments.zip"
   },
   {
     "name": "陈近南-GEO内容官",
@@ -352,7 +359,8 @@
     "omitted": [],
     "risk": "需注意",
     "description": "整理 GEO 问题清单，撰写便于 AI 引用的文章。",
-    "type": "专项型"
+    "type": "专项型",
+    "download_filename": "08-chen-jinnan-geo.zip"
   },
   {
     "name": "韦小宝-每日热点选题侦察官",
@@ -385,7 +393,8 @@
     "omitted": [],
     "risk": "需注意",
     "description": "搜索近期 AI 热点，提供候选选题与来源。",
-    "type": "专项型"
+    "type": "专项型",
+    "download_filename": "09-wei-xiaobao-trends.zip"
   },
   {
     "name": "黄蓉-公众号文章制作官",
@@ -440,7 +449,8 @@
     ],
     "risk": "需注意",
     "description": "制作公众号文章、排版与草稿箱交付。",
-    "type": "流水线型"
+    "type": "流水线型",
+    "download_filename": "10-huang-rong-articles.zip"
   },
   {
     "name": "小龙女-视频剪辑师",
@@ -483,7 +493,8 @@
     ],
     "risk": "需注意",
     "description": "口播剪辑、字幕、图解动效与封面制作。",
-    "type": "流水线型"
+    "type": "流水线型",
+    "download_filename": "11-xiaolongnv-video.zip"
   },
   {
     "name": "杨过-访谈视频剪辑师",
@@ -558,7 +569,8 @@
     ],
     "risk": "需注意",
     "description": "多嘉宾访谈精剪与包装。",
-    "type": "流水线型"
+    "type": "流水线型",
+    "download_filename": "12-yang-guo-interview.zip"
   },
   {
     "name": "双儿-私教会谈复盘官",
@@ -589,7 +601,8 @@
     ],
     "risk": "需注意",
     "description": "将私教会谈整理成纪要、复盘与行动清单。",
-    "type": "流水线型"
+    "type": "流水线型",
+    "download_filename": "13-shuang-er-coaching-recap.zip"
   },
   {
     "name": "胡青牛-定位诊断官",
@@ -610,7 +623,8 @@
     "omitted": [],
     "risk": "需注意",
     "description": "诊断定位与目标客户底稿，给出收窄动作。",
-    "type": "专项型"
+    "type": "专项型",
+    "download_filename": "14-hu-qingniu-positioning.zip"
   },
   {
     "name": "萧峰-爆款短视频内容策略官",
@@ -631,7 +645,8 @@
     "omitted": [],
     "risk": "需注意",
     "description": "诊断短视频选题、结构、钩子与内容策略。",
-    "type": "专项型"
+    "type": "专项型",
+    "download_filename": "15-xiao-feng-content-strategy.zip"
   },
   {
     "name": "虚竹-教学SOP整理官",
@@ -658,7 +673,8 @@
     ],
     "risk": "需注意",
     "description": "把课堂记录整理为可照做的教学 SOP。",
-    "type": "流水线型"
+    "type": "流水线型",
+    "download_filename": "16-xuzhu-teaching-sop.zip"
   },
   {
     "name": "郭靖-产品阶梯教练",
@@ -678,7 +694,8 @@
     "omitted": [],
     "risk": "需注意",
     "description": "诊断产品阶梯、利润与成交路径。",
-    "type": "专项型"
+    "type": "专项型",
+    "download_filename": "17-guo-jing-products.zip"
   },
   {
     "name": "风清扬-深度复盘主编",
@@ -715,7 +732,8 @@
     ],
     "risk": "需注意",
     "description": "把长素材组织成深度复盘与系列内容。",
-    "type": "流水线型"
+    "type": "流水线型",
+    "download_filename": "18-feng-qingyang-recap.zip"
   },
   {
     "name": "令狐冲-备选01-小满·短视频文案",
@@ -745,7 +763,8 @@
     ],
     "risk": "需注意",
     "description": "完成短视频定位、选题、标题、口播与内容配比。",
-    "type": "流水线型"
+    "type": "流水线型",
+    "download_filename": "19-linghu-chong-legacy01.zip"
   },
   {
     "name": "令狐冲-备选02-小砚-短视频总编",
@@ -788,7 +807,8 @@
     ],
     "risk": "需注意",
     "description": "完成短视频定位、选题、标题、口播与内容配比。",
-    "type": "流水线型"
+    "type": "流水线型",
+    "download_filename": "20-linghu-chong-legacy02.zip"
   },
   {
     "name": "令狐冲-备选03-阿深-短视频编导",
@@ -820,7 +840,8 @@
     ],
     "risk": "需注意",
     "description": "完成短视频定位、选题、标题、口播与内容配比。",
-    "type": "流水线型"
+    "type": "流水线型",
+    "download_filename": "21-linghu-chong-legacy03.zip"
   },
   {
     "name": "小龙女-备选01-小映-口播视频剪辑与发布文案",
@@ -864,7 +885,8 @@
     ],
     "risk": "需注意",
     "description": "口播剪辑、字幕、图解动效与封面制作。",
-    "type": "流水线型"
+    "type": "流水线型",
+    "download_filename": "22-xiaolongnv-legacy01.zip"
   },
   {
     "name": "阿朱-备选01-小圈-写朋友圈",
@@ -907,7 +929,8 @@
     ],
     "risk": "需注意",
     "description": "从真实素材筛选选题，撰写朋友圈文案。",
-    "type": "流水线型"
+    "type": "流水线型",
+    "download_filename": "23-azhu-legacy01.zip"
   },
   {
     "name": "阿朱-备选02-小墨-朋友圈文案官",
@@ -933,7 +956,8 @@
     ],
     "risk": "需注意",
     "description": "从真实素材筛选选题，撰写朋友圈文案。",
-    "type": "流水线型"
+    "type": "流水线型",
+    "download_filename": "24-azhu-legacy02.zip"
   },
   {
     "name": "阿朱-备选03-小真-朋友圈文案师旧版",
@@ -971,7 +995,8 @@
     ],
     "risk": "需注意",
     "description": "从真实素材筛选选题，撰写朋友圈文案。",
-    "type": "流水线型"
+    "type": "流水线型",
+    "download_filename": "25-azhu-legacy03.zip"
   },
   {
     "name": "风清扬-备选01-万米-深度复盘官",
@@ -1003,7 +1028,8 @@
     ],
     "risk": "需注意",
     "description": "把长素材组织成深度复盘与系列内容。",
-    "type": "流水线型"
+    "type": "流水线型",
+    "download_filename": "26-feng-qingyang-legacy01.zip"
   },
   {
     "name": "风清扬-备选02-观澜-峰会复盘主编",
@@ -1044,6 +1070,7 @@
     ],
     "risk": "需注意",
     "description": "把长素材组织成深度复盘与系列内容。",
-    "type": "流水线型"
+    "type": "流水线型",
+    "download_filename": "27-feng-qingyang-legacy02.zip"
   }
 ]

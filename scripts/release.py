@@ -45,7 +45,7 @@ def package(output):
     for index, r in enumerate(catalog, 1):
         base = ROOT/r['path']
         selection = sorted(p for p in base.rglob('*') if p.is_file())
-        plans.append((f'{index:02d}-{r["name"]}.zip', selection+common, r['path']))
+        plans.append((r['download_filename'], selection+common, r['path']))
     targets = [output/name for name, _, _ in plans] + [output/'SHA256SUMS.txt']
     assert not any(p.exists() for p in targets), 'Refusing to overwrite release assets'
     output.mkdir(parents=True, exist_ok=True)
