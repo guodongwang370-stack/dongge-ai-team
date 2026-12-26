@@ -1,0 +1,29 @@
+from pathlib import Path
+from datetime import datetime,timedelta
+import re
+from zoneinfo import ZoneInfo
+ROOT=Path(__file__).resolve().parents[2]
+def slots(start=1, count=20):
+ return '\n\n---\n\n'.join(f'### 第{i:02d}条\n\n' for i in range(start,start+count))+'\n'
+def prepare(root=ROOT, today=None):
+ today=today or datetime.now(ZoneInfo('Asia/Shanghai')).date()
+ base=root/'02 风格样本库'
+ for kind in ['本人佳作','对标参考']:
+  folder=base/kind;folder.mkdir(parents=True,exist_ok=True)
+  for date in [today,today+timedelta(days=1)]:
+   p=folder/f'{date} {kind}.md'
+   if not p.exists():
+    p.write_text(f'# {date} {kind}\n\n在每个编号下面粘贴一条朋友圈正文，分隔线已备好；空位不用填。预留20条，填满后下次巡查再补20个空位，不限总数。\n\n## 正文\n\n'+slots())
+   else:
+    text=p.read_text()
+    if '## 正文' in text and not text.split('## 正文',1)[1].strip():
+     p.write_text(f'# {date} {kind}\n\n在每个编号下面粘贴一条朋友圈正文，分隔线已备好；空位不用填。预留20条，填满后下次巡查再补20个空位，不限总数。\n\n## 正文\n\n'+slots())
+    elif '### 第' in text:
+     blocks=re.findall(r'^### 第(\d+)条\s*\n(.*?)(?=^### 第\d+条|\Z)',text,re.M|re.S)
+     if blocks and all(re.sub(r'^---\s*$','',body,flags=re.M).strip() for _,body in blocks):
+      p.write_text(text.rstrip()+'\n\n---\n\n'+slots(max(int(i) for i,_ in blocks)+1))
+
+  rows=[f'# {kind} · 日期导航','',f'**[[主人朋友圈/02 风格样本库/{kind}/{today} {kind}.md|今天 {today} · 直接填写正文]]**','']
+  for p in sorted(folder.glob('????-??-?? *.md'),reverse=True):rows.append(f'- [[主人朋友圈/02 风格样本库/{kind}/{p.name}|{p.name[:-3]}]]')
+  (folder/'00 日期导航.md').write_text('\n'.join(rows)+'\n')
+if __name__=='__main__':prepare()

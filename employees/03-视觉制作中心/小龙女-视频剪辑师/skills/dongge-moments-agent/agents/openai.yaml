@@ -1,0 +1,6 @@
+interface:
+  display_name: "栋哥朋友圈智能体"
+  short_description: "按栋哥口吻生成朋友圈和多平台社交文案"
+  default_prompt: "Use $dongge-moments-agent to write a WeChat Moments post in 栋哥 style."
+policy:
+  allow_implicit_invocation: true

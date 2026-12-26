@@ -1,0 +1,6 @@
+interface:
+  display_name: "栋哥黄标访谈剪辑"
+  short_description: "4K访谈剪辑：深灰参考风、姓名与字幕黄底黑字、三次介绍、降噪与两倍增益"
+  default_prompt: "请使用 $dongge-interview-editor，把我提供的原视频按横屏访谈样本风格剪辑，并制作同风格封面。"
+policy:
+  allow_implicit_invocation: true

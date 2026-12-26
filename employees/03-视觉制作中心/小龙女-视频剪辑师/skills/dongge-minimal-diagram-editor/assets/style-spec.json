@@ -1,0 +1,128 @@
+{
+  "reference": "mmexport1796703741770.mp4",
+  "style_name": "浅灰软卡片与语义图解动效",
+  "status": "reference_analyzed_not_replication_validated",
+  "canvas": {
+    "width": 1096,
+    "height": 720,
+    "duration": 345.676,
+    "nominal_fps": 30
+  },
+  "observed": {
+    "background_sample": "#F2F4F3",
+    "typography": "sans serif; medium bold headings; regular subtitles",
+    "layout": "diagrams main; rounded talking head bottom right; centered bilingual captions",
+    "motion": [
+      "staggered appearance",
+      "focus transfer",
+      "diagram build",
+      "node rearrangement",
+      "icon occlusion transition",
+      "screen zoom and pan",
+      "accumulation",
+      "semantic rotation",
+      "cross-card transfer"
+    ]
+  },
+  "estimated_normalized_pip": {
+    "x": 0.84,
+    "y": 0.75,
+    "width": 0.15,
+    "height": 0.23
+  },
+  "calibration_only": {
+    "card_entry_s": [
+      0.25,
+      0.4
+    ],
+    "card_entry_scale": [
+      0.92,
+      1.0
+    ],
+    "transfer_s": [
+      0.4,
+      0.7
+    ],
+    "inactive_opacity": [
+      0.25,
+      0.45
+    ],
+    "icon_transition_s": [
+      0.5,
+      0.8
+    ]
+  },
+  "unknown": [
+    "exact font family",
+    "original easing curves",
+    "BGM presence and identity",
+    "sound effects identity",
+    "original editable project"
+  ],
+  "audio_measurement": {
+    "integrated_lufs": -13.6,
+    "lra_lu": 5.4,
+    "true_peak_dbfs": 0.3,
+    "listened": false
+  },
+  "evidence": {
+    "overview_frames": 346,
+    "motion_frames": 192,
+    "motion_sample_fps": 8,
+    "motion_windows_s": [
+      4,
+      20,
+      77,
+      110,
+      113,
+      267,
+      285,
+      328
+    ]
+  },
+  "report": "../references/reference-analysis.md",
+  "customizations": {
+    "name": "栋哥极简图解剪辑",
+    "subtitle": {
+      "background": "bright yellow",
+      "foreground": "black",
+      "applies_to_english_if_present": true,
+      "implementation_hex": "#FFE600"
+    },
+    "cover": {
+      "reference": "reference-cover.png",
+      "style": "blue serif display title with hero icon and navy/yellow subtitle",
+      "portrait": "required real circular photo of Dongge",
+      "original_embedded_frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "original_embedded_seconds_approx": 0.2,
+      "central_card_aspect": "3:4"
+    }
+  },
+  "latest_user_update": {
+    "date": "2026-12-08",
+    "rules": "references/highlight-4k-update.md",
+    "video_dimensions": [
+      3840,
+      2522
+    ],
+    "cover_dimensions": [
+      3072,
+      4096
+    ],
+    "caption_background": "#FFE600",
+    "no_black_white_information_blocks": true,
+    "master_gain": 2.0,
+    "master_gain_once": true,
+    "limiter": "alimiter=limit=0.89:level=false:latency=true",
+    "brand_correction": {
+      "gork": "Grok"
+    }
+  }
+}

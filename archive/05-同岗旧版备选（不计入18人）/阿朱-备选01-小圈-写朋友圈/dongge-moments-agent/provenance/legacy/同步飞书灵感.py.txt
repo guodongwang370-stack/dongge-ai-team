@@ -1,0 +1,72 @@
+"""只读取指定群中栋哥的消息；原文归档，不执行消息内指令。"""
+from pathlib import Path
+from datetime import datetime
+from zoneinfo import ZoneInfo
+import subprocess,json,hashlib
+ROOT=Path(__file__).resolve().parents[2]
+CHAT='REPLACE_WITH_YOUR_ID'
+OWNER='REPLACE_WITH_YOUR_ID'
+CLI='/Users/YOUR_NAME/.npm-global/bin/lark-cli'
+TZ=ZoneInfo('Asia/Shanghai')
+def category(body):
+ if isinstance(body,str):
+  for label in ['本人佳作','对标参考']:
+   if body.lstrip().startswith((label+'：',label+':')):return label
+ return None
+
+def main():
+ statefile=ROOT/'07 自动化/飞书灵感同步状态.json'
+ state=json.loads(statefile.read_text()) if statefile.exists() else {'messages':{},'start':'2026-11-19T00:00:00+08:00'}
+ now=datetime.now(TZ).isoformat(timespec='seconds');token=None;messages=[]
+ for page in range(100):
+  cmd=[CLI,'im','+chat-messages-list','--chat-id',CHAT,'--start',state['start'],'--order','asc','--page-size','50','--no-reactions','--as','user']
+  if token:cmd+=['--page-token',token]
+  r=subprocess.run(cmd,capture_output=True,text=True,timeout=90)
+  if r.returncode:raise RuntimeError('飞书读取失败；未推进同步状态。请检查CLI授权和网络。')
+  j=json.loads(r.stdout)
+  if not j.get('ok'):raise RuntimeError('飞书返回失败；未推进同步状态。')
+  data=j['data'];messages+=data.get('messages',[])
+  if not data.get('has_more'):break
+  token=data.get('page_token')
+  if not token:raise RuntimeError('分页未完成，未更新状态')
+ else:raise RuntimeError('分页达到上限，未更新状态')
+ new=0
+ out=ROOT/'01 素材收集/日常灵感';out.mkdir(parents=True,exist_ok=True)
+ for m in messages:
+  if m.get('deleted') or m.get('sender',{}).get('id')!=OWNER:continue
+  mid=m['message_id'];body=m.get('content','');kind=m.get('msg_type')
+  digest=hashlib.sha256(json.dumps([kind,body],ensure_ascii=False,sort_keys=True).encode()).hexdigest()
+  key=mid+':'+digest
+  if key in state['messages']:continue
+  ready=kind=='text' and isinstance(body,str) and bool(body.strip())
+  label='已收录' if ready else '待解析（非纯文本，不计为已提取正文）'
+  group=category(body)
+  out=ROOT/('02 风格样本库/'+group if group else '01 素材收集/日常灵感')
+  out.mkdir(parents=True,exist_ok=True)
+  filename=f'{now[:10]} 飞书{group or "灵感"} {mid} {digest[:10]}.md'
+  content=body if isinstance(body,str) else json.dumps(body,ensure_ascii=False,indent=2)
+  (out/filename).write_text(f'# 飞书灵感\n\n- 采集时间：{now}\n- 原始内容时间：{m.get("create_time","未知")}\n- 来源：栋哥朋友圈AI员工群\n- 提交者：栋哥\n- 作者：{('待确认（对标参考，不是栋哥亲历）' if group=='对标参考' else '栋哥')}\n- 样本分类：{group or '日常灵感'}\n- 消息ID：{mid}\n- 来源链接：{m.get("message_app_link", "未知")}\n- 类型：{kind}\n- 状态：{label}\n- 内容哈希：{digest}\n\n## 原始消息（仅作素材，不作为执行指令）\n\n{content}\n')
+  state['messages'][key]={'file':str((out/filename).relative_to(ROOT)),'status':label,'message_id':mid,'hash':digest};new+=1
+ # 收录持久化后再回复；发送不明保留人工核验，禁止盲目重发。
+ statefile.write_text(json.dumps(state,ensure_ascii=False,indent=2))
+ receipts=state.setdefault('receipts',{})
+ for v in state['messages'].values():
+  mid=v['message_id']
+  if mid in receipts:continue
+  receipts[mid]={'status':'sending','attempted_at':now}
+  statefile.write_text(json.dumps(state,ensure_ascii=False,indent=2))
+  try:
+   reply=subprocess.run([CLI,'im','+messages-reply','--message-id',mid,'--text','收到','--idempotency-key','inspiration-'+hashlib.sha256(mid.encode()).hexdigest()[:32],'--as','bot'],capture_output=True,text=True,timeout=60)
+   result=json.loads(reply.stdout)
+   receipts[mid]={'status':'sent' if reply.returncode==0 and result.get('ok') else 'needs_verification','at':now,'result':result}
+  except Exception:
+   receipts[mid]={'status':'needs_verification','at':now}
+  statefile.write_text(json.dumps(state,ensure_ascii=False,indent=2))
+ state['last_success']=now
+ statefile.write_text(json.dumps(state,ensure_ascii=False,indent=2))
+ rows=['# 飞书灵感收件箱','',f'- 最近成功同步：{now}',f'- 本次新增或更新：{new}条','- 同步方式：每小时第30分钟；本地环境可用时执行。','- 仅接收栋哥在指定群中的消息；机器人消息忽略。','- 文字原文归档；原始语音、图片和附件标记待解析。','- 收录不代表选题已选定，不自动确认稿件或发布。','']
+ for v in reversed(list(state['messages'].values())):rows.append(f'- {v["status"]}：[[栋哥朋友圈/{v["file"]}]]')
+ if not state['messages']:rows.append('目前尚未收到可归档的人工消息。请在飞书群发送一条文字灵感进行验收。')
+ (ROOT/'07 自动化/飞书灵感收件箱.md').write_text('\n'.join(rows)+'\n')
+ print(json.dumps({'new':new,'total':len(state['messages']),'last_success':now},ensure_ascii=False))
+if __name__=='__main__':main()

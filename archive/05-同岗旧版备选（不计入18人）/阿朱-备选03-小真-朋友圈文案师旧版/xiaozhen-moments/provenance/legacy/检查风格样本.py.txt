@@ -1,0 +1,30 @@
+from pathlib import Path
+from datetime import datetime
+from zoneinfo import ZoneInfo
+import hashlib,json,re
+ROOT=Path(__file__).resolve().parents[2]
+def scan(root=ROOT):
+ base=root/'02 风格样本库';sf=base/'学习状态.json'
+ state=json.loads(sf.read_text()) if sf.exists() else {'records':{}}
+ rows=['# 风格样本看板','', '本人佳作学习自己的表达；对标参考只借鉴写法。','', '| 类型 | 样本 | 状态 | 学习记录 |','|---|---|---|---|']
+ count=0
+ for kind in ['本人佳作','对标参考']:
+  for p in sorted((base/kind).glob('*.md')):
+   if p.name=='00 日期导航.md':continue
+   if '## 正文' in p.read_text():
+    content=p.read_text().split('## 正文',1)[1]
+    content=re.sub(r'^### 第\d+条\s*$|^---\s*$','',content,flags=re.M)
+    if not content.strip():continue
+   count+=1;rel=str(p.relative_to(root));body=p.read_text();h=hashlib.sha256(body.encode()).hexdigest()
+   v=state['records'].get(rel,{})
+   status=v.get('status','待学习') if v.get('hash')==h else '待学习'
+   if '待解析（非纯文本' in body:status='待解析'
+   record=v.get('record','') if v.get('hash')==h else ''
+   if status=='已学习' and (not record or not (root/record).is_file()):status='待学习'
+   rows.append(f'| {kind} | [[栋哥朋友圈/{rel}]] | {status} | '+(f'[[栋哥朋友圈/{record}]]' if record else '—')+' |')
+ if not count:rows.append('\n暂未提交样本，未进行风格学习。')
+ rows+=['',f'最近扫描：{datetime.now(ZoneInfo("Asia/Shanghai")).isoformat(timespec="seconds")}','', '[[栋哥朋友圈/02 风格样本库/使用说明.md|怎么放样本]] · [[栋哥朋友圈/02 风格样本库/风格学习成果.md|学习成果]]']
+ (base/'样本看板.md').write_text('\n'.join(rows)+'\n')
+ if not sf.exists():sf.write_text(json.dumps(state,ensure_ascii=False,indent=2))
+ print(json.dumps({'samples':count},ensure_ascii=False))
+if __name__=='__main__':scan()

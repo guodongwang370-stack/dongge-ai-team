@@ -1,0 +1,4 @@
+interface:
+  display_name: "栋哥视频号口播"
+  short_description: "生成适合视频号拍摄的一到两分钟栋哥风格热点口播文案。"
+  default_prompt: "帮我写一条适合视频号拍摄的口播文案，控制在1到2分钟。"

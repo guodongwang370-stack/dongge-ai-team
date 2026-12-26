@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>栋哥短视频方法论手册 · 选题 / 标题 / 口播框架全量总纲</title>
+<style>
+:root{
+  --paper:#FAF8F4; --ink:#141414; --crimson:#F22C46; --yellow:#FFF159;
+  --warm:#EFEBE7; --deep:#1A1A1A; --gray:#8A8580; --line:#DDD8D1;
+  --blue:#4A7C9E; --green:#5C8A6B; --amber:#B8842E; --purple:#7B6A9B;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--paper); color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  line-height:1.75; font-size:15px; position:relative;
+  padding-bottom:60px;
+}
+body::before{
+  content:""; position:fixed; inset:0; pointer-events:none; z-index:9999;
+  opacity:.035;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.wrap{max-width:1080px;margin:0 auto;padding:0 32px}
+
+/* ============ 页头 ============ */
+.hero{position:relative;padding:64px 0 44px;border-bottom:3px solid var(--ink)}
+.hero-tag{
+  display:inline-block;background:var(--crimson);color:#fff;
+  font-size:11px;font-weight:700;letter-spacing:.22em;
+  padding:6px 14px 5px;margin-bottom:22px;text-transform:uppercase;
+}
+.hero h1{
+  font-size:clamp(38px,6.2vw,74px);line-height:1.02;font-weight:900;
+  letter-spacing:-.02em;margin-bottom:6px;
+}
+.hero h1 em{font-style:normal;color:var(--crimson)}
+.hero-sub{
+  font-size:13px;color:var(--gray);letter-spacing:.06em;
+  font-family:"Space Grotesk","Courier New",monospace;margin-bottom:26px;
+}
+.hero-desc{max-width:660px;font-size:16px;color:#3a3733;margin-bottom:26px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px}
+.chip{
+  border:1.5px solid var(--ink);padding:6px 13px;font-size:12px;
+  font-weight:600;background:#fff;
+}
+.chip.red{background:var(--crimson);color:#fff;border-color:var(--crimson)}
+.chip.yellow{background:var(--yellow)}
+
+/* 分享提示 */
+.share-tip{
+  margin-top:24px;background:var(--warm);border-left:4px solid var(--crimson);
+  padding:14px 18px;font-size:13px;color:#4a4642;line-height:1.7;
+}
+.share-tip b{display:block;color:var(--crimson);font-size:12px;letter-spacing:.12em;margin-bottom:6px}
+.share-tip span b{display:inline;color:var(--ink);font-weight:700}
+
+/* 跑马灯 */
+.ticker{
+  background:var(--crimson);color:#fff;overflow:hidden;
+  border-bottom:2px solid var(--ink);white-space:nowrap;
+}
+.ticker-in{display:inline-block;padding:9px 0;font-size:12px;font-weight:700;letter-spacing:.16em;animation:tick 34s linear infinite}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ============ 目录 ============ */
+.toc{background:var(--deep);color:#fff;padding:44px 0;margin-bottom:0}
+.toc h2{font-size:13px;letter-spacing:.2em;color:var(--yellow);margin-bottom:26px;font-weight:700}
+.toc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;background:#333}
+.toc a{
+  display:block;background:#111;color:#ddd;text-decoration:none;
+  padding:17px 19px;font-size:13.5px;font-weight:600;
+  transition:.18s;border-left:3px solid transparent;
+}
+.toc a:hover{background:#1e1e1e;color:#fff;border-left-color:var(--crimson);padding-left:24px}
+.toc a b{color:var(--yellow);font-family:"Space Grotesk",monospace;margin-right:9px;font-size:12px}
+
+/* ============ 章节 ============ */
+section{padding:60px 0;border-bottom:1px solid var(--line)}
+.sec-head{margin-bottom:38px;position:relative}
+.sec-num{
+  font-family:"Space Grotesk",monospace;font-size:64px;font-weight:700;
+  color:transparent;-webkit-text-stroke:1.6px var(--crimson);
+  line-height:.9;position:absolute;right:0;top:-14px;opacity:.42;
+}
+.sec-head h2{font-size:clamp(26px,3.6vw,40px);font-weight:900;letter-spacing:-.01em;margin-bottom:8px}
+.sec-head p{color:var(--gray);font-size:14px;max-width:640px}
+.sec-head .src{
+  display:inline-block;margin-top:12px;font-size:11px;font-family:"Space Grotesk",monospace;
+  background:var(--warm);border-left:3px solid var(--crimson);padding:5px 11px;color:#555;
+}
+
+/* ============ 卡片 ============ */
+.card{background:#fff;border:1px solid var(--line);padding:24px 26px;margin-bottom:16px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.card h3{font-size:17px;font-weight:800;margin-bottom:12px;display:flex;align-items:baseline;gap:10px}
+.card h3 .no{font-family:"Space Grotesk",monospace;color:var(--crimson);font-size:13px;font-weight:700;flex-shrink:0}
+.card p{color:#3d3a36;font-size:14px}
+.card ul{margin:10px 0 0 0;padding-left:0;list-style:none}
+.card li{position:relative;padding-left:19px;margin-bottom:7px;font-size:14px;color:#3d3a36}
+.card li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;background:var(--crimson)}
+.card li b{color:var(--ink)}
+.card.tint{background:var(--warm);border-color:#d5cfc7}
+.card.dark{background:var(--deep);color:#e8e4df;border-color:var(--deep)}
+.card.dark h3,.card.dark li b{color:#fff}
+.card.dark li,.card.dark p{color:#c9c4bd}
+.card.dark li::before{background:var(--yellow)}
+.card.dark .tag{background:var(--crimson);color:#fff}
+
+/* 公式条 */
+.formula{
+  background:var(--yellow);border:2px solid var(--ink);padding:18px 22px;
+  font-size:16px;font-weight:800;margin:14px 0;text-align:center;letter-spacing:.01em;
+}
+.formula small{display:block;font-size:11.5px;font-weight:500;color:#6a6154;margin-top:7px;letter-spacing:.03em}
+
+/* 四段结构 */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:22px 0;border:2px solid var(--ink)}
+.flow-step{background:#fff;border-right:1.5px solid var(--ink);padding:20px 18px;position:relative}
+.flow-step:last-child{border-right:none}
+.flow-step .fnum{font-family:"Space Grotesk",monospace;font-size:11px;color:#fff;background:var(--crimson);display:inline-block;padding:2px 8px;margin-bottom:11px;font-weight:700}
+.flow-step h4{font-size:15px;font-weight:800;margin-bottom:7px;line-height:1.35}
+.flow-step .ftime{font-size:11px;color:var(--crimson);font-weight:700;font-family:"Space Grotesk",monospace;margin-bottom:8px}
+.flow-step p{font-size:12.8px;color:#4a4642;line-height:1.65}
+.flow-step:last-child{background:var(--warm)}
+
+/* 五段结构 */
+.p5{display:flex;flex-direction:column;gap:0;margin:18px 0;border:2px solid var(--ink)}
+.p5-row{display:flex;border-bottom:1.5px solid var(--ink)}
+.p5-row:last-child{border-bottom:none}
+.p5-key{
+  width:190px;flex-shrink:0;background:var(--deep);color:#fff;
+  padding:16px 18px;font-size:13.5px;font-weight:800;
+  display:flex;align-items:center;
+}
+.p5-key i{font-style:normal;color:var(--yellow);font-family:"Space Grotesk",monospace;margin-right:10px;font-size:12px}
+.p5-val{flex:1;padding:16px 20px;font-size:13.5px;color:#3d3a36;background:#fff}
+
+/* 表格 */
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:16px 0;background:#fff}
+th{
+  background:var(--deep);color:#fff;padding:12px 14px;text-align:left;
+  font-weight:700;font-size:12.5px;letter-spacing:.04em;
+}
+td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top;color:#3d3a36}
+tr:nth-child(even) td{background:#FCFBF9}
+td b{color:var(--ink)}
+tr.hl td{background:var(--yellow);font-weight:600}
+
+/* 标签 */
+.tag{display:inline-block;background:var(--crimson);color:#fff;font-size:10.5px;font-weight:700;padding:3px 8px;letter-spacing:.06em;vertical-align:middle}
+.tag.g{background:var(--green)} .tag.b{background:var(--blue)} .tag.a{background:var(--amber)} .tag.p{background:var(--purple)}
+.pill{display:inline-block;border:1.5px solid var(--ink);padding:2px 9px;font-size:11.5px;font-weight:600;margin:2px 4px 2px 0;background:#fff}
+.pill.r{border-color:var(--crimson);color:var(--crimson)}
+
+/* 折叠 */
+details{border:1px solid var(--line);background:#fff;margin-bottom:11px}
+summary{
+  cursor:pointer;padding:15px 20px;font-weight:700;font-size:14.5px;
+  list-style:none;display:flex;align-items:center;gap:11px;
+}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";font-family:"Space Grotesk",monospace;color:var(--crimson);font-weight:700;font-size:17px;width:14px}
+details[open] summary::before{content:"−"}
+summary:hover{background:var(--warm)}
+.dbody{padding:4px 20px 20px 45px;font-size:13.8px;color:#3d3a36}
+.dbody ul{list-style:none;padding:0}
+.dbody li{position:relative;padding-left:17px;margin-bottom:7px}
+.dbody li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;background:var(--crimson)}
+
+/* 检查清单 */
+.check{background:var(--warm);border:1px solid var(--line);padding:20px 22px;margin-bottom:14px}
+.check h4{font-size:14.5px;font-weight:800;margin-bottom:12px;display:flex;align-items:center;gap:9px}
+.check h4 .cb{width:19px;height:19px;border:2px solid var(--crimson);flex-shrink:0}
+.check ul{list-style:none;padding:0}
+.check li{position:relative;padding-left:26px;margin-bottom:8px;font-size:13.5px;color:#3d3a36}
+.check li::before{
+  content:"";position:absolute;left:0;top:2px;width:15px;height:15px;
+  border:1.5px solid var(--ink);background:#fff;
+}
+.check li em{font-style:normal;color:var(--crimson);font-weight:700}
+
+/* SOP 流程 */
+.sop{position:relative;padding-left:56px}
+.sop::before{content:"";position:absolute;left:17px;top:8px;bottom:8px;width:2px;background:var(--ink)}
+.sop-step{position:relative;margin-bottom:22px}
+.sop-step::before{
+  content:attr(data-n);position:absolute;left:-56px;top:0;
+  width:36px;height:36px;background:var(--crimson);color:#fff;
+  font-family:"Space Grotesk",monospace;font-weight:700;font-size:15px;
+  display:flex;align-items:center;justify-content:center;
+}
+.sop-step h4{font-size:16px;font-weight:800;margin-bottom:8px}
+.sop-step .io{
+  font-size:11.5px;font-family:"Space Grotesk",monospace;
+  background:var(--warm);padding:4px 10px;display:inline-block;margin-bottom:9px;color:#666;
+}
+.sop-step p{font-size:14px;color:#3d3a36;margin-bottom:8px}
+.sop-step ul{list-style:none;padding:0;margin-top:8px}
+.sop-step li{position:relative;padding-left:18px;margin-bottom:6px;font-size:13.5px;color:#45413c}
+.sop-step li::before{content:"›";position:absolute;left:4px;color:var(--crimson);font-weight:800;font-size:15px}
+
+/* 金句墙 */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin:18px 0}
+.quote{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--crimson);
+  padding:16px 18px;font-size:14.5px;font-weight:700;color:var(--ink);
+}
+.quote small{display:block;font-weight:400;font-size:11.5px;color:var(--gray);margin-top:7px;font-family:"Space Grotesk",monospace}
+
+/* 警示 */
+.warn{
+  background:#FFF4F5;border:1.5px solid var(--crimson);border-left:5px solid var(--crimson);
+  padding:17px 20px;margin:16px 0;
+}
+.warn h4{font-size:14px;font-weight:800;color:var(--crimson);margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.warn p,.warn li{font-size:13.5px;color:#3d3a36}
+.warn ul{padding-left:18px;margin-top:6px}
+
+/* 双栏 */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:860px){
+  .cols,.cols3{grid-template-columns:1fr}
+  .flow{grid-template-columns:1fr}
+  .flow-step{border-right:none;border-bottom:1.5px solid var(--ink)}
+  .p5-row{flex-direction:column}
+  .p5-key{width:100%}
+  .wrap{padding:0 18px}
+  .sec-num{font-size:44px}
+}
+footer{background:var(--deep);color:#8a8580;padding:38px 0;font-size:12.5px;text-align:center}
+footer b{color:var(--yellow)}
+.kbd{border:1px solid var(--line);background:#fff;padding:1px 6px;font-size:12px;font-family:"Space Grotesk",monospace}
+</style>
+</head>
+<body>
+
+<div class="ticker"><div class="ticker-in">
+  选题决定一切 · 选题不是标题也不是前三秒 · 流量不等于IP，信任才是IP · 细分人群×具体场景×精准需求 · 先易后深埋钩子不一次讲透 · 活人感＝对话感知反AI · 热点抢第一波没热点就反认知 · 痛点即热点 · 3秒播放80%完播10%（个人经验参考） · 5-10分钟几乎无对手 · 50%热点破圈30%强人设20%强种草 · 产品＝承接路径不是价目表 · 开口品核心是人群一致不是低价 · 每条视频自检：讲给谁听、什么场景痛点、看完能不能行动 ·
+  选题决定一切 · 选题不是标题也不是前三秒 · 流量不等于IP，信任才是IP · 细分人群×具体场景×精准需求 · 先易后深埋钩子不一次讲透 · 活人感＝对话感知反AI · 热点抢第一波没热点就反认知 · 痛点即热点 · 3秒播放80%完播10%（个人经验参考） · 5-10分钟几乎无对手 · 50%热点破圈30%强人设20%强种草 · 产品＝承接路径不是价目表 · 开口品核心是人群一致不是低价 · 每条视频自检：讲给谁听、什么场景痛点、看完能不能行动 ·
+</div></div>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-tag">栋哥短视频方法论 · 全量总纲</div>
+    <h1>选题 · 标题 · 口播框架<br><em>三合一操作手册</em></h1>
+    <div class="hero-sub">SOURCE · 栋哥商业 IP 1.0 三课时 PPT 全文精读 + 对标博主 14 段口播稿萃取</div>
+    <p class="hero-desc">这是做视频号内容的全部底层操作系统。选题怎么找、标题怎么起、口播用哪套框架、每天接活的流程是什么，全在这一份里。所有条目都可直接执行，不是理论。</p>
+    <div class="hero-meta">
+      <span class="chip red">最高优先级</span>
+      <span class="chip yellow">选题 / 标题 / 文案 / 封面 / 人群定位</span>
+      <span class="chip">视频号主阵地</span>
+      <span class="chip">2026-12-08 栋哥亲自指定</span>
+    </div>
+    <div class="share-tip">
+      <b>分享提示</b>
+      <span>本页可公开访问，无需登录。若通过微信或群聊转发，请<b>发送完整链接</b>（包含后面的一串分享码），被截断的链接无法打开。链接打不开时，可在 WorkBuddy「设置—数据管理—应用」里找到「栋哥短视频方法论手册」，取最新链接。</span>
+    </div>
+  </header>
+</div>
+
+<nav class="toc">
+  <div class="wrap">
+    <h2>目录 / CONTENTS</h2>
+    <div class="toc-grid">
+      <a href="#s1"><b>01</b>全局地图与要素权重</a>
+      <a href="#s2"><b>02</b>定位与目标用户</a>
+      <a href="#s3"><b>03</b>精准人群公式</a>
+      <a href="#s4"><b>04</b>选题方法论全解</a>
+      <a href="#s5"><b>05</b>标题生成方法论</a>
+      <a href="#s6"><b>06</b>封面与视觉</a>
+      <a href="#s7"><b>07</b>口播框架 · 六套可用</a>
+      <a href="#s8"><b>08</b>对标样本 · 六类风格</a>
+      <a href="#s9"><b>09</b>532 配比与时长</a>
+      <a href="#s10"><b>10</b>产品承接与成交</a>
+      <a href="#s11"><b>11</b>每日选题工作流程</a>
+      <a href="#s12"><b>12</b>出稿前检查清单</a>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap">
+
+<!-- ===== 01 ===== -->
+<section id="s1">
+  <div class="sec-head">
+    <div class="sec-num">01</div>
+    <h2>全局地图与要素权重</h2>
+    <p>先搞清一件事：短视频在你生意里的位置，以及每个环节该花多少力气。</p>
+    <span class="src">来源 · 第一讲 p2 / 第三讲 p3 / 第四讲</span>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">1.1</span>四位一体：短视频是入口，不是终点</h3>
+    <p>视频号是<b>关系电商，不是兴趣电商</b>。整条链路的顺序不能反，反了转化就断。</p>
+    <div class="cols3" style="margin-top:16px">
+      <div class="card tint" style="margin:0">
+        <h3 style="font-size:15px">① 短视频 <span class="tag b">最难</span></h3>
+        <p>让对的人进来，筛选人群。产出激活关系的语料，触发圈层传播。<b>转发量最重要</b>。</p>
+      </div>
+      <div class="card tint" style="margin:0">
+        <h3 style="font-size:15px">② 直播间</h3>
+        <p>让客户相信。讲透问题、价值与行动。它只是一个成交的卖场。</p>
+      </div>
+      <div class="card tint" style="margin:0">
+        <h3 style="font-size:15px">③ 产品</h3>
+        <p>让客户拿结果。用交付解决真实问题，承接信任变现。</p>
+      </div>
+    </div>
+    <p style="margin-top:14px;color:var(--gray);font-size:13px">④ 私域：让关系持续，跟进复购与转介绍。<b>难度：短视频 ＞ 直播 ＞ 产品 ＞ 私域</b>。整套课重点讲短视频，因为没有短视频就没有一切。</p>
+  </div>
+
+  <div class="card dark">
+    <h3><span class="no">1.2</span>要素权重：70% 决定成败，30% 锦上添花</h3>
+    <div class="cols" style="margin-top:14px">
+      <div>
+        <div style="font-family:'Space Grotesk',monospace;font-size:52px;font-weight:700;color:var(--yellow);line-height:1">70%</div>
+        <p style="margin:8px 0 4px;color:#fff;font-weight:800">决定成败</p>
+        <p style="color:#c9c4bd;font-size:13.5px">活人感 · 选题 · 前5秒 · 标题 · 封面<br><b style="color:#fff">至少花 60% 的时间打磨这一部分</b></p>
+      </div>
+      <div>
+        <div style="font-family:'Space Grotesk',monospace;font-size:52px;font-weight:700;color:#888;line-height:1">30%</div>
+        <p style="margin:8px 0 4px;color:#fff;font-weight:800">锦上添花</p>
+        <p style="color:#c9c4bd;font-size:13.5px">相关人设 · 递进干货 · 金句收尾<br><b style="color:#fff">开头不爆，后面讲得天花乱坠也没用</b></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="warn">
+    <h4>⚠ 冷启动硬警告</h4>
+    <p><b>不要开场做自我介绍。</b>「大家好我是某某」用掉 5 秒，人早跑了。这条是所有新手最容易犯、代价最大的错。</p>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">1.3</span>流量不等于 IP，信任才是 IP</h3>
+    <div class="formula">流量 ≠ IP（曝光、粉丝数都不等于 IP） → IP = 信任 → 信任 ← 专业能力 → 专业 ← 战略定位 + 目标用户</div>
+    <p style="text-align:center;font-weight:800;font-size:15px;margin-top:10px">执行力不值钱，一万个人都能执行；跑出成果，靠的是超级战略定位。</p>
+  </div>
+</section>
+
+<!-- ===== 02 ===== -->
+<section id="s2">
+  <div class="sec-head">
+    <div class="sec-num">02</div>
+    <h2>定位与目标用户</h2>
+    <p>所有内容动作的地基。定位不对，选题再好也白干。</p>
+    <span class="src">来源 · 第一讲 p2-p30</span>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">2.1</span>定位公式：细分人群 × 具体场景 × 精准需求</h3>
+    <div class="cols" style="margin-top:14px">
+      <div class="card tint" style="margin:0">
+        <h3 style="font-size:15px">✕ 错误示范</h3>
+        <p>「我的定位是 AI」</p>
+        <p style="color:var(--gray);font-size:13px;margin-top:8px">人群没有、场景没有、需求没有，三样全缺。</p>
+      </div>
+      <div class="card tint" style="margin:0">
+        <h3 style="font-size:15px">✓ 正确示范</h3>
+        <p>「职场人用 AI 找工作转型」</p>
+        <p style="color:var(--gray);font-size:13px;margin-top:8px">人群是职场人，场景是找工作，需求是转型。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">2.2</span>黄金定位三角（年赚 1000 万的模型）</h3>
+    <div class="cols3" style="margin-top:14px">
+      <div class="card tint" style="margin:0">
+        <h3 style="font-size:15px">可信人设</h3>
+        <p>我专业 / 我懂你 / 我引领你</p>
+      </div>
+      <div class="card tint" style="margin:0">
+        <h3 style="font-size:15px">精准目标人群</h3>
+        <p>需求重要且紧急 / 有购买力 / 具象到细分场景</p>
+      </div>
+      <div class="card tint" style="margin:0">
+        <h3 style="font-size:15px">可复述需求</h3>
+        <p>有结果 / 可量化 / 用户能复述</p>
+      </div>
+    </div>
+    <div class="formula" style="margin-top:16px">我用什么样的产品服务，帮助什么样的人群，解决什么样紧迫的问题，拿到什么样可量化的结果</div>
+    <p style="text-align:center;font-size:13px;color:var(--gray)">万能公式，三者同时满足 = 年赚 1000 万的黄金定位</p>
+  </div>
+
+  <details>
+    <summary>定位质检六问 · 客户能不能复述（定位的最后一关）</summary>
+    <div class="dbody">
+      <ul>
+        <li><b>六问</b>：擅长什么 / 现在能解决什么问题 / 愿意服务谁 / 理解客户的阶段处境收入吗 / 愿意引领 / 想引领哪群人</li>
+        <li><b>能力圈 × 信息圈 = 最佳定位</b>。能力圈是你能持续交付的，信息圈是你能触达独家信息的。只热闹但不赚钱的定位要砍掉。</li>
+        <li><b>客户能不能复述</b>：① 能否听出这是面向自己的 ② 能否说清你解决哪一个具体困难 ③ 能否描述完成服务后的转变</li>
+        <li><b>示例</b>：「打击你老公转移资产」——客户一听就知道面向自己、解决什么困难、结束后能分到一半资产。</li>
+        <li><b>定位卡点突破四条</b>：别纠结先行动 → 接受初版不完美 → 经历也能建立信任 → 实践中变精准（哪个火了就把定位往那修正）。</li>
+        <li><b>人设三级塔</b>：我专业（用学员结果证明，60 分能影响 0-60 分的人）→ 我懂你（最低谷经历建立同类信任）→ 我引领你（最高光结果证明方向可行）。</li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<!-- ===== 03 ===== -->
+<section id="s3">
+  <div class="sec-head">
+    <div class="sec-num">03</div>
+    <h2>精准人群公式</h2>
+    <p>人群不具象，选题就会飘。这是 40-60 岁企业家付费不眨眼的原因所在。</p>
+    <span class="src">来源 · 第一讲 p13-p19 / 第三讲 p10-p12</span>
+  </div>
+
+  <div class="formula">在什么阶段 + 遇到什么问题 + 具备什么特征（收入 / 资产 / 经营 / 决策权）<small>再加触发事件：付费前 24-72 小时发生了什么</small></div>
+
+  <div class="card">
+    <h3><span class="no">3.1</span>三条铁律</h3>
+    <ul>
+      <li><b>人群必须具象，不能两个群体都要。</b>原生家庭创伤 vs 对老公不满的女性，只能二选一。同样是职场人遇到降薪裁员，有人想做 AI 副业、有人想跳槽、有人想考公、痛点不同，定位截然不同。</li>
+      <li><b>短视频要往「上」打。</b>拍的大部分视频要让最高客单价的用户也想付费。目标人群是 <b>40-60 岁企业家与财富阶层</b>，付费不眨眼。别往下打。</li>
+      <li><b>1% 的客户创造 99% 的利润。</b>八二原则，80% 精力留给 20% 优质客户。流量越来越贵，一个人更要把每次触达用在精准人群身上。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">3.2</span>精准客户四项检查（成交闭环）</h3>
+    <table>
+      <tr><th style="width:22%">检查项</th><th>问什么</th></tr>
+      <tr><td><b>支付能力</b></td><td>客户愿意为解决这个问题配置多少预算？</td></tr>
+      <tr><td><b>价值意愿</b></td><td>他真的认为这件事重要且紧急，值得花钱解决吗？</td></tr>
+      <tr><td><b>行动条件</b></td><td>他能不能投入时间、配合资料、执行必要动作？</td></tr>
+      <tr><td><b>结果证据</b></td><td>你能说明交付创造了什么变化、怎样验证？</td></tr>
+    </table>
+  </div>
+
+  <div class="card tint">
+    <h3><span class="no">3.3</span>视频号用户培育：C → B → A</h3>
+    <table>
+      <tr><th style="width:16%">层级</th><th style="width:20%">状态</th><th>说明</th></tr>
+      <tr><td><b>C</b> <span class="tag b">潜在用户</span></td><td>刷到过你</td><td>凡是刷到过你短视频的人，就是你的潜在用户</td></tr>
+      <tr><td><b>B</b> <span class="tag a">观望用户</span></td><td>喜欢但没付费</td><td>已经喜欢你了，但还没决定给你付费</td></tr>
+      <tr><td><b>A</b> <span class="tag g">成交用户</span></td><td>已买单</td><td>链接你的、已经买单的用户</td></tr>
+    </table>
+    <p style="margin-top:12px"><b>整个爆款短视频的内容矩阵和占比，都围绕「从 C 类往 A 类走」来搭建。</b></p>
+  </div>
+</section>
+
+<!-- ===== 04 ===== -->
+<section id="s4">
+  <div class="sec-head">
+    <div class="sec-num">04</div>
+    <h2>选题方法论全解</h2>
+    <p>选题决定一切。这不是标题，也不是前三秒，是为哪类人讲清楚哪件事。</p>
+    <span class="src">来源 · 第三讲 p7 / p11 / p13-p18</span>
+  </div>
+
+  <div class="card dark">
+    <h3><span class="no">4.1</span>选题第一性原理</h3>
+    <p style="color:#fff;font-size:16px;font-weight:800">选题的真正奥义：为哪类人讲清楚哪件事。</p>
+    <p style="margin-top:10px">这件事没想清楚之前，<b style="color:var(--yellow)">就没有选题</b>。不是对标，不是找参考，不是模仿别人。说不出来，你打的就是泛粉，最终归宿只能是大 IP 带货，那要靠运气。</p>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">4.2</span>选题前三问（必答）</h3>
+    <table>
+      <tr><th style="width:8%">#</th><th style="width:32%">问题</th><th>要求与案例</th></tr>
+      <tr><td>1</td><td><b>讲给谁听？</b>我的用户是谁？</td><td>人群必须具象，<b>不能两个群体都要</b></td></tr>
+      <tr><td>2</td><td><b>他遭遇什么场景和痛点？</b></td><td>在什么具体场景下遇到什么痛点和需求</td></tr>
+      <tr><td>3</td><td><b>看完能采取什么行动？</b></td><td>只做情绪嘴替带不来改变，就只能靠大规模粉丝带货</td></tr>
+    </table>
+    <p style="margin-top:12px">按这三问做，你做的是<b>转化型 IP</b>——100 万精准粉，变现能力超过很多千万粉。</p>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">4.3</span>好选题三条标准</h3>
+    <div class="cols3" style="margin-top:14px">
+      <div class="card tint" style="margin:0">
+        <h3 style="font-size:15px">有人关心</h3>
+        <p>这件事是否关系到目标用户正在面临的处境？</p>
+        <p style="color:var(--gray);font-size:12.5px;margin-top:8px">例：被字节裁员 1000 天后，我终于通过 AI 突破了自己</p>
+      </div>
+      <div class="card tint" style="margin:0">
+        <h3 style="font-size:15px">有真需求</h3>
+        <p>是否回应真实痛点，而不是创作者自说自话？</p>
+        <p style="color:var(--gray);font-size:12.5px;margin-top:8px">例：一个方法解决 Claude Code 封号。别人不拍是怕违规，不是没需求</p>
+      </div>
+      <div class="card tint" style="margin:0">
+        <h3 style="font-size:15px">有好奇心</h3>
+        <p>能否引发新的解释，让用户想知道原因和过程？</p>
+        <p style="color:var(--gray);font-size:12.5px;margin-top:8px">例：越学 AI 越穷，想在 AI 时代获得财富的一点秘密</p>
+      </div>
+    </div>
+    <div class="formula" style="margin-top:16px">有人关心 + 有真需求 + 有好奇心 + 反认知/热点开头 + 爆款标题 = 一个爆款成型</div>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">4.4</span>选题四来源 · 四种类型</h3>
+    <div class="cols" style="margin-top:14px">
+      <div>
+        <p style="font-weight:800;margin-bottom:10px">四个来源</p>
+        <ul>
+          <li><b>用户问题</b>：社群提问、短视频评论、后台咨询。尤其你对这群人不够了解时，一定要收集</li>
+          <li><b>反认知</b>：你不同意行业常识的地方，你自己的判断</li>
+          <li><b>真实故事</b>：你的经历、案例、失败经验与关键选择。真实最有力量</li>
+          <li><b>变现导向</b>：能直接承接产品、引流直播、导向开口品。未必大播放，但直接产生变现</li>
+        </ul>
+      </div>
+      <div>
+        <p style="font-weight:800;margin-bottom:10px">四种做法</p>
+        <ul>
+          <li><b>给解法</b>：讲出这类人在具体场景下的具体痛点，并给出解决方案</li>
+          <li><b>埋钩子</b>：只讲痛点不给解法，让用户想继续听、想找你</li>
+          <li><b>当嘴替</b>：为这类人发声，把他们的委屈、想法说出来</li>
+          <li><b>做拆解</b>：为这类人的需求做阐述、做拆解，提供信息差</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="card tint">
+    <h3><span class="no">4.5</span>痛点视频创作流程 · 六步万能公式</h3>
+    <div class="sop" style="margin-top:16px">
+      <div class="sop-step" data-n="1"><h4>确定定位</h4><span class="io">输出 · 定位句</span><p>我服务谁？这群人在什么场景下遭遇了什么痛点？</p></div>
+      <div class="sop-step" data-n="2"><h4>分析人群</h4><span class="io">输出 · 人群卡</span><p>阶段、问题、收录——这个人群处于什么阶段、遇到什么问题。</p></div>
+      <div class="sop-step" data-n="3"><h4>收集用户问题</h4><span class="io">输出 · 问题池</span><p>问自己、问销售、看用户真实提问与评论。<b>个个都是爆款</b>。</p></div>
+      <div class="sop-step" data-n="4"><h4>罗列痛点</h4><span class="io">输出 · 痛点清单</span><p>整理高频卡点——卡住大部分人的那个问题，讲透就必爆。</p></div>
+      <div class="sop-step" data-n="5"><h4>痛点下找爆款</h4><span class="io">输出 · 对标清单</span><p>找到能参考的爆款内容，看它怎么戳中痛点。</p></div>
+      <div class="sop-step" data-n="6"><h4>爆款二创</h4><span class="io">输出 · 选题</span><p>提取爆款因子，替换成自己的人群、卡点、观点与案例。<b>爆过的还会爆，反复拍。</b></p></div>
+    </div>
+    <div class="warn" style="margin-bottom:0">
+      <h4>⚠ 痛点视频的判定标准</h4>
+      <p>看完你的视频，<b>哪怕你不卖东西</b>，用户也会心痒痒——评论区求带、催你卖课，就说明成了。</p>
+    </div>
+  </div>
+
+  <details>
+    <summary>对标拆解三个入口 + 爆款因子怎么借</summary>
+    <div class="dbody">
+      <p style="font-weight:800;margin-bottom:9px">找对标账号的三个入口</p>
+      <ul>
+        <li><b>换关键词跨平台搜索</b>：打开抖音、视频号，把相关关键词全部换一遍再搜。做 AI 家庭教育就搜 AI 教育 / AI 家庭教育 / AI 青少教育，换词、换平台，反复找。</li>
+        <li><b>刷直播，看谁挂同类产品</b>：找到同类问题的个人 IP，刷到就关注，不断扩充对标库。</li>
+        <li><b>按 AI 列候选</b>：把赛道和要打的人群告诉 AI，让它列前 100 个候选账号。<b>用豆包</b>——它有抖音全量语料，短视频文案比 Claude Code 还好用。</li>
+      </ul>
+      <p style="font-weight:800;margin:16px 0 9px">爆款借鉴：提取什么，换成什么</p>
+      <ul>
+        <li><b>提取</b>：足够痛的痛点、情绪、语言、标题、开头。<b>不只是本赛道，全平台爆款都能借。</b></li>
+        <li><b>换成</b>：自己的用户人群、问题卡点、观点和案例。保留爆款的结构和情绪，内容讲自己的事。</li>
+        <li><b>示例</b>：财税 IP 讲「身边又一个老板被抓了」爆了 → 换成 AI 化赛道「身边老板买了 50 万 AI 工具，利润反降 30%」。</li>
+      </ul>
+      <div class="warn" style="margin-top:14px;margin-bottom:0">
+        <h4>⚠ 借鉴表达，不借虚假</h4>
+        <p>可借鉴江湖说、李昌龙「像朋友聊天」的表达，马大个暗背景 + 面部柔光的沉浸画面。<b>但不要无中生有编案例——轻则封号，重则坐牢。</b></p>
+      </div>
+      <p style="margin-top:12px;color:var(--gray);font-size:12.5px">对标库越大越好，天天刷对标的视频，系统会天天给你推同行，选题不愁，热点也不会漏。初创阶段先对标，别急着自创爆款。</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>反认知五原则 + 反证制开头五步</summary>
+    <div class="dbody">
+      <p style="font-weight:800;margin-bottom:9px">反认知 = 把大众共识反过来</p>
+      <table style="margin:10px 0">
+        <tr><th style="width:44%">正认知（大众共识）</th><th>反认知</th></tr>
+        <tr><td>老板越有钱越幸福</td><td><b>年入 200 万的老板才是最幸福的</b></td></tr>
+        <tr><td>直播间应该讲干货</td><td><b>90% 的直播间不变现，就是干货讲太多</b></td></tr>
+        <tr><td>小公司就该做低客单</td><td><b>小公司最蠢的选择就是做低客单</b></td></tr>
+        <tr><td>老板要天天日更</td><td><b>创始人日更是个巨大的骗局</b></td></tr>
+        <tr><td>只有中年才有危机</td><td><b>AI 时代没有中年危机，25 岁才是真危机</b></td></tr>
+        <tr><td>中小企业家别着急用 AI</td><td><b>越用 AI，公司死得越快</b></td></tr>
+        <tr><td>AI 创业失败在于没有客户</td><td><b>用 Claude Code 的人，反而没有用豆包的人赚钱</b></td></tr>
+      </table>
+      <p style="font-weight:800;margin:16px 0 9px">反认知五原则</p>
+      <ul>
+        <li><b>选人群共识</b>：尽量选你打的人群普遍认可的认知，反才有意义</li>
+        <li><b>能圆回来</b>：反完要能自圆其说，要讲出理由</li>
+        <li><b>限定适用条件</b>：「越学 AI 越穷」成立前提是「只学不用」</li>
+        <li><b>正能量底线</b>：不攻击人、不伤人、不违规，最后要正向。骂梁文峰可以，但落点要说他是爱国的资本家</li>
+        <li><b>后文讲透</b>：用经历、原因、干货讲透，把想骂你的人转成粉丝——<b>有情绪波动的人极易付费</b></li>
+      </ul>
+      <p style="font-weight:800;margin:16px 0 9px">反证制开头五步</p>
+      <ul>
+        <li><b>找旧判断</b>：目标客户通常怎么理解这个问题？把大众共识摆出来</li>
+        <li><b>给反认知</b>：提出不同的解释，打破原来的预期，引起好奇、惊讶、想认可或想反驳</li>
+        <li><b>限定适用条件</b>：说清楚在什么业务阶段和前提下要修正这个判断——这是反认知站得住脚的关键</li>
+        <li><b>给出证据</b>：用可核对的案例、过程、前后对照支撑自己的观点</li>
+        <li><b>落到行动</b>：解释客户下一次应该怎么判断、应该怎么行动</li>
+      </ul>
+      <p style="margin-top:12px;color:var(--gray);font-size:12.5px">案例：15 岁从重点高中退学，励志 AI 创业月入 10 万。退学是事实、立志月入 10 万是事实，这就是反认知选题。<b>君子论迹不论心</b>——不造假、能自圆其说、不落人把柄即可。</p>
+    </div>
+  </details>
+</section>
+
+<!-- ===== 05 ===== -->
+<section id="s5">
+  <div class="sec-head">
+    <div class="sec-num">05</div>
+    <h2>标题生成方法论</h2>
+    <p>标题和封面决定点不点开。短视频标题和公众号标题没有区别，都是人性的底层。</p>
+    <span class="src">来源 · 第三讲 p8 / p26</span>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">5.1</span>底层逻辑：用户为什么点开</h3>
+    <p>进入推荐广场后，短视频标题和公众号标题<b>没有区别</b>。点开，是因为觉得<b>跟自己有关、被吓到、被吸引</b>。</p>
+    <div class="formula">这六点来自公众号爆文课，极简、最有效、最低能耗，平移到短视频完全成立</div>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">5.2</span>标题四方向 · 叠加成爆款</h3>
+    <table>
+      <tr><th style="width:8%">#</th><th style="width:18%">方向</th><th style="width:38%">要求</th><th>示例</th></tr>
+      <tr><td>1</td><td><b>数字</b></td><td>用具体数字讲清时间、数量、变化</td><td>15 岁公立重点高中退学，创业 AI 冲击月入六位数</td></tr>
+      <tr><td>2</td><td><b>流量关键词</b></td><td>选用户认识、关心、有感受的词（热点人物、工具、行业高频问题），<b>可用微信指数筛选</b></td><td>华强北太牛了，一天做出 AI 硬件</td></tr>
+      <tr><td>3</td><td><b>反差 / 冲突 / 悬疑</b></td><td>制造认知反差、观点冲突、内容悬念</td><td>清华毕业卖猪肉 / 梁文峰是冷血资本家 / 藏着这三点秘密</td></tr>
+      <tr><td>4</td><td><b>动词 / 短小精悍</b></td><td>有动作感；长标题就多带几个上面要素</td><td>90% 的人都要告别劳动了</td></tr>
+    </table>
+    <div class="formula" style="margin-top:18px">字节清华同事不如大专应届生，藏着这三点 AI 时代的秘密<small>数字 + 反差 + 悬疑 + 流量关键词 —— 所有爆款因子全含</small></div>
+  </div>
+
+  <div class="card tint">
+    <h3><span class="no">5.3</span>标题实操：五个方向各出一版</h3>
+    <p style="margin-bottom:10px">同一个选题，我习惯一次给你 <b>3-5 个标题</b>，每个方向至少一版，你直接挑或组合：</p>
+    <ul>
+      <li><span class="pill">数字</span> 50 万 AI 工具没提效，问题出在这 3 步</li>
+      <li><span class="pill">关键词</span> 腾讯花 200 亿押注 DeepSeek，WorkBuddy 却赢麻了</li>
+      <li><span class="pill">反差</span> 元宝输了，WorkBuddy 赢了：腾讯用 200 亿买了个教训</li>
+      <li><span class="pill">悬疑</span> 公司不要你了，恰恰是你该当老板的时候</li>
+      <li><span class="pill">动词</span> 别急着投简历，被裁后先做这三件事</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 06 ===== -->
+<section id="s6">
+  <div class="sec-head">
+    <div class="sec-num">06</div>
+    <h2>封面与视觉</h2>
+    <p>封面和标题是同一个工程：让用户一眼看清核心信息。</p>
+    <span class="src">来源 · 第三讲 p27</span>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">6.1</span>封面三条铁律</h3>
+    <div class="cols3" style="margin-top:14px">
+      <div class="card tint" style="margin:0">
+        <h3 style="font-size:15px">一眼看清</h3>
+        <p>核心信息突出，别绕弯子。</p>
+      </div>
+      <div class="card tint" style="margin:0">
+        <h3 style="font-size:15px">多排文字</h3>
+        <p>拉开视觉层次，主次分明，关键词清晰。</p>
+      </div>
+      <div class="card tint" style="margin:0">
+        <h3 style="font-size:15px">少用生僻字</h3>
+        <p>讲清具体含义，尤其讲经历时说具体职责。</p>
+      </div>
+    </div>
+    <div class="formula" style="margin-top:18px">15 岁公立高中退学<br>创业 AI 冲击六位数<small>示例封面文案：两排文字，一眼看清</small></div>
+  </div>
+</section>
+
+<!-- ===== 07 ===== -->
+<section id="s7">
+  <div class="sec-head">
+    <div class="sec-num">07</div>
+    <h2>口播框架 · 六套可用</h2>
+    <p>这是回答你「有哪几种框架」的部分。六套，按内容类型选，不是随便挑。</p>
+    <span class="src">来源 · 第三讲 p20-p25 + 对标博主 14 段稿萃取 + 五段式骨架</span>
+  </div>
+
+  <div class="card dark">
+    <h3><span class="no">7.1</span>框架 A · 四段黄金结构 <span class="tag" style="margin-left:8px">最高优先级</span></h3>
+    <p style="color:#c9c4bd;font-size:13.5px;margin-bottom:16px">源自栋哥商业 IP 1.0 第三讲第 20 页，标题就叫「万能公式」。凡说「按黄金结构写」一律走这套。</p>
+    <div class="flow" style="border-color:#555">
+      <div class="flow-step" style="background:#1a1a1a;border-color:#555">
+        <div class="fnum">1 · 前 5 秒</div>
+        <h4 style="color:#fff">反认知 / 热点开头</h4>
+        <p style="color:#c9c4bd">第一句话抓住注意力，留住前 5 秒。<b style="color:var(--yellow)">热点抢第一波；没热点就反认知；痛点即热点。</b></p>
+      </div>
+      <div class="flow-step" style="background:#1a1a1a;border-color:#555">
+        <div class="fnum">2 · 3-10秒 · 50字内</div>
+        <h4 style="color:#fff">相关人设背书</h4>
+        <p style="color:#c9c4bd">顺着话题带出：为什么这件事由你来讲？为转化埋钩子。<b style="color:var(--yellow)">千万不要先自我介绍。</b></p>
+      </div>
+      <div class="flow-step" style="background:#1a1a1a;border-color:#555">
+        <div class="fnum">3 · 主体</div>
+        <h4 style="color:#fff">递进式干货</h4>
+        <p style="color:#c9c4bd">用 12345 总分总展开，或先抑后扬。先易后深，<b style="color:var(--yellow)">埋钩子、埋悬念、埋产品，不要一次讲透。</b></p>
+      </div>
+      <div class="flow-step" style="background:#2a2a2a;border-color:#555">
+        <div class="fnum">4 · 结尾</div>
+        <h4 style="color:#fff">留白式金句</h4>
+        <p style="color:#c9c4bd">浓缩观点，引导互动转发，让人记住。例：AI 时代的壁垒不是代码，而是行业认知。</p>
+      </div>
+    </div>
+    <p style="margin-top:14px;font-size:13px;color:#c9c4bd">数据金标准：<b style="color:var(--yellow)">3 秒播放 80%、整体完播 10%</b>，就是非常好的视频。<b style="color:var(--yellow)">（注：PPT 原文注明是单个账号个人经验参考，不一定全对）</b></p>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">7.2</span>框架 B · 五段式骨架 <span class="tag b">通用场景</span></h3>
+    <p style="margin-bottom:14px">从对标博主 14 段独立口播稿萃取，纯观点稿、职场稿、通用干货稿走这套更稳。</p>
+    <div class="p5">
+      <div class="p5-row"><div class="p5-key"><i>01</i>开头钩子</div><div class="p5-val">6 选 1：数字冲击加换算 / 反差冲突 / 反共识 / 突发加与你有关 / 信息差 / 极致排名。<b>新增 4 类</b>：现场感突发、荒诞反差、自曝式反差、名人观点加灵魂拷问</div></div>
+      <div class="p5-row"><div class="p5-key"><i>02</i>拆题预告</div><div class="p5-val">开篇给地图。「拆成两道题」或「花三分钟讲三点：第一…第二…第三…」</div></div>
+      <div class="p5-row"><div class="p5-key"><i>03</i>主体分点</div><div class="p5-val">每一点 = 结论句 + 事实数字 + 为什么 + 生活化类比 + 个人判断。末尾<b>主动认短板或局限</b>，提升可信度</div></div>
+      <div class="p5-row"><div class="p5-key"><i>04</i>升华洞察</div><div class="p5-val">从事件跳到规律。「表面是钱，底层是三条线」，落到给职场人、创业者、老板的启示</div></div>
+      <div class="p5-row"><div class="p5-key"><i>05</i>金句收口</div><div class="p5-val">对仗金句 + 开放式问题引评论。转化要轻，只在确有产品时于结尾带一句</div></div>
+    </div>
+    <p style="margin-top:12px;color:var(--gray);font-size:12.5px">语言：短句、口语、第二人称「你」、高频「我跟你讲 / 说白了 / 翻译成大白话」、数字密集、禁破折号。</p>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">7.3</span>框架 C · 口播四步黄金钩子 <span class="tag a">痛点稿</span></h3>
+    <div class="flow" style="grid-template-columns:repeat(4,1fr)">
+      <div class="flow-step"><div class="fnum">1</div><h4>你有病</h4><p>痛点与场景一、二、三，让用户认出自己的问题</p></div>
+      <div class="flow-step"><div class="fnum">2</div><h4>找病因</h4><p>你无解，为什么一直没解决？找到真正的原因</p></div>
+      <div class="flow-step"><div class="fnum">3</div><h4>我有药</h4><p>讲出专属解法。例：大厂裁员病因是太依赖平台、没把经验抽离成 SOP</p></div>
+      <div class="flow-step"><div class="fnum">4</div><h4>三步吃药</h4><p>给出三步行动建议，配合人设证明「只有我能治」</p></div>
+    </div>
+    <p style="margin-top:12px;font-size:13px;color:var(--gray)">案例：俊哥「我被字节裁了 1000 天，打磨出一套大厂人被裁后在 AI 时代的生存指南」——同理心 + 权威感，像医生给你开药。</p>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">7.4</span>框架 D · 反证制开头 <span class="tag p">观点稿</span></h3>
+    <p style="margin-bottom:12px">专门用来造开头，五步走完直接接主体干货。</p>
+    <div class="sop">
+      <div class="sop-step" data-n="1"><h4>找旧判断</h4><p>目标客户通常怎么理解这个问题？把大众共识摆出来。</p></div>
+      <div class="sop-step" data-n="2"><h4>给反认知</h4><p>提出不同的解释，打破原来的预期，引起好奇、惊讶、想认可或想反驳。</p></div>
+      <div class="sop-step" data-n="3"><h4>限定适用条件</h4><p>说清楚在什么业务阶段和前提下要修正这个判断——这是反认知站得住脚的关键。</p></div>
+      <div class="sop-step" data-n="4"><h4>给出证据</h4><p>用可核对的案例、过程、前后对照支撑自己的观点。</p></div>
+      <div class="sop-step" data-n="5"><h4>落到行动</h4><p>解释客户下一次应该怎么判断、应该怎么行动。</p></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">7.5</span>框架 E · 四轮差 <span class="tag g">人设势能差专用</span></h3>
+    <p>只用于<b>个人介绍</b>部分，不替代整体文案结构。核心是把势能差讲清楚。</p>
+    <table>
+      <tr><th style="width:18%">轮次</th><th>内容</th></tr>
+      <tr><td><b>信息差</b></td><td>这件事是什么，先把信息摊开</td></tr>
+      <tr><td><b>认知差</b></td><td>多数人看到的是 A，我看到的是 B</td></tr>
+      <tr><td><b>势能差</b></td><td>最低谷经历 → 最高光结果。栋哥本人：80 后创业三次、公司解散、失业半年 → 2024 年 10 月 all in AI，一个人带 15 个 AI 员工、1500 个 skill</td></tr>
+      <tr><td><b>执行差</b></td><td>我具体怎么做的，给出可复制动作</td></tr>
+    </table>
+    <div class="formula" style="margin-top:14px">势能差 = 最低谷经历 → 最高光结果<small>三段式：从哪里来 → 卡在哪里 → 现在在哪里。起点越低、结果反差越大，越有吸引力</small></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">7.6</span>框架 F · 递进式干货三层 <span class="tag">长视频主体</span></h3>
+    <p style="margin-bottom:12px">第一第二第三只是标签，<b>真正要打磨的是讲述顺序</b>。先易后难，最深的放最后。</p>
+    <table>
+      <tr><th style="width:22%">层</th><th style="width:26%">内容</th><th>作用</th></tr>
+      <tr><td><b>第一层</b></td><td>自媒体</td><td>所有人都能听懂，都以为自己能做，先把人留住</td></tr>
+      <tr><td><b>第二层</b></td><td>AI 能力</td><td>稍微深了一点，有人开始觉得自己不行了</td></tr>
+      <tr><td><b>第三层</b></td><td>哲学思考与决策</td><td>最高深的部分放最后，人已经听到这就留下了</td></tr>
+    </table>
+    <div class="warn" style="margin-bottom:0">
+      <h4>⚠ 反面示例</h4>
+      <p>一上来就讲哲学思考与决策——「这跟我有什么关系？我做不了这么深的思考」，人直接就跑了。<br><b>每层递进时埋钩子</b>：我只讲了一半、等下会阐述清楚——让用户一层层被勾住，不要跑。</p>
+    </div>
+  </div>
+
+  <div class="card tint">
+    <h3><span class="no">7.7</span>怎么选：框架决策表</h3>
+    <table>
+      <tr><th style="width:34%">内容类型</th><th style="width:30%">用哪套</th><th>为什么</th></tr>
+      <tr class="hl"><td><b>热点解读 / 行业事件</b></td><td>四段黄金结构</td><td>第一段就是热点抢第一波，人设背书顺势带出</td></tr>
+      <tr><td><b>纯观点 / 职场干货</b></td><td>五段式骨架</td><td>钩子六类选型空间大，升华洞察承接更稳</td></tr>
+      <tr><td><b>痛点 / 解决方案</b></td><td>四步黄金钩子</td><td>先让用户认出自己的问题，再给药</td></tr>
+      <tr><td><b>反常识观点</b></td><td>反证制开头 + 四段</td><td>五步造完开头，直接接递进干货</td></tr>
+      <tr><td><b>个人故事 / 经历</b></td><td>四段 + 四轮差</td><td>四轮差只用在人设段，织入话题不做自我介绍</td></tr>
+      <tr><td><b>5-10 分钟长视频</b></td><td>四段 + 递进三层</td><td>时长够撑三层递进，先易后难</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ===== 08 ===== -->
+<section id="s8">
+  <div class="sec-head">
+    <div class="sec-num">08</div>
+    <h2>对标样本 · 六类风格</h2>
+    <p>这是回答你「之前学习过对标样本的有哪些」的原始素材。1 小时 31 分妙记，14 段独立口播稿，钩子原句全部抽出来了。</p>
+    <span class="src">来源 · 飞书妙记 2026.12.02「AI超级个体创业收入分层路径与专属AI员工打造」</span>
+  </div>
+
+  <div class="card dark">
+    <h3><span class="no">8.1</span>对标博主画像</h3>
+    <ul>
+      <li><b>身份</b>：益阳。清华毕业，前网易高管，前 360 技术总监，4 家科技公司创始人</li>
+      <li><b>战绩</b>：3Q 大战时手里一两个实习生对整个巨头</li>
+      <li><b>主场</b>：中欧 EMBA 在读，视频号 + 直播</li>
+      <li><b>样本量</b>：1 小时 31 分妙记，含 14 段独立口播稿</li>
+      <li><b>语言特征</b>：短句、第二人称「你」、数字密集、「我跟你讲」、现场感强、每段一个核心判断</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">8.2</span>六类钩子风格 · 附原句</h3>
+    <p style="margin-bottom:14px;color:var(--gray);font-size:13.5px">下面每一类的原句都是从对标稿里逐字抠出来的，不是编的。</p>
+
+    <div class="cols" style="gap:14px">
+      <div class="card tint" style="margin:0">
+        <h3 style="font-size:15px"><span class="tag">A</span> 现场感突发</h3>
+        <p style="font-style:italic;color:#555">「朋友们出大事了，我正在中欧上课，我的助理给我发了一个新闻，我一看都惊呆了。」</p>
+        <p style="font-size:12.5px;color:var(--gray);margin-top:9px">用在：正在上课 / 开会 / 路上，突然来消息。天然有在场感。</p>
+      </div>
+      <div class="card tint" style="margin:0">
+        <h3 style="font-size:15px"><span class="tag">B</span> 荒诞反差</h3>
+        <p style="font-style:italic;color:#555">「太可怕了，我公司的员工用上沃克巴迪之后，马斯克成了新的世界首富了。」</p>
+        <p style="font-size:12.5px;color:var(--gray);margin-top:9px">用在：结果反常识、因果荒诞，先震住再解释。</p>
+      </div>
+      <div class="card tint" style="margin:0">
+        <h3 style="font-size:15px"><span class="tag">C</span> 自曝式反差</h3>
+        <p style="font-style:italic;color:#555">「我是益阳，清华毕业，前网易高管，前 360 技术总监，也是 4 家科技公司的创始人。」<br>紧跟：<br>「在 360 的时候，我打过一场硬仗。俗称 3Q 大战，那时候我手里就一两个实习生，对面是……（整个巨头）」</p>
+        <p style="font-size:12.5px;color:var(--gray);margin-top:9px">用在：需要立信任状时。身份 + 战绩 + 一场硬仗佐证。</p>
+      </div>
+      <div class="card tint" style="margin:0">
+        <h3 style="font-size:15px"><span class="tag">D</span> 议题拆解式</h3>
+        <p style="font-style:italic;color:#555">「今天我给大家聊一个话题，AI 时代我们究竟怎么年入 10 万、年入百万、年入 1000 万？」</p>
+        <p style="font-size:12.5px;color:var(--gray);margin-top:9px">用在：系统性长内容。直接给地图 + 报数设悬念。</p>
+      </div>
+      <div class="card tint" style="margin:0">
+        <h3 style="font-size:15px"><span class="tag">E</span> 权威现场拆解</h3>
+        <p style="font-style:italic;color:#555">「前阵子，国务院发布了深入实施人工智能加行动的意见，先调整的就是每个人的工位上的活。」</p>
+        <p style="font-size:12.5px;color:var(--gray);margin-top:9px">用在：政策/大事件。用权威源起头，再落到普通人。</p>
+      </div>
+      <div class="card tint" style="margin:0">
+        <h3 style="font-size:15px"><span class="tag">F</span> 自曝式成果 + 反差</h3>
+        <p style="font-style:italic;color:#555">「第一篇文章我写了 7 天，发出去，不仅爆了，还因为这篇文章被网易有道的 CEO 周鸿老师看见，把我送进了网易做高管。」</p>
+        <p style="font-size:12.5px;color:var(--gray);margin-top:9px">用在：个人经历。数字 + 意外 + 结果三重叠加。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">8.3</span>从对标稿萃取的六个增强动作</h3>
+    <p style="margin-bottom:14px;color:var(--gray);font-size:13.5px">骨架不变，每段加一个动作。这是把对标稿变成可复用模板的关键。</p>
+    <ul>
+      <li><b>钩子加现场感和价值锚定</b>：优先「我正在中欧上课，助理发来一条新闻」这种在场叙述。钩子后立刻给价值锚，「这条视频价值至少 100 万，先点赞后收藏」。</li>
+      <li><b>拆题前先立信任状</b>：一句话交代身份和战绩，紧跟一个具体硬仗佐证。先让人信你，再讲道理。</li>
+      <li><b>主体用枚举撑结构</b>：把观点拆成可数清单。三层收入（10 万、100 万、1000 万）、马斯克六次判断、五种商业模式、打造 AI 员工四步、接入三步。点内仍按「结论句 + 事实数字 + 为什么 + 生活化类比 + 个人判断」写。</li>
+      <li><b>划清边界前置到主体内</b>：讲到传闻、预测、数字时当场认边界。「我先说清楚，现在谈的是可能的交易，不是已经宣布合并」「咱不揣股价，也不拿传闻当结果」「合在一起就一定更强吗？也不一定」。诚信话术边讲边认，不要全堆到结尾。</li>
+      <li><b>升华固定落到基建与应用分层</b>：巨头往下做能源、算力、芯片、大模型，普通人往上做应用层。任何外部事件都要落到超级个体的机会上。</li>
+      <li><b>收口用课程三段式轻转化</b>：有产品时「第一天带你做什么，第二天带你做什么，第三天讲什么，点击左下方链接」；纯观点稿用对仗金句加共勉。转化只在结尾出现一次。</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 09 ===== -->
+<section id="s9">
+  <div class="sec-head">
+    <div class="sec-num">09</div>
+    <h2>532 配比与时长策略</h2>
+    <p>起号阶段拍什么、拍多长、怎么排。这两条决定账号能不能起来。</p>
+    <span class="src">来源 · 第三讲 p6 / p28-p30</span>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">9.1</span>起号阶段 532 配比</h3>
+    <table>
+      <tr><th style="width:10%">占比</th><th style="width:20%">类型</th><th>拍什么</th></tr>
+      <tr><td><b style="font-size:20px">50%</b></td><td><span class="tag">热点破圈</span></td><td>强热点、强反认知选题，让更多目标用户认识你。<b>前三个月没热点不要拍、不够反不要拍。</b>用 AI 批量产出，突破流量层级</td></tr>
+      <tr><td><b style="font-size:20px">30%</b></td><td><span class="tag b">强人设</span><br><span class="tag g">弱种草</span></td><td>正常讲干货、经历、能力、判断，产品轻轻带过。让用户先喜欢你、信任你。例：「我过去三年赋能过万人成为 AI 超级个体。」</td></tr>
+      <tr><td><b style="font-size:20px">20%</b></td><td><span class="tag a">强种草</span></td><td>用用户的改变讲产品价值。例：大鼻子 AI 哥「体验课找到工作，破局副业月入四位数，行动家副业月入几万」。<b>听起来是在夸学员，重点是夸自己。</b></td></tr>
+    </table>
+    <div class="formula" style="margin-top:16px">有 1 万播放，后面每条有 1000 自然流；有 10 万播放，每条 2000；有 100 万，每条三五千<small>破圈逻辑：破一个 1000 万的，你就起飞了</small></div>
+  </div>
+
+  <div class="card tint">
+    <h3><span class="no">9.2</span>时长策略：1-2 分钟是红海，5-10 分钟几乎无对手</h3>
+    <p style="margin-bottom:12px"><b>视频号推荐机制：按时长比。</b>4 秒跟 4 秒比，30 秒跟 30 秒比，1 分钟跟 1 分钟比，5 分钟跟 5 分钟比，10 分钟跟 10 分钟比。</p>
+    <div class="cols">
+      <div class="card" style="margin:0;border-color:#e5b8be">
+        <h3 style="font-size:15px">1-2 分钟 <span class="tag">红海</span></h3>
+        <p>对手是海量 AI 垃圾内容、祝福视频、惊悚短片。而且信息熵增是当前 10 倍、百倍，短视频吸引不到心智，爆了也极难变现，开播没用。</p>
+      </div>
+      <div class="card" style="margin:0;border-color:#a8c9b3">
+        <h3 style="font-size:15px">5-10 分钟 <span class="tag g">几乎无对手</span></h3>
+        <p>这个时长的同质化 AI 垃圾内容极少。<b>只要选题和标题好，几乎必爆，因为没人和你比。</b></p>
+      </div>
+    </div>
+    <div class="formula" style="margin-top:16px">先干 3 分钟起步，逐步到 5-10 分钟<small>案例：一条躺椅上讲字节的 7 分钟视频，爆了 300 万播放，涨了 5 万粉丝</small></div>
+    <p style="margin-top:12px;font-size:13.5px"><b>字数换算</b>：按 250 字/分钟算，3 分钟约 750 字，5 分钟约 1250 字，10 分钟约 2500 字。按 280 字/分钟则分别为 840 / 1400 / 2800 字。</p>
+  </div>
+</section>
+
+<!-- ===== 10 ===== -->
+<section id="s10">
+  <div class="sec-head">
+    <div class="sec-num">10</div>
+    <h2>产品承接与成交</h2>
+    <p>短视频不是终点，是入口。这条链路不通，前面全白干。</p>
+    <span class="src">来源 · 第二讲全文 / 第一讲 p1.13-p1.20</span>
+  </div>
+
+  <div class="card dark">
+    <h3><span class="no">10.1</span>顺序不能反</h3>
+    <div class="formula" style="background:var(--yellow)">核心人群 → 要解决的问题 → 产品设计 → 内容打法</div>
+    <p style="text-align:center;color:#fff;font-weight:700">先做产品，再反推内容。不要今天讲工具、明天讲创业、后天讲家庭教育——内容一散，人群就散，转化就断了。</p>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">10.2</span>产品 = 承接路径，不是价目表</h3>
+    <p style="margin-bottom:12px">用户生命旅程四段，每段配什么产品、如何转化、打什么标签，都要提前设计。</p>
+    <table>
+      <tr><th style="width:18%">阶段</th><th>任务</th></tr>
+      <tr><td><b>陌生触达</b></td><td>用户第一次看到你，触达的第一个产品是什么？用它建立认知</td></tr>
+      <tr><td><b>首次付费</b></td><td>开口品完成筛选，判断是不是同一类人，把精准用户挑出来</td></tr>
+      <tr><td><b>升单转化</b></td><td>向核心利润品升单，同一人群、同一需求、更深的解决方案</td></tr>
+      <tr><td><b>复购留存</b></td><td>打标签、分层运营，看客户终身价值，让老客户持续付费</td></tr>
+    </table>
+    <p style="margin-top:12px"><b>关键动作：给用户打标签。</b>付了什么产品、一年付费几次、处在哪个状态，全部记录。</p>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">10.3</span>开口品核心：不是低价，是人群一致</h3>
+    <ul>
+      <li><b>开口品 = 同一人群的第一次付费。</b>价格不重要，人群方向必须一致。哪怕 9 块 9，也要和后端核心利润品同一群人。</li>
+      <li><b>它是过滤器，不是收入来源。</b>完成筛选：愿意为一小步付钱的人，和只愿白嫖的人，是两个物种。送资料、免费课吸引来的这类人，后续几乎无法转化。</li>
+      <li><b>最大坑：前单卖工具，后单卖创富。</b>19.9 教 WorkBuddy 操作，卖 1000 份也转不到 19800 的创业陪跑，人群根本不是一拨人。</li>
+      <li><b>自检四步</b>：写下开口品文案 → 找已付 2 万 3 万的客户 → 问他当初是不是这个状态 → 说一样路径通，说不一样重做开口品。</li>
+      <li><b>三种开口品</b>：诊断型（9.9-199，必须通电话，<b>一人首选</b>）/ 公开课型（免费或低价，需团队）/ 福利型（免费送资料，<b>最差</b>）。</li>
+    </ul>
+  </div>
+
+  <div class="card tint">
+    <h3><span class="no">10.4</span>利润公式与定价纪律</h3>
+    <div class="formula">利润 = 客单价 × 成本 × 销量</div>
+    <table>
+      <tr><th style="width:22%">变量</th><th style="width:16%">调节难度</th><th>说明</th></tr>
+      <tr><td><b>客单价</b></td><td><span class="tag g">最容易</span></td><td>改个数字几乎零成本。但要基于竞品调研和交付深度，不能乱拍脑袋</td></tr>
+      <tr><td><b>销量</b></td><td><span class="tag">最贵</span></td><td>要买流量。两年前私域 1000 人里 900 个消费者，现在有 AI，500 个都是生产者</td></tr>
+      <tr><td><b>成本</b></td><td><span class="tag r">最难</span></td><td>一个人的成本就是时间，压不下去。有团队更不好压，还涉及交付质量</td></tr>
+    </table>
+    <p style="margin-top:12px"><b>所以唯一的解法：把有限的流量直接转成高客单。</b>3980 要卖 300 单，2 万只要 50 单。<b>一个人做 1 万以下的产品根本赚不到钱。</b></p>
+    <p style="margin-top:8px"><b>定价看人不看销量</b>：面对老板，报价低于 1 万，他会当你是引流品。<b>宁可不做，也不做 1 万以下的老板产品。</b></p>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">10.5</span>四层产品结构 · 四层交付深度</h3>
+    <div class="cols">
+      <div>
+        <p style="font-weight:800;margin-bottom:9px">产品四层</p>
+        <ul>
+          <li><b>开口品</b>：直播短视频带货用，完成筛选，不靠它赚钱</li>
+          <li><b>提价品</b>：正常承接进来的中间产品，不是核心利润品</li>
+          <li><b>利润品</b>：核心产品，承载主要营收。<b>没有它，利润品才是命脉</b></li>
+          <li><b>品牌品</b>：塑造品牌，可能不赚钱（大会、出书、峰会）</li>
+        </ul>
+      </div>
+      <div>
+        <p style="font-weight:800;margin-bottom:9px">交付四层（价格差 100 倍）</p>
+        <ul>
+          <li><b>自己学</b>：纯内容，无答疑反馈</li>
+          <li><b>有人反馈</b>：社群服务，有答疑，内容更丰富</li>
+          <li><b>共同推进</b>：有节点、有验收、有阶段性结果，陪跑性质</li>
+          <li><b>委托交付</b>：直接帮客户干活，100 万级产品</li>
+        </ul>
+      </div>
+    </div>
+    <div class="warn" style="margin-bottom:0">
+      <h4>⚠ 产品边界必须拉开</h4>
+      <p>不同价位的交付内容一定要区分开，否则高客单用户会觉得权益和低客单没差别，就不会升级。每层的交付结果都要写清楚。</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">10.6</span>一人公司策略 · 投流心法</h3>
+    <ul>
+      <li><b>一个人，只做一个品。</b>时间拆不开、线索搞不来、交付扛不住。唯一解法：同一人群，一直往高客单走。</li>
+      <li><b>先做强，再做大。</b>第 1 年只做知识星球 → 第 2 年做行动家 → 第 3-4 年推私属。<b>前期宁可人少、慢一点，也要口碑扎实。一放大，交付就崩。</b></li>
+      <li><b>投流四步</b>：① 正儿八经做 IP 带货一定要投流，别迷信纯自然流 ② 自然流跑出来马上投（公众号跑到一两千就赶紧加热，同一逻辑）③ 前提是内容精准，前单内容要筛出对的人 ④ 投流前后端设计好（开店挂品或视频挂车）。</li>
+      <li><b>先精准，再放大。</b>案例：一条视频自然流 5000，投 100 块跑到 3 万播放，每天约 10 人加微信。<b>但加来的人和目标产品人群不一致，流量再大也没用。</b></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 11 ===== -->
+<section id="s11">
+  <div class="sec-head">
+    <div class="sec-num">11</div>
+    <h2>每日选题工作流程</h2>
+    <p>这是回答你「我每天给你做选题，我的方法论和流程是什么」的部分。每一步都有产出物，都可检查。</p>
+    <span class="src">执行规范 · 由本手册全部条目串联而成</span>
+  </div>
+
+  <div class="card dark">
+    <h3><span class="no">11.1</span>整体流程总览</h3>
+    <div class="sop" style="margin-top:16px">
+      <div class="sop-step" data-n="1"><h4>读热点与素材</h4><span class="io">输入 · 24h 热点 + 对标库 + 私域问题</span><p>三个来源同时进：当日热点（海外 5 + 中国 5）、对标账号更新、私域社群与评论里的真实提问。<b>热点是流量入口，落点必须回到栋哥自己的业务。</b></p></div>
+      <div class="sop-step" data-n="2"><h4>对标扫描</h4><span class="io">输出 · 爆款因子清单</span><p>换关键词跨平台搜、刷直播看谁挂同类产品、按赛道让豆包列候选账号。提取痛点、情绪、语言、标题、开头。<b>只借结构和情绪，不借虚假案例。</b></p></div>
+      <div class="sop-step" data-n="3"><h4>人群定位校验</h4><span class="io">输出 · 人群卡</span><p>套精准人群公式：阶段 + 问题 + 特征（收入/资产/经营/决策权）+ 触发事件（付费前 24-72 小时）。<b>人群具象，不能两个都要。</b></p></div>
+      <div class="sop-step" data-n="4"><h4>生成候选选题</h4><span class="io">输出 · 选题清单（含类型与来源标注）</span><p>每条选题标注：属于痛点型/方法型/观点型/故事型哪一类、来源是用户问题/反认知/真实故事/变现导向哪一类、对应 532 里的哪一类。</p></div>
+      <div class="sop-step" data-n="5"><h4>三问 + 三标准过滤</h4><span class="io">输出 · 入选清单 + 落选理由</span><p>先过选题三问（讲给谁听/什么场景痛点/看完能做什么），再过三条标准（有人关心/有真需求/有好奇心）。<b>只有我自己想讲的，直接砍。</b></p></div>
+      <div class="sop-step" data-n="6"><h4>配标题</h4><span class="io">输出 · 每题 3-5 个标题</span><p>四方向各出：数字 / 流量关键词 / 反差冲突悬疑 / 动词短小精悍。标出推荐首选，说明理由。</p></div>
+      <div class="sop-step" data-n="7"><h4>配封面与结构</h4><span class="io">输出 · 封面文案 + 框架选择</span><p>封面文案（一眼看清 + 多排文字 + 少用生僻字）+ 指定用哪套口播框架（按第 07 节决策表）。</p></div>
+      <div class="sop-step" data-n="8"><h4>写稿并自检</h4><span class="io">输出 · 口播稿（存档草稿目录）</span><p>按指定框架写，落盘到草稿目录。写完过第 12 节检查清单。<b>不一次讲透。</b></p></div>
+    </div>
+  </div>
+
+  <div class="card tint">
+    <h3><span class="no">11.2</span>三种交付形态（你说哪种我就出哪种）</h3>
+    <div class="cols3">
+      <div class="card" style="margin:0">
+        <h3 style="font-size:15px">A 选题清单</h3>
+        <p>只出选题 + 标题 + 一句话落点。<b>适合</b>：你想先挑，再决定写哪条。</p>
+        <p style="color:var(--gray);font-size:12.5px;margin-top:8px">典型说法：「今天有什么热点选题」「给我 10 个选题」</p>
+      </div>
+      <div class="card" style="margin:0">
+        <h3 style="font-size:15px">B 选题 + 标题全案</h3>
+        <p>选题清单 + 每题 3-5 个标题 + 封面文案 + 框架建议 + 532 归类。<b>适合</b>：批量储备选题池。</p>
+        <p style="color:var(--gray);font-size:12.5px;margin-top:8px">典型说法：「出个选题」「帮我起一批标题」</p>
+      </div>
+      <div class="card" style="margin:0">
+        <h3 style="font-size:15px">C 直接出稿</h3>
+        <p>选题 + 标题 + 完整口播稿（指定时长）。<b>适合</b>：选题已定，直接要成品。</p>
+        <p style="color:var(--gray);font-size:12.5px;margin-top:8px">典型说法：「就用这个选题，出一篇 3 到 5 分钟的」</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">11.3</span>选题八类方向（落点回到自己业务）</h3>
+    <div class="cols" style="gap:10px">
+      <div><span class="pill r">①</span>头部公司或大人物变动背后的商业逻辑</div>
+      <div><span class="pill r">②</span>大国博弈与中国 AI 产业链</div>
+      <div><span class="pill r">③</span>新模型新品发布解读</div>
+      <div><span class="pill r">④</span>WorkBuddy 生态与普通人机会</div>
+      <div><span class="pill r">⑤</span>企业 AI 落地与老板认知</div>
+      <div><span class="pill r">⑥</span>GEO 与内容获客实操信息差</div>
+      <div><span class="pill r">⑦</span>超级个体成长路径（Skill化→自动化→产品化）</div>
+      <div><span class="pill r">⑧</span>争议性与反共识话题</div>
+    </div>
+    <p style="margin-top:14px"><b>外部热点是流量入口，落点必须回到栋哥自己的业务。</b></p>
+  </div>
+</section>
+
+<!-- ===== 12 ===== -->
+<section id="s12">
+  <div class="sec-head">
+    <div class="sec-num">12</div>
+    <h2>出稿前检查清单</h2>
+    <p>每条视频开工前过一遍。十二个问题，答不上来的地方就是稿子最弱的地方。</p>
+    <span class="src">来源 · 全链路主文件第四章 + 第三讲 p31</span>
+  </div>
+
+  <div class="check">
+    <h4><span class="cb"></span>一句话自检</h4>
+    <p style="font-size:15px;font-weight:800">每条视频都要能回答：<span style="color:var(--crimson)">讲给谁听、解决什么场景痛点、看完能不能行动。</span></p>
+  </div>
+
+  <div class="check">
+    <h4><span class="cb"></span>定位层</h4>
+    <ul>
+      <li>人群具象了吗？<em>不能两个群体都要</em></li>
+      <li>场景和痛点写清楚了吗？</li>
+      <li>用户看完能采取什么行动？</li>
+      <li>这条能不能带动 <em>24-72 小时的触发事件</em>？</li>
+    </ul>
+  </div>
+
+  <div class="check">
+    <h4><span class="cb"></span>选题层</h4>
+    <ul>
+      <li><em>有人关心吗？有真需求吗？有好奇心吗？</em></li>
+      <li>是痛点型 / 方法型 / 观点型 / 故事型 哪一类？</li>
+      <li>反认知成立吗：选的人群共识对吗？能圆回来吗？限定适用条件了吗？正能量底线守住了吗？</li>
+      <li>反证制五步走完了吗（旧判断 → 反认知 → 限定条件 → 证据 → 行动）？</li>
+      <li>触发事件与热点对得上吗？</li>
+    </ul>
+  </div>
+
+  <div class="check">
+    <h4><span class="cb"></span>表达层</h4>
+    <ul>
+      <li>活人感：有对话感吗？是被说教了吗？念稿念出聊天感了吗？</li>
+      <li>前 5 秒是反认知或热点吗？<em>有没有在开场自我介绍？</em></li>
+      <li>人设背书和选题相关吗？50 字内说清职责和经历了吗？</li>
+      <li>主体是 12345 递进还是先抑后扬？先易后难了吗？<em>埋钩子埋悬念埋产品了吗？</em></li>
+      <li>结尾是留白式金句吗？引导互动转发了吗？</li>
+      <li>破折号清零了吗？正文禁「——」</li>
+    </ul>
+  </div>
+
+  <div class="check">
+    <h4><span class="cb"></span>标题封面层</h4>
+    <ul>
+      <li>标题四要素（数字 / 流量关键词 / 反差冲突悬疑 / 动词）覆盖了几个？</li>
+      <li>封面能一眼看清核心信息吗？视觉层次拉开了吗？少用生僻字了吗？</li>
+    </ul>
+  </div>
+
+  <div class="check">
+    <h4><span class="cb"></span>承接层</h4>
+    <ul>
+      <li>承接链路：短视频 → 直播 → 产品 → 私域，通吗？</li>
+      <li>开口品和利润品是同一群人吗？</li>
+      <li>这条视频在 532 配比里属于哪一类？（50% 破圈 / 30% 人设 / 20% 种草）</li>
+    </ul>
+  </div>
+
+  <div class="quotes">
+    <div class="quote">流量不等于 IP，信任才是 IP。<small>信任的根，是精准的战略定位与目标用户</small></div>
+    <div class="quote">选题的真正奥义：为哪类人讲清楚哪件事。<small>选题决定一切</small></div>
+    <div class="quote">AI 时代的壁垒不是代码，而是行业认知。<small>留白式金句范式</small></div>
+    <div class="quote">巨头往下修路，个体往上跑车。<small>基建与应用分层</small></div>
+    <div class="quote">产品 = 承接路径，不是价格表。<small>第二讲核心</small></div>
+    <div class="quote">开口品核心不是低价，是人群一致。<small>筛选器，不是收入来源</small></div>
+  </div>
+</section>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <p><b>栋哥短视频方法论手册</b> · 选题 / 标题 / 口播框架全量总纲</p>
+    <p style="margin-top:8px">来源：栋哥商业 IP 1.0 三课时 PPT（1战略定位与目标用户 45页 / 2产品阶梯与成交路径 56页 / 3爆款短视频内容策略 48页）全文精读 + 对标博主 14 段口播稿萃取</p>
+    <p style="margin-top:8px;color:#5f5b56">数据金标准（3秒播放80%、完播10%）为个人经验参考，不一定全对 · 课程案例人物不得包装成栋哥学员</p>
+    <p style="margin-top:8px">2026-12-08 · 权威主文件：栋哥短视频全链路方法论-定位选题标题封面到口播.md</p>
+  </div>
+</footer>
+
+</body>
+</html>

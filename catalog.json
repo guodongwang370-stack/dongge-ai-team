@@ -1,0 +1,1049 @@
+[
+  {
+    "name": "张三丰-战略决策官",
+    "department": "01-总经办",
+    "path": "employees/01-总经办/张三丰-战略决策官",
+    "status": "正式岗位",
+    "entrypoints": [
+      "employees/01-总经办/张三丰-战略决策官/01-完整系统提示词.md"
+    ],
+    "skill_count": 0,
+    "script_count": 0,
+    "services": [
+      "飞书文档/机器人（需自己授权）"
+    ],
+    "hosts": [],
+    "omitted": [],
+    "risk": "需注意",
+    "description": "把模糊战略问题转成决策，组织七位顾问审议。",
+    "type": "系统级"
+  },
+  {
+    "name": "张无忌-内容创作总控官",
+    "department": "01-总经办",
+    "path": "employees/01-总经办/张无忌-内容创作总控官",
+    "status": "正式岗位",
+    "entrypoints": [
+      "employees/01-总经办/张无忌-内容创作总控官/01-完整系统提示词.md",
+      "employees/01-总经办/张无忌-内容创作总控官/skills/朋友圈文案生成/SKILL.md",
+      "employees/01-总经办/张无忌-内容创作总控官/skills/深度复盘官/SKILL.md"
+    ],
+    "skill_count": 20,
+    "script_count": 0,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "微信公众号（上传需账号）",
+      "知识星球（发布需账号）"
+    ],
+    "hosts": [
+      "example.com",
+      "github.com",
+      "hbr.org",
+      "mmbiz.qpic.cn"
+    ],
+    "omitted": [
+      {
+        "path": "references/07-人生上下文与原则文件-v3.md",
+        "reason": "个人档案或私人配置，改为使用者自填"
+      },
+      {
+        "path": "skills/公众号排版/references/爆款元素整理汇总.pdf",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/教知识文案/references/我的文案风格.pdf",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/教知识文案/references/教知识文案框架.pdf",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/教知识文案/references/爆款元素整理汇总.pdf",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/标题生成/references/爆款元素整理汇总.pdf",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/短视频内容创作方法论/references/课程SOP-短视频内容创作方法论-原文.md",
+        "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+      },
+      {
+        "path": "skills/聊观点文案/references/我的文案风格.pdf",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/聊观点文案/references/观点类文案框架.pdf",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "文件清单.md",
+        "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+      }
+    ],
+    "risk": "需注意",
+    "description": "统筹平台、人群、选题、正文、标题、排版与复盘。",
+    "type": "路由型"
+  },
+  {
+    "name": "扫地僧-方法论总控官",
+    "department": "01-总经办",
+    "path": "employees/01-总经办/扫地僧-方法论总控官",
+    "status": "正式岗位",
+    "entrypoints": [
+      "employees/01-总经办/扫地僧-方法论总控官/01-完整系统提示词.md",
+      "employees/01-总经办/扫地僧-方法论总控官/skills/AI七剑客私董会-SKILL.md",
+      "employees/01-总经办/扫地僧-方法论总控官/skills/AI员工启动-SKILL.md"
+    ],
+    "skill_count": 0,
+    "script_count": 0,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "微信公众号（上传需账号）",
+      "知识星球（发布需账号）"
+    ],
+    "hosts": [
+      "example.com"
+    ],
+    "omitted": [
+      {
+        "path": "SHA256SUMS.txt",
+        "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+      },
+      {
+        "path": "references/07-人生上下文与原则文件-v3.md",
+        "reason": "个人档案或私人配置，改为使用者自填"
+      },
+      {
+        "path": "references/14-对标样本库-口语化表达手法库.md",
+        "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+      },
+      {
+        "path": "文件清单.md",
+        "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+      }
+    ],
+    "risk": "需注意",
+    "description": "统一方法论、事实口径与交付验收标准。",
+    "type": "系统级"
+  },
+  {
+    "name": "王语嫣-陪跑诊断总顾问",
+    "department": "01-总经办",
+    "path": "employees/01-总经办/王语嫣-陪跑诊断总顾问",
+    "status": "正式岗位",
+    "entrypoints": [
+      "employees/01-总经办/王语嫣-陪跑诊断总顾问/02-完整系统提示词.md",
+      "employees/01-总经办/王语嫣-陪跑诊断总顾问/03-一键复制版-系统提示词.md",
+      "employees/01-总经办/王语嫣-陪跑诊断总顾问/07-技能包/SKILL.md"
+    ],
+    "skill_count": 1,
+    "script_count": 0,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "微信公众号（上传需账号）"
+    ],
+    "hosts": [],
+    "omitted": [],
+    "risk": "需注意",
+    "description": "统看定位、产品、内容三份底稿，判断先修哪一环。",
+    "type": "路由型"
+  },
+  {
+    "name": "令狐冲-短视频全链路操盘官",
+    "department": "02-内容生产中心",
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官",
+    "status": "正式岗位",
+    "entrypoints": [
+      "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/SKILL.md",
+      "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/skills/短视频逻辑延续检查/SKILL.md",
+      "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/skills/选题匹配爆款模板/SKILL.md"
+    ],
+    "skill_count": 38,
+    "script_count": 5,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "微信公众号（上传需账号）",
+      "知识星球（发布需账号）"
+    ],
+    "hosts": [
+      "127.0.0.1",
+      "channels.weixin.qq.com",
+      "example.com",
+      "www.douyin.com",
+      "www.w3.org"
+    ],
+    "omitted": [
+      {
+        "path": "references/人生上下文与原则文件-v3-20261210.md",
+        "reason": "个人档案或私人配置，改为使用者自填"
+      },
+      {
+        "path": "skills/dongge-shortvideo-decision/references/对标样本库.md",
+        "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+      },
+      {
+        "path": "skills/刻板印象翻转选题生成/references/原始课程节选.md",
+        "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+      },
+      {
+        "path": "skills/刻板印象翻转选题生成/references/课程SOP-商业概念拆解方法论-2026年8月18日.md",
+        "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+      },
+      {
+        "path": "skills/教知识文案/references/µêæτÜäµûçµíêΘúÄµá╝.pdf",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/教知识文案/references/µòÖτƒÑΦ»åµûçµíêµíåµ₧╢.pdf",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/教知识文案/references/τêåµ¼╛σàâτ┤áµò┤τÉåµ▒çµÇ╗.pdf",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/标题生成/references/爆款元素整理汇总.pdf",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/栋哥短视频总编/references/对标样本库.md",
+        "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+      },
+      {
+        "path": "skills/爆款标题生成助手/references/τêåµ¼╛σàâτ┤áµò┤τÉåµ▒çµÇ╗.pdf",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/短视频文稿结构生成器/references/原始课程节选.md",
+        "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+      },
+      {
+        "path": "skills/短视频文稿结构生成器/references/课程SOP-AI驱动内容创作与高效工作流实战课-2026年8月18日.md",
+        "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+      },
+      {
+        "path": "skills/短视频逻辑延续检查/references/课程SOP-AI高手的底层逻辑从提问决策到Skill实战-2026年8月18日.md",
+        "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+      },
+      {
+        "path": "skills/获客型短视频脚本生成/references/原始课程节选.md",
+        "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+      },
+      {
+        "path": "skills/获客型短视频脚本生成/references/课程SOP-短视频运营与直播实战答疑课完整版-2026年8月18日.md",
+        "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+      },
+      {
+        "path": "skills/选题兜底检测/references/课程SOP-AI与内容创作实战答疑课完整版-2026年8月18日.md",
+        "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+      },
+      {
+        "path": "skills/错误观点批量选题/references/原始课程节选.md",
+        "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+      },
+      {
+        "path": "skills/错误观点批量选题/references/课程SOP-商业概念拆解方法论-2026年8月18日.md",
+        "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+      }
+    ],
+    "risk": "需注意",
+    "description": "完成短视频定位、选题、标题、口播与内容配比。",
+    "type": "流水线型"
+  },
+  {
+    "name": "郭襄-知识星球发帖官",
+    "department": "02-内容生产中心",
+    "path": "employees/02-内容生产中心/郭襄-知识星球发帖官",
+    "status": "正式岗位",
+    "entrypoints": [
+      "employees/02-内容生产中心/郭襄-知识星球发帖官/AI员工完整指令.md",
+      "employees/02-内容生产中心/郭襄-知识星球发帖官/skills/知识星球发帖官/SKILL.md"
+    ],
+    "skill_count": 1,
+    "script_count": 1,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "知识星球（发布需账号）"
+    ],
+    "hosts": [
+      "...",
+      "example.com"
+    ],
+    "omitted": [
+      {
+        "path": "文件清单.json",
+        "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+      }
+    ],
+    "risk": "需注意",
+    "description": "将长文与复盘整理成知识星球发布草稿。",
+    "type": "专项型"
+  },
+  {
+    "name": "阿朱-朋友圈文案师",
+    "department": "02-内容生产中心",
+    "path": "employees/02-内容生产中心/阿朱-朋友圈文案师",
+    "status": "正式岗位",
+    "entrypoints": [
+      "employees/02-内容生产中心/阿朱-朋友圈文案师/xiaozhen-moments/SKILL.md",
+      "employees/02-内容生产中心/阿朱-朋友圈文案师/xiaozhen-moments/skills/朋友圈文案生成/SKILL.md",
+      "employees/02-内容生产中心/阿朱-朋友圈文案师/xiaozhen-moments/skills/短视频总编/SKILL.md"
+    ],
+    "skill_count": 6,
+    "script_count": 6,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "微信公众号（上传需账号）",
+      "知识星球（发布需账号）"
+    ],
+    "hosts": [
+      "example.com"
+    ],
+    "omitted": [
+      {
+        "path": "SHA256SUMS.txt",
+        "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+      },
+      {
+        "path": "xiaozhen-moments/provenance/采集配置.md.txt",
+        "reason": "个人档案或私人配置，改为使用者自填"
+      },
+      {
+        "path": "xiaozhen-moments/rules/人生上下文与原则文件-v3.md",
+        "reason": "个人档案或私人配置，改为使用者自填"
+      },
+      {
+        "path": "xiaozhen-moments/skills/短视频总编/references/对标样本库.md",
+        "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+      },
+      {
+        "path": "文件清单.md",
+        "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+      },
+      {
+        "path": "朋友圈AI员工构建全流程-城市年会版.pptx",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      }
+    ],
+    "risk": "需注意",
+    "description": "从真实素材筛选选题，撰写朋友圈文案。",
+    "type": "流水线型"
+  },
+  {
+    "name": "陈近南-GEO内容官",
+    "department": "02-内容生产中心",
+    "path": "employees/02-内容生产中心/陈近南-GEO内容官",
+    "status": "正式岗位",
+    "entrypoints": [
+      "employees/02-内容生产中心/陈近南-GEO内容官/SKILL.md",
+      "employees/02-内容生产中心/陈近南-GEO内容官/skills/dongge-geo-question-maker/SKILL.md",
+      "employees/02-内容生产中心/陈近南-GEO内容官/skills/dongge-geo-article-writer/SKILL.md"
+    ],
+    "skill_count": 3,
+    "script_count": 0,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "微信公众号（上传需账号）"
+    ],
+    "hosts": [],
+    "omitted": [],
+    "risk": "需注意",
+    "description": "整理 GEO 问题清单，撰写便于 AI 引用的文章。",
+    "type": "专项型"
+  },
+  {
+    "name": "韦小宝-每日热点选题侦察官",
+    "department": "02-内容生产中心",
+    "path": "employees/02-内容生产中心/韦小宝-每日热点选题侦察官",
+    "status": "正式岗位",
+    "entrypoints": [
+      "employees/02-内容生产中心/韦小宝-每日热点选题侦察官/01-完整系统提示词.md",
+      "employees/02-内容生产中心/韦小宝-每日热点选题侦察官/04-技能包/SKILL.md"
+    ],
+    "skill_count": 1,
+    "script_count": 1,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "微信公众号（上传需账号）"
+    ],
+    "hosts": [
+      "...",
+      "ai.zhudong.net",
+      "compworth.com",
+      "example.com",
+      "fervorai.dev",
+      "m.toutiao.com",
+      "nhip.verai.vn",
+      "web.lissin.com",
+      "www.aoyii.com",
+      "www.chinanews.com.cn",
+      "www.tmtpost.com"
+    ],
+    "omitted": [],
+    "risk": "需注意",
+    "description": "搜索近期 AI 热点，提供候选选题与来源。",
+    "type": "专项型"
+  },
+  {
+    "name": "黄蓉-公众号文章制作官",
+    "department": "02-内容生产中心",
+    "path": "employees/02-内容生产中心/黄蓉-公众号文章制作官",
+    "status": "正式岗位",
+    "entrypoints": [
+      "employees/02-内容生产中心/黄蓉-公众号文章制作官/xiaoli-gzh/SKILL.md",
+      "employees/02-内容生产中心/黄蓉-公众号文章制作官/xiaoli-gzh/skills/文章制作官/SKILL.md",
+      "employees/02-内容生产中心/黄蓉-公众号文章制作官/xiaoli-gzh/skills/开篇模板匹配器/SKILL.md"
+    ],
+    "skill_count": 6,
+    "script_count": 9,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "微信公众号（上传需账号）",
+      "redfox.hk 敏感词检测 API（上传正文）",
+      "Pillow（图像处理）"
+    ],
+    "hosts": [
+      "...",
+      "127.0.0.1",
+      "api.star-history.com",
+      "claude.ai",
+      "example.com",
+      "fsf.org",
+      "github.com",
+      "img.shields.io",
+      "mmbiz.qpic.cn",
+      "mp.weixin.qq.com",
+      "origin.picgo.net",
+      "placehold.co",
+      "placehold.orence.net",
+      "redfox.hk",
+      "schemas.openxmlformats.org",
+      "www.gnu.org",
+      "www.star-history.com"
+    ],
+    "omitted": [
+      {
+        "path": "SHA256SUMS.txt",
+        "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+      },
+      {
+        "path": "xiaoli-gzh/rules/人生上下文与原则文件-v3.md",
+        "reason": "个人档案或私人配置，改为使用者自填"
+      },
+      {
+        "path": "文件清单.md",
+        "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+      }
+    ],
+    "risk": "需注意",
+    "description": "制作公众号文章、排版与草稿箱交付。",
+    "type": "流水线型"
+  },
+  {
+    "name": "小龙女-视频剪辑师",
+    "department": "03-视觉制作中心",
+    "path": "employees/03-视觉制作中心/小龙女-视频剪辑师",
+    "status": "正式岗位",
+    "entrypoints": [
+      "employees/03-视觉制作中心/小龙女-视频剪辑师/AI员工完整指令.md",
+      "employees/03-视觉制作中心/小龙女-视频剪辑师/skills/dongge-minimal-diagram-editor/SKILL.md",
+      "employees/03-视觉制作中心/小龙女-视频剪辑师/skills/title-generator/SKILL.md"
+    ],
+    "skill_count": 3,
+    "script_count": 0,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "微信公众号（上传需账号）"
+    ],
+    "hosts": [],
+    "omitted": [
+      {
+        "path": "skills/dongge-minimal-diagram-editor/assets/reference-body.jpg",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/dongge-minimal-diagram-editor/assets/reference-cover.png",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/dongge-minimal-diagram-editor/assets/reference-opening.jpg",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/dongge-minimal-diagram-editor/assets/reference-transition.jpg",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "文件清单.json",
+        "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+      }
+    ],
+    "risk": "需注意",
+    "description": "口播剪辑、字幕、图解动效与封面制作。",
+    "type": "流水线型"
+  },
+  {
+    "name": "杨过-访谈视频剪辑师",
+    "department": "03-视觉制作中心",
+    "path": "employees/03-视觉制作中心/杨过-访谈视频剪辑师",
+    "status": "正式岗位",
+    "entrypoints": [
+      "employees/03-视觉制作中心/杨过-访谈视频剪辑师/skills/标题生成/SKILL.md",
+      "employees/03-视觉制作中心/杨过-访谈视频剪辑师/skills/dongge-moments-agent/SKILL.md",
+      "employees/03-视觉制作中心/杨过-访谈视频剪辑师/skills/dongge-interview-editor/SKILL.md"
+    ],
+    "skill_count": 3,
+    "script_count": 1,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "微信公众号（上传需账号）"
+    ],
+    "hosts": [],
+    "omitted": [
+      {
+        "path": "skills/dongge-interview-editor/references/evidence/first-frame.png",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/dongge-interview-editor/references/evidence/identity-approved-yellow-20261208.png",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/dongge-interview-editor/references/evidence/identity-reference.png",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/dongge-interview-editor/references/evidence/key-128.png",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/dongge-interview-editor/references/evidence/key-240.png",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/dongge-interview-editor/references/evidence/key-74.png",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/dongge-interview-editor/references/evidence/last-frame.png",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/dongge-interview-editor/references/evidence/motion-chapter2.jpg",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/dongge-interview-editor/references/evidence/motion-entry-1.jpg",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/dongge-interview-editor/references/evidence/motion-number.jpg",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/dongge-interview-editor/references/evidence/motion-stamp.jpg",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/dongge-interview-editor/references/evidence/user-caption-reference.png",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/标题生成/references/爆款元素整理汇总.pdf",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      }
+    ],
+    "risk": "需注意",
+    "description": "多嘉宾访谈精剪与包装。",
+    "type": "流水线型"
+  },
+  {
+    "name": "双儿-私教会谈复盘官",
+    "department": "04-教学陪跑中心",
+    "path": "employees/04-教学陪跑中心/双儿-私教会谈复盘官",
+    "status": "正式岗位",
+    "entrypoints": [
+      "employees/04-教学陪跑中心/双儿-私教会谈复盘官/01-完整系统提示词.md",
+      "employees/04-教学陪跑中心/双儿-私教会谈复盘官/04-技能包/SKILL.md"
+    ],
+    "skill_count": 1,
+    "script_count": 1,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "微信公众号（上传需账号）",
+      "Pillow（图像处理）"
+    ],
+    "hosts": [],
+    "omitted": [
+      {
+        "path": "07-示例产出/card-example.png",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "07-示例产出/card-example_preview.png",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      }
+    ],
+    "risk": "需注意",
+    "description": "将私教会谈整理成纪要、复盘与行动清单。",
+    "type": "流水线型"
+  },
+  {
+    "name": "胡青牛-定位诊断官",
+    "department": "04-教学陪跑中心",
+    "path": "employees/04-教学陪跑中心/胡青牛-定位诊断官",
+    "status": "正式岗位",
+    "entrypoints": [
+      "employees/04-教学陪跑中心/胡青牛-定位诊断官/01-完整系统提示词.md",
+      "employees/04-教学陪跑中心/胡青牛-定位诊断官/04-技能包/SKILL.md"
+    ],
+    "skill_count": 1,
+    "script_count": 0,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "微信公众号（上传需账号）"
+    ],
+    "hosts": [],
+    "omitted": [],
+    "risk": "需注意",
+    "description": "诊断定位与目标客户底稿，给出收窄动作。",
+    "type": "专项型"
+  },
+  {
+    "name": "萧峰-爆款短视频内容策略官",
+    "department": "04-教学陪跑中心",
+    "path": "employees/04-教学陪跑中心/萧峰-爆款短视频内容策略官",
+    "status": "正式岗位",
+    "entrypoints": [
+      "employees/04-教学陪跑中心/萧峰-爆款短视频内容策略官/01-完整系统提示词.md",
+      "employees/04-教学陪跑中心/萧峰-爆款短视频内容策略官/04-技能包/SKILL.md"
+    ],
+    "skill_count": 1,
+    "script_count": 0,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "微信公众号（上传需账号）"
+    ],
+    "hosts": [],
+    "omitted": [],
+    "risk": "需注意",
+    "description": "诊断短视频选题、结构、钩子与内容策略。",
+    "type": "专项型"
+  },
+  {
+    "name": "虚竹-教学SOP整理官",
+    "department": "04-教学陪跑中心",
+    "path": "employees/04-教学陪跑中心/虚竹-教学SOP整理官",
+    "status": "正式岗位",
+    "entrypoints": [
+      "employees/04-教学陪跑中心/虚竹-教学SOP整理官/AI员工完整指令.md",
+      "employees/04-教学陪跑中心/虚竹-教学SOP整理官/skills/孵化营SOP整理官/SKILL.md"
+    ],
+    "skill_count": 1,
+    "script_count": 3,
+    "services": [
+      "飞书文档/机器人（需自己授权）"
+    ],
+    "hosts": [
+      "www.w3.org"
+    ],
+    "omitted": [
+      {
+        "path": "文件清单.md",
+        "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+      }
+    ],
+    "risk": "需注意",
+    "description": "把课堂记录整理为可照做的教学 SOP。",
+    "type": "流水线型"
+  },
+  {
+    "name": "郭靖-产品阶梯教练",
+    "department": "04-教学陪跑中心",
+    "path": "employees/04-教学陪跑中心/郭靖-产品阶梯教练",
+    "status": "正式岗位",
+    "entrypoints": [
+      "employees/04-教学陪跑中心/郭靖-产品阶梯教练/01-完整系统提示词.md",
+      "employees/04-教学陪跑中心/郭靖-产品阶梯教练/04-技能包/SKILL.md"
+    ],
+    "skill_count": 1,
+    "script_count": 0,
+    "services": [
+      "飞书文档/机器人（需自己授权）"
+    ],
+    "hosts": [],
+    "omitted": [],
+    "risk": "需注意",
+    "description": "诊断产品阶梯、利润与成交路径。",
+    "type": "专项型"
+  },
+  {
+    "name": "风清扬-深度复盘主编",
+    "department": "04-教学陪跑中心",
+    "path": "employees/04-教学陪跑中心/风清扬-深度复盘主编",
+    "status": "正式岗位",
+    "entrypoints": [
+      "employees/04-教学陪跑中心/风清扬-深度复盘主编/01-体系与提示词.md",
+      "employees/04-教学陪跑中心/风清扬-深度复盘主编/星野·复盘主编-SKILL.md",
+      "employees/04-教学陪跑中心/风清扬-深度复盘主编/references/minutes-review-sop/SKILL.md"
+    ],
+    "skill_count": 1,
+    "script_count": 3,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "微信公众号（上传需账号）",
+      "知识星球（发布需账号）"
+    ],
+    "hosts": [
+      "127.0.0.1",
+      "example.com",
+      "www.doubao.com",
+      "www.w3.org"
+    ],
+    "omitted": [
+      {
+        "path": "04-主人偏好与人格.md",
+        "reason": "个人档案或私人配置，改为使用者自填"
+      },
+      {
+        "path": "SHA256SUMS.txt",
+        "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+      }
+    ],
+    "risk": "需注意",
+    "description": "把长素材组织成深度复盘与系列内容。",
+    "type": "流水线型"
+  },
+  {
+    "name": "令狐冲-备选01-小满·短视频文案",
+    "department": "05-同岗旧版备选（不计入18人）",
+    "path": "archive/05-同岗旧版备选（不计入18人）/令狐冲-备选01-小满·短视频文案",
+    "status": "历史备选",
+    "entrypoints": [
+      "archive/05-同岗旧版备选（不计入18人）/令狐冲-备选01-小满·短视频文案/SKILL.md"
+    ],
+    "skill_count": 1,
+    "script_count": 2,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "微信公众号（上传需账号）",
+      "知识星球（发布需账号）"
+    ],
+    "hosts": [],
+    "omitted": [
+      {
+        "path": "references/11-对标样本库.md",
+        "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+      },
+      {
+        "path": "references/12-人生原则与表达风格.md",
+        "reason": "个人档案或私人配置，改为使用者自填"
+      }
+    ],
+    "risk": "需注意",
+    "description": "完成短视频定位、选题、标题、口播与内容配比。",
+    "type": "流水线型"
+  },
+  {
+    "name": "令狐冲-备选02-小砚-短视频总编",
+    "department": "05-同岗旧版备选（不计入18人）",
+    "path": "archive/05-同岗旧版备选（不计入18人）/令狐冲-备选02-小砚-短视频总编",
+    "status": "历史备选",
+    "entrypoints": [
+      "archive/05-同岗旧版备选（不计入18人）/令狐冲-备选02-小砚-短视频总编/AI员工完整指令.md",
+      "archive/05-同岗旧版备选（不计入18人）/令狐冲-备选02-小砚-短视频总编/skills/栋哥短视频总编/SKILL.md",
+      "archive/05-同岗旧版备选（不计入18人）/令狐冲-备选02-小砚-短视频总编/skills/AI员工启动/SKILL.md"
+    ],
+    "skill_count": 3,
+    "script_count": 4,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "微信公众号（上传需账号）",
+      "知识星球（发布需账号）"
+    ],
+    "hosts": [
+      "example.com",
+      "www.w3.org"
+    ],
+    "omitted": [
+      {
+        "path": "SHA256SUMS.txt",
+        "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+      },
+      {
+        "path": "skills/dongge-shortvideo-decision/references/对标样本库.md",
+        "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+      },
+      {
+        "path": "skills/栋哥短视频总编/references/对标样本库.md",
+        "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+      },
+      {
+        "path": "文件清单.json",
+        "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+      }
+    ],
+    "risk": "需注意",
+    "description": "完成短视频定位、选题、标题、口播与内容配比。",
+    "type": "流水线型"
+  },
+  {
+    "name": "令狐冲-备选03-阿深-短视频编导",
+    "department": "05-同岗旧版备选（不计入18人）",
+    "path": "archive/05-同岗旧版备选（不计入18人）/令狐冲-备选03-阿深-短视频编导",
+    "status": "历史备选",
+    "entrypoints": [
+      "archive/05-同岗旧版备选（不计入18人）/令狐冲-备选03-阿深-短视频编导/SKILL.md"
+    ],
+    "skill_count": 1,
+    "script_count": 3,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "微信公众号（上传需账号）",
+      "知识星球（发布需账号）"
+    ],
+    "hosts": [
+      "127.0.0.1",
+      "channels.weixin.qq.com",
+      "example.com",
+      "www.douyin.com",
+      "www.w3.org"
+    ],
+    "omitted": [
+      {
+        "path": "references/对标样本库.md",
+        "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+      }
+    ],
+    "risk": "需注意",
+    "description": "完成短视频定位、选题、标题、口播与内容配比。",
+    "type": "流水线型"
+  },
+  {
+    "name": "小龙女-备选01-小映-口播视频剪辑与发布文案",
+    "department": "05-同岗旧版备选（不计入18人）",
+    "path": "archive/05-同岗旧版备选（不计入18人）/小龙女-备选01-小映-口播视频剪辑与发布文案",
+    "status": "历史备选",
+    "entrypoints": [
+      "archive/05-同岗旧版备选（不计入18人）/小龙女-备选01-小映-口播视频剪辑与发布文案/skills/2026-12-22-dongge-ziyao-talk/SKILL.md",
+      "archive/05-同岗旧版备选（不计入18人）/小龙女-备选01-小映-口播视频剪辑与发布文案/skills/2026-12-22-dongge-ziyao-talk/references/朋友圈文案生成/SKILL.md",
+      "archive/05-同岗旧版备选（不计入18人）/小龙女-备选01-小映-口播视频剪辑与发布文案/skills/2026-12-22-dongge-ziyao-talk/references/标题生成/SKILL.md"
+    ],
+    "skill_count": 3,
+    "script_count": 9,
+    "services": [
+      "微信公众号（上传需账号）",
+      "FFmpeg / FFprobe（本机媒体处理）",
+      "faster-whisper（转写模型可能需下载）",
+      "Pillow（图像处理）"
+    ],
+    "hosts": [
+      "scripts.sil.org",
+      "www.adobe.com"
+    ],
+    "omitted": [
+      {
+        "path": "skills/2026-12-22-dongge-ziyao-talk/assets/fonts/NotoSansSC.ttf",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/2026-12-22-dongge-ziyao-talk/assets/reference-13441784018116673/entrance.wav",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/2026-12-22-dongge-ziyao-talk/assets/reference-13441784018116673/row.wav",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "skills/2026-12-22-dongge-ziyao-talk/references/标题生成/references/爆款元素整理汇总.pdf",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      }
+    ],
+    "risk": "需注意",
+    "description": "口播剪辑、字幕、图解动效与封面制作。",
+    "type": "流水线型"
+  },
+  {
+    "name": "阿朱-备选01-小圈-写朋友圈",
+    "department": "05-同岗旧版备选（不计入18人）",
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选01-小圈-写朋友圈",
+    "status": "历史备选",
+    "entrypoints": [
+      "archive/05-同岗旧版备选（不计入18人）/阿朱-备选01-小圈-写朋友圈/dongge-moments-agent/SKILL.md"
+    ],
+    "skill_count": 1,
+    "script_count": 4,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "微信公众号（上传需账号）"
+    ],
+    "hosts": [
+      "example.com"
+    ],
+    "omitted": [
+      {
+        "path": "SHA256SUMS.txt",
+        "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+      },
+      {
+        "path": "dongge-moments-agent/assets/dongge-private.config.json",
+        "reason": "个人档案或私人配置，改为使用者自填"
+      },
+      {
+        "path": "dongge-moments-agent/provenance/采集配置.md.txt",
+        "reason": "个人档案或私人配置，改为使用者自填"
+      },
+      {
+        "path": "写朋友圈·小圈-AI员工构建全流程.pptx",
+        "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+      },
+      {
+        "path": "文件清单.md",
+        "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+      }
+    ],
+    "risk": "需注意",
+    "description": "从真实素材筛选选题，撰写朋友圈文案。",
+    "type": "流水线型"
+  },
+  {
+    "name": "阿朱-备选02-小墨-朋友圈文案官",
+    "department": "05-同岗旧版备选（不计入18人）",
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选02-小墨-朋友圈文案官",
+    "status": "历史备选",
+    "entrypoints": [
+      "archive/05-同岗旧版备选（不计入18人）/阿朱-备选02-小墨-朋友圈文案官/01-完整系统提示词.md",
+      "archive/05-同岗旧版备选（不计入18人）/阿朱-备选02-小墨-朋友圈文案官/04-技能包/SKILL.md"
+    ],
+    "skill_count": 1,
+    "script_count": 0,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "微信公众号（上传需账号）"
+    ],
+    "hosts": [],
+    "omitted": [
+      {
+        "path": "03-知识库/06-人生上下文与原则.md",
+        "reason": "个人档案或私人配置，改为使用者自填"
+      }
+    ],
+    "risk": "需注意",
+    "description": "从真实素材筛选选题，撰写朋友圈文案。",
+    "type": "流水线型"
+  },
+  {
+    "name": "阿朱-备选03-小真-朋友圈文案师旧版",
+    "department": "05-同岗旧版备选（不计入18人）",
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选03-小真-朋友圈文案师旧版",
+    "status": "历史备选",
+    "entrypoints": [
+      "archive/05-同岗旧版备选（不计入18人）/阿朱-备选03-小真-朋友圈文案师旧版/xiaozhen-moments/SKILL.md",
+      "archive/05-同岗旧版备选（不计入18人）/阿朱-备选03-小真-朋友圈文案师旧版/xiaozhen-moments/skills/朋友圈文案生成/SKILL.md",
+      "archive/05-同岗旧版备选（不计入18人）/阿朱-备选03-小真-朋友圈文案师旧版/xiaozhen-moments/skills/文案体检/SKILL.md"
+    ],
+    "skill_count": 5,
+    "script_count": 4,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "微信公众号（上传需账号）",
+      "知识星球（发布需账号）"
+    ],
+    "hosts": [
+      "example.com"
+    ],
+    "omitted": [
+      {
+        "path": "SHA256SUMS.txt",
+        "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+      },
+      {
+        "path": "xiaozhen-moments/provenance/采集配置.md.txt",
+        "reason": "个人档案或私人配置，改为使用者自填"
+      },
+      {
+        "path": "文件清单.md",
+        "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+      }
+    ],
+    "risk": "需注意",
+    "description": "从真实素材筛选选题，撰写朋友圈文案。",
+    "type": "流水线型"
+  },
+  {
+    "name": "风清扬-备选01-万米-深度复盘官",
+    "department": "05-同岗旧版备选（不计入18人）",
+    "path": "archive/05-同岗旧版备选（不计入18人）/风清扬-备选01-万米-深度复盘官",
+    "status": "历史备选",
+    "entrypoints": [
+      "archive/05-同岗旧版备选（不计入18人）/风清扬-备选01-万米-深度复盘官/AI员工完整指令.md",
+      "archive/05-同岗旧版备选（不计入18人）/风清扬-备选01-万米-深度复盘官/skills/minutes-review-sop/SKILL.md"
+    ],
+    "skill_count": 1,
+    "script_count": 2,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "微信公众号（上传需账号）"
+    ],
+    "hosts": [
+      "www.w3.org"
+    ],
+    "omitted": [
+      {
+        "path": "文件清单.json",
+        "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+      },
+      {
+        "path": "文件清单.md",
+        "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+      }
+    ],
+    "risk": "需注意",
+    "description": "把长素材组织成深度复盘与系列内容。",
+    "type": "流水线型"
+  },
+  {
+    "name": "风清扬-备选02-观澜-峰会复盘主编",
+    "department": "05-同岗旧版备选（不计入18人）",
+    "path": "archive/05-同岗旧版备选（不计入18人）/风清扬-备选02-观澜-峰会复盘主编",
+    "status": "历史备选",
+    "entrypoints": [
+      "archive/05-同岗旧版备选（不计入18人）/风清扬-备选02-观澜-峰会复盘主编/观澜·峰会复盘主编-SKILL.md",
+      "archive/05-同岗旧版备选（不计入18人）/风清扬-备选02-观澜-峰会复盘主编/skills/峰会复盘报告制作官/SKILL.md"
+    ],
+    "skill_count": 1,
+    "script_count": 0,
+    "services": [
+      "飞书文档/机器人（需自己授权）",
+      "微信公众号（上传需账号）",
+      "知识星球（发布需账号）"
+    ],
+    "hosts": [
+      "example.com"
+    ],
+    "omitted": [
+      {
+        "path": "06-主人偏好与人格（脱敏版）.md",
+        "reason": "个人档案或私人配置，改为使用者自填"
+      },
+      {
+        "path": "SHA256SUMS.txt",
+        "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+      },
+      {
+        "path": "references/06-深圳峰会复盘-样本全文.md",
+        "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+      },
+      {
+        "path": "文件清单.md",
+        "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+      }
+    ],
+    "risk": "需注意",
+    "description": "把长素材组织成深度复盘与系列内容。",
+    "type": "流水线型"
+  }
+]

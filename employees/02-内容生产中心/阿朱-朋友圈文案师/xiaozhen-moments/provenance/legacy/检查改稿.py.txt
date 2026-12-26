@@ -1,0 +1,111 @@
+from pathlib import Path
+from datetime import datetime
+from zoneinfo import ZoneInfo
+import re, json, hashlib, difflib
+ROOT=Path(__file__).resolve().parents[2]
+TZ=ZoneInfo('Asia/Shanghai')
+def clean(s):
+ return re.sub(r'<!--.*?-->','',s,flags=re.S).strip()
+def section(body,name):
+ m=re.search(r'^### '+re.escape(name)+r'\s*\n(.*?)(?=^### |\Z)',body,re.M|re.S)
+ return clean(m[1]) if m else ''
+def parse(text):
+ out=[]
+ for m in re.finditer(r'^## (\d{2})｜([^\n]+)\n(.*?)(?=^## |\Z)',text,re.M|re.S):
+  body=m[3];final=section(body,'主人定稿')
+  confirmed=bool(re.search(r'^- \[[xX]\] 主人已逐条编辑并确认本条定稿\s*$',body,re.M))
+  out.append(dict(number=m[1],title=m[2],initial=section(body,'AI初稿'),final=final,note=section(body,'改动说明'),confirmed=confirmed))
+ return out
+
+def main():
+ now=datetime.now(TZ); latest={}
+ for p in (ROOT/'03 初稿审阅').glob('*.md'):
+  m=re.fullmatch(r'(\d{4}-\d{2}-\d{2}) 朋友圈定稿(?: [vV](\d+))?\.md',p.name)
+  if m:
+   date=m[1];ver=int(m[2] or 1)
+   latest[(date,ver)]=(ver,p)
+ rows=[];pending=[];confirmed_count=0;done=0;current=[];final_links=[]
+ for (date,record_no),(ver,p) in sorted(latest.items(),reverse=True):
+  items=parse(p.read_text())
+  if date==now.strftime('%Y-%m-%d'):current.extend(items)
+  for item in items:
+   if not item['confirmed']:continue
+   if not item['final'] or item['final'] in ['待补充','待填写','待定稿']:
+    pending.append(f'{date} 第{item["number"]}条：已勾选，但定稿为空或仍为占位文字，不能处理。');continue
+   confirmed_count+=1
+   payload=json.dumps([date,item['number'],item['initial'],item['final'],item['note']],ensure_ascii=False)
+   digest=hashlib.sha256(payload.encode()).hexdigest()
+   target=ROOT/'05 运营复盘/每日改稿对比'/f'{date} 第{item["number"]}条 {digest[:12]}.md'
+   if not target.exists():
+    diff='\n'.join(difflib.unified_diff(item['initial'].splitlines(),item['final'].splitlines(),fromfile='AI初稿',tofile='主人定稿',lineterm='')) or '正文未改动。'
+    note=f'''# {date} 第{item['number']}条｜{item['title']}
+
+- 对比哈希：{digest}
+- 来源版本：V{ver}
+- 来源：[[主人朋友圈/03 初稿审阅/{p.name}# {item['number']}｜{item['title']}]]
+- 检查时间：{now.isoformat(timespec='seconds')}
+- 分析状态：待分析
+- 偏好状态：待判断，不直接升级为固定规则
+
+## AI初稿快照
+
+{item['initial']}
+
+## 主人定稿快照
+
+{item['final']}
+
+## 用户改动说明
+
+{item['note']}
+
+## 逐行差异
+
+```diff
+{diff}
+```
+
+## AI差异分析
+
+待自动化根据上下文分析：删了什么、改了什么、为何修改、是事实纠错还是表达偏好。
+
+## 踩坑与规则去向
+
+待分析。不得仅凭一次措辞变化猜测用户的永久偏好。
+'''
+    target.write_text(note)
+   if '- 分析状态：已完成' in target.read_text():done+=1
+   else:pending.append(f'[[主人朋友圈/05 运营复盘/每日改稿对比/{target.name}|{date} 第{item["number"]}条待分析]]')
+  approved=[x for x in items if x['confirmed'] and x['final'] and x['final'] not in ['待补充','待填写','待定稿']]
+  if approved:
+   outdir=ROOT/'04 主人定稿';outdir.mkdir(exist_ok=True)
+   content=f'# {date} 主人定稿\n\n'+'\n\n'.join(f"## {x['number']}｜{x['title']}\n\n{x['final']}" for x in approved)+'\n'
+   finalfile=outdir/f'{date} 主人定稿 V{record_no}.md'
+   if finalfile.exists() and finalfile.read_text()!=content:
+    backup=ROOT/'08 历史归档'/'定稿修改历史';backup.mkdir(parents=True,exist_ok=True)
+    previous=backup/(finalfile.stem+' '+now.strftime('%Y%m%d-%H%M%S-%f')+'.md')
+    previous.write_text(finalfile.read_text())
+   if not finalfile.exists() or finalfile.read_text()!=content:finalfile.write_text(content)
+   final_links.append(f'- [[主人朋友圈/04 主人定稿/{finalfile.name}|{date} 已确认正文（{len(approved)}条）]]')
+  rows.append(f'| {date} | V{ver} | {len(items)} | {sum(bool(x["final"]) and x["confirmed"] for x in items)} |')
+ today=now.strftime('%Y-%m-%d')
+ state=f'''# 自动化运行状态
+
+- 最近实际检查：{now.strftime('%Y-%m-%d %H:%M:%S')}（北京时间）
+- 今日候选：{len(current)}条 / 目标3条
+- 历史及今日已确认有效定稿：{confirmed_count}条
+- 已完成改稿分析：{done}条
+- 待处理：{len(pending)}项
+- 本检查仅扫描本地、生成差异记录，不发送消息、不标记微信已发布。
+
+## 独立记录扫描
+
+| 日期 | 条目编号 | 候选数 | 有效定稿数 |
+|---|---|---|---|
+'''+ '\n'.join(rows)+'\n\n## 待处理原因与入口\n\n'+ ('\n'.join('- '+x for x in pending) if pending else '没有已确认且待分析的改稿。填写日稿的“主人定稿”并勾选确认后，下次检查才进入复盘。')+'\n'
+ (ROOT/'04 主人定稿/定稿索引.md').write_text('# 主人定稿\n\n'+('\n'.join(final_links) if final_links else '当前没有有效的已确认定稿。填写正文并勾选确认后，在下次检查时生成每日纯正文文件。')+'\n\n历史版本保留。已定稿不等于已推送或已发布。\n')
+ comparisons=sorted((ROOT/'05 运营复盘/每日改稿对比').glob('* 第*条 *.md'))
+ (ROOT/'05 运营复盘/每日改稿对比/对比索引.md').write_text('# 每日改稿对比\n\n'+('\n'.join(f'- [[主人朋友圈/05 运营复盘/每日改稿对比/{p.name}]]' for p in comparisons) if comparisons else '等待真实已确认定稿。')+'\n')
+ (ROOT/'07 自动化/运行状态.md').write_text(state)
+ print(state)
+if __name__=='__main__':main()

@@ -1,0 +1,747 @@
+[
+  {
+    "path": "employees/01-总经办/张无忌-内容创作总控官/references/04-短视频方法论-速查版.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/01-总经办/张无忌-内容创作总控官/references/06-对标口播-句长与断句量化风格.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/01-总经办/张无忌-内容创作总控官/references/07-人生上下文与原则文件-v3.md",
+    "action": "excluded",
+    "reason": "个人档案或私人配置，改为使用者自填"
+  },
+  {
+    "path": "employees/01-总经办/张无忌-内容创作总控官/skills/公众号排版/references/爆款元素整理汇总.pdf",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/01-总经办/张无忌-内容创作总控官/skills/教知识文案/references/我的文案风格.pdf",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/01-总经办/张无忌-内容创作总控官/skills/教知识文案/references/教知识文案框架.pdf",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/01-总经办/张无忌-内容创作总控官/skills/教知识文案/references/爆款元素整理汇总.pdf",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/01-总经办/张无忌-内容创作总控官/skills/标题生成/references/爆款元素整理汇总.pdf",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/01-总经办/张无忌-内容创作总控官/skills/知识星球发帖/references/SOP原文.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/01-总经办/张无忌-内容创作总控官/skills/短视频内容创作方法论/references/课程SOP-短视频内容创作方法论-原文.md",
+    "action": "excluded",
+    "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+  },
+  {
+    "path": "employees/01-总经办/张无忌-内容创作总控官/skills/聊观点文案/references/我的文案风格.pdf",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/01-总经办/张无忌-内容创作总控官/skills/聊观点文案/references/观点类文案框架.pdf",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/01-总经办/张无忌-内容创作总控官/文件清单.md",
+    "action": "excluded",
+    "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+  },
+  {
+    "path": "employees/01-总经办/扫地僧-方法论总控官/SHA256SUMS.txt",
+    "action": "excluded",
+    "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+  },
+  {
+    "path": "employees/01-总经办/扫地僧-方法论总控官/references/04-栋哥短视频方法论-速查版.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/01-总经办/扫地僧-方法论总控官/references/06-对标口播-句长与断句量化风格.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/01-总经办/扫地僧-方法论总控官/references/07-人生上下文与原则文件-v3.md",
+    "action": "excluded",
+    "reason": "个人档案或私人配置，改为使用者自填"
+  },
+  {
+    "path": "employees/01-总经办/扫地僧-方法论总控官/references/14-对标样本库-口语化表达手法库.md",
+    "action": "excluded",
+    "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+  },
+  {
+    "path": "employees/01-总经办/扫地僧-方法论总控官/skills/AI员工调度官-SKILL.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/01-总经办/扫地僧-方法论总控官/文件清单.md",
+    "action": "excluded",
+    "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+  },
+  {
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/references/人生上下文与原则文件-v3-20261210.md",
+    "action": "excluded",
+    "reason": "个人档案或私人配置，改为使用者自填"
+  },
+  {
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/references/对标口播-句长与断句量化风格.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/references/栋哥短视频方法论-速查版.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/skills/dongge-shortvideo-decision/references/对标样本库.md",
+    "action": "excluded",
+    "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+  },
+  {
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/skills/刻板印象翻转选题生成/references/原始课程节选.md",
+    "action": "excluded",
+    "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+  },
+  {
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/skills/刻板印象翻转选题生成/references/课程SOP-商业概念拆解方法论-2026年8月18日.md",
+    "action": "excluded",
+    "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+  },
+  {
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/skills/教知识文案/references/µêæτÜäµûçµíêΘúÄµá╝.pdf",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/skills/教知识文案/references/µòÖτƒÑΦ»åµûçµíêµíåµ₧╢.pdf",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/skills/教知识文案/references/τêåµ¼╛σàâτ┤áµò┤τÉåµ▒çµÇ╗.pdf",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/skills/标题生成/references/爆款元素整理汇总.pdf",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/skills/栋哥短视频总编/references/对标样本库.md",
+    "action": "excluded",
+    "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+  },
+  {
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/skills/栋哥视频号数据分析AI员工/SKILL.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/skills/栋哥视频号数据分析AI员工/references/context-and-advice.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/skills/爆款标题生成助手/references/τêåµ¼╛σàâτ┤áµò┤τÉåµ▒çµÇ╗.pdf",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/skills/短视频文稿结构生成器/references/原始课程节选.md",
+    "action": "excluded",
+    "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+  },
+  {
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/skills/短视频文稿结构生成器/references/课程SOP-AI驱动内容创作与高效工作流实战课-2026年8月18日.md",
+    "action": "excluded",
+    "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+  },
+  {
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/skills/短视频逻辑延续检查/references/课程SOP-AI高手的底层逻辑从提问决策到Skill实战-2026年8月18日.md",
+    "action": "excluded",
+    "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+  },
+  {
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/skills/获客型短视频脚本生成/references/原始课程节选.md",
+    "action": "excluded",
+    "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+  },
+  {
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/skills/获客型短视频脚本生成/references/课程SOP-短视频运营与直播实战答疑课完整版-2026年8月18日.md",
+    "action": "excluded",
+    "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+  },
+  {
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/skills/选题兜底检测/references/课程SOP-AI与内容创作实战答疑课完整版-2026年8月18日.md",
+    "action": "excluded",
+    "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+  },
+  {
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/skills/错误观点批量选题/references/原始课程节选.md",
+    "action": "excluded",
+    "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+  },
+  {
+    "path": "employees/02-内容生产中心/令狐冲-短视频全链路操盘官/skills/错误观点批量选题/references/课程SOP-商业概念拆解方法论-2026年8月18日.md",
+    "action": "excluded",
+    "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+  },
+  {
+    "path": "employees/02-内容生产中心/郭襄-知识星球发帖官/config/使用者配置.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/02-内容生产中心/郭襄-知识星球发帖官/references/成品示例-短文.html",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/02-内容生产中心/郭襄-知识星球发帖官/文件清单.json",
+    "action": "excluded",
+    "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+  },
+  {
+    "path": "employees/02-内容生产中心/阿朱-朋友圈文案师/SHA256SUMS.txt",
+    "action": "excluded",
+    "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+  },
+  {
+    "path": "employees/02-内容生产中心/阿朱-朋友圈文案师/xiaozhen-moments/provenance/07 自动化/执行规则.md.txt",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/02-内容生产中心/阿朱-朋友圈文案师/xiaozhen-moments/provenance/AGENTS.md.txt",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/02-内容生产中心/阿朱-朋友圈文案师/xiaozhen-moments/provenance/legacy/同步飞书灵感.py.txt",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/02-内容生产中心/阿朱-朋友圈文案师/xiaozhen-moments/provenance/朋友圈运营SOP.md.txt",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/02-内容生产中心/阿朱-朋友圈文案师/xiaozhen-moments/provenance/采集配置.md.txt",
+    "action": "excluded",
+    "reason": "个人档案或私人配置，改为使用者自填"
+  },
+  {
+    "path": "employees/02-内容生产中心/阿朱-朋友圈文案师/xiaozhen-moments/provenance/飞书AI员工配置.md.txt",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/02-内容生产中心/阿朱-朋友圈文案师/xiaozhen-moments/rules/人生上下文与原则文件-v3.md",
+    "action": "excluded",
+    "reason": "个人档案或私人配置，改为使用者自填"
+  },
+  {
+    "path": "employees/02-内容生产中心/阿朱-朋友圈文案师/xiaozhen-moments/rules/短视频方法论-速查版.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/02-内容生产中心/阿朱-朋友圈文案师/xiaozhen-moments/skills/短视频总编/references/对标样本库.md",
+    "action": "excluded",
+    "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+  },
+  {
+    "path": "employees/02-内容生产中心/阿朱-朋友圈文案师/文件清单.md",
+    "action": "excluded",
+    "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+  },
+  {
+    "path": "employees/02-内容生产中心/阿朱-朋友圈文案师/朋友圈AI员工构建全流程-城市年会版.pptx",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/02-内容生产中心/黄蓉-公众号文章制作官/SHA256SUMS.txt",
+    "action": "excluded",
+    "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+  },
+  {
+    "path": "employees/02-内容生产中心/黄蓉-公众号文章制作官/xiaoli-gzh/AGENTS.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/02-内容生产中心/黄蓉-公众号文章制作官/xiaoli-gzh/SKILL.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/02-内容生产中心/黄蓉-公众号文章制作官/xiaoli-gzh/provenance/SOP原文.md.txt",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/02-内容生产中心/黄蓉-公众号文章制作官/xiaoli-gzh/references/03-排版摸鱼绿.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/02-内容生产中心/黄蓉-公众号文章制作官/xiaoli-gzh/references/04-草稿箱上传与飞书同步.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/02-内容生产中心/黄蓉-公众号文章制作官/xiaoli-gzh/rules/人生上下文与原则文件-v3.md",
+    "action": "excluded",
+    "reason": "个人档案或私人配置，改为使用者自填"
+  },
+  {
+    "path": "employees/02-内容生产中心/黄蓉-公众号文章制作官/xiaoli-gzh/skills/00-技能索引.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/02-内容生产中心/黄蓉-公众号文章制作官/xiaoli-gzh/skills/文章制作官/SKILL.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/02-内容生产中心/黄蓉-公众号文章制作官/xiaoli-gzh/skills/文章制作官/references/SOP原文.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/02-内容生产中心/黄蓉-公众号文章制作官/xiaoli-gzh/tests/test_employee.py",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/02-内容生产中心/黄蓉-公众号文章制作官/xiaoli-gzh/安全审查.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/02-内容生产中心/黄蓉-公众号文章制作官/文件清单.md",
+    "action": "excluded",
+    "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+  },
+  {
+    "path": "employees/03-视觉制作中心/小龙女-视频剪辑师/skills/dongge-minimal-diagram-editor/assets/reference-body.jpg",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/03-视觉制作中心/小龙女-视频剪辑师/skills/dongge-minimal-diagram-editor/assets/reference-cover.png",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/03-视觉制作中心/小龙女-视频剪辑师/skills/dongge-minimal-diagram-editor/assets/reference-opening.jpg",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/03-视觉制作中心/小龙女-视频剪辑师/skills/dongge-minimal-diagram-editor/assets/reference-transition.jpg",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/03-视觉制作中心/小龙女-视频剪辑师/文件清单.json",
+    "action": "excluded",
+    "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+  },
+  {
+    "path": "employees/03-视觉制作中心/杨过-访谈视频剪辑师/skills/dongge-interview-editor/references/evidence/first-frame.png",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/03-视觉制作中心/杨过-访谈视频剪辑师/skills/dongge-interview-editor/references/evidence/identity-approved-yellow-20261208.png",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/03-视觉制作中心/杨过-访谈视频剪辑师/skills/dongge-interview-editor/references/evidence/identity-reference.png",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/03-视觉制作中心/杨过-访谈视频剪辑师/skills/dongge-interview-editor/references/evidence/key-128.png",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/03-视觉制作中心/杨过-访谈视频剪辑师/skills/dongge-interview-editor/references/evidence/key-240.png",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/03-视觉制作中心/杨过-访谈视频剪辑师/skills/dongge-interview-editor/references/evidence/key-74.png",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/03-视觉制作中心/杨过-访谈视频剪辑师/skills/dongge-interview-editor/references/evidence/last-frame.png",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/03-视觉制作中心/杨过-访谈视频剪辑师/skills/dongge-interview-editor/references/evidence/motion-chapter2.jpg",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/03-视觉制作中心/杨过-访谈视频剪辑师/skills/dongge-interview-editor/references/evidence/motion-entry-1.jpg",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/03-视觉制作中心/杨过-访谈视频剪辑师/skills/dongge-interview-editor/references/evidence/motion-number.jpg",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/03-视觉制作中心/杨过-访谈视频剪辑师/skills/dongge-interview-editor/references/evidence/motion-stamp.jpg",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/03-视觉制作中心/杨过-访谈视频剪辑师/skills/dongge-interview-editor/references/evidence/user-caption-reference.png",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/03-视觉制作中心/杨过-访谈视频剪辑师/skills/dongge-interview-editor/references/style-profile.json",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/03-视觉制作中心/杨过-访谈视频剪辑师/skills/标题生成/references/爆款元素整理汇总.pdf",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/04-教学陪跑中心/双儿-私教会谈复盘官/07-示例产出/card-example.png",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/04-教学陪跑中心/双儿-私教会谈复盘官/07-示例产出/card-example_preview.png",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "employees/04-教学陪跑中心/虚竹-教学SOP整理官/templates/gen_doc_template.py",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/04-教学陪跑中心/虚竹-教学SOP整理官/文件清单.md",
+    "action": "excluded",
+    "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+  },
+  {
+    "path": "employees/04-教学陪跑中心/风清扬-深度复盘主编/02-流水线与交付.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/04-教学陪跑中心/风清扬-深度复盘主编/04-主人偏好与人格.md",
+    "action": "excluded",
+    "reason": "个人档案或私人配置，改为使用者自填"
+  },
+  {
+    "path": "employees/04-教学陪跑中心/风清扬-深度复盘主编/05-可用到的Skill.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/04-教学陪跑中心/风清扬-深度复盘主编/07-星稿官AI员工说明书.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "employees/04-教学陪跑中心/风清扬-深度复盘主编/SHA256SUMS.txt",
+    "action": "excluded",
+    "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+  },
+  {
+    "path": "employees/04-教学陪跑中心/风清扬-深度复盘主编/星野·复盘主编-SKILL.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/令狐冲-备选01-小满·短视频文案/references/02-方法论速查版.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/令狐冲-备选01-小满·短视频文案/references/11-对标样本库.md",
+    "action": "excluded",
+    "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/令狐冲-备选01-小满·短视频文案/references/12-人生原则与表达风格.md",
+    "action": "excluded",
+    "reason": "个人档案或私人配置，改为使用者自填"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/令狐冲-备选02-小砚-短视频总编/SHA256SUMS.txt",
+    "action": "excluded",
+    "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/令狐冲-备选02-小砚-短视频总编/skills/dongge-shortvideo-decision/references/对标样本库.md",
+    "action": "excluded",
+    "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/令狐冲-备选02-小砚-短视频总编/skills/栋哥短视频总编/references/对标样本库.md",
+    "action": "excluded",
+    "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/令狐冲-备选02-小砚-短视频总编/文件清单.json",
+    "action": "excluded",
+    "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/令狐冲-备选02-小砚-短视频总编/方法论/对标口播-句长与断句量化风格.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/令狐冲-备选02-小砚-短视频总编/方法论/栋哥短视频方法论-速查版.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/令狐冲-备选03-阿深-短视频编导/references/context-and-advice.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/令狐冲-备选03-阿深-短视频编导/references/对标样本库.md",
+    "action": "excluded",
+    "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/令狐冲-备选03-阿深-短视频编导/工作流程/流程B-账号数据诊断与迭代.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/令狐冲-备选03-阿深-短视频编导/方法论/01-速查版（决策用）.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/令狐冲-备选03-阿深-短视频编导/方法论/04-对标口播句长与断句量化风格.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/小龙女-备选01-小映-口播视频剪辑与发布文案/skills/2026-12-22-dongge-ziyao-talk/assets/fonts/NotoSansSC.ttf",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/小龙女-备选01-小映-口播视频剪辑与发布文案/skills/2026-12-22-dongge-ziyao-talk/assets/reference-13441784018116673/entrance.wav",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/小龙女-备选01-小映-口播视频剪辑与发布文案/skills/2026-12-22-dongge-ziyao-talk/assets/reference-13441784018116673/row.wav",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/小龙女-备选01-小映-口播视频剪辑与发布文案/skills/2026-12-22-dongge-ziyao-talk/references/标题生成/references/爆款元素整理汇总.pdf",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选01-小圈-写朋友圈/SHA256SUMS.txt",
+    "action": "excluded",
+    "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选01-小圈-写朋友圈/dongge-moments-agent/assets/dongge-private.config.json",
+    "action": "excluded",
+    "reason": "个人档案或私人配置，改为使用者自填"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选01-小圈-写朋友圈/dongge-moments-agent/provenance/07 自动化/执行规则.md.txt",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选01-小圈-写朋友圈/dongge-moments-agent/provenance/AGENTS.md.txt",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选01-小圈-写朋友圈/dongge-moments-agent/provenance/legacy/同步飞书灵感.py.txt",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选01-小圈-写朋友圈/dongge-moments-agent/provenance/朋友圈运营SOP.md.txt",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选01-小圈-写朋友圈/dongge-moments-agent/provenance/栋哥朋友圈自动化完整SOP（讲解版）.md.txt",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选01-小圈-写朋友圈/dongge-moments-agent/provenance/采集配置.md.txt",
+    "action": "excluded",
+    "reason": "个人档案或私人配置，改为使用者自填"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选01-小圈-写朋友圈/dongge-moments-agent/provenance/飞书AI员工配置.md.txt",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选01-小圈-写朋友圈/写朋友圈·小圈-AI员工构建全流程.pptx",
+    "action": "excluded",
+    "reason": "二进制附件未纳入公开版；需要时自行提供有使用权的素材"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选01-小圈-写朋友圈/文件清单.md",
+    "action": "excluded",
+    "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选02-小墨-朋友圈文案官/03-知识库/04-选题与日供编排规则.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选02-小墨-朋友圈文案官/03-知识库/06-人生上下文与原则.md",
+    "action": "excluded",
+    "reason": "个人档案或私人配置，改为使用者自填"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选03-小真-朋友圈文案师旧版/SHA256SUMS.txt",
+    "action": "excluded",
+    "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选03-小真-朋友圈文案师旧版/xiaozhen-moments/provenance/07 自动化/执行规则.md.txt",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选03-小真-朋友圈文案师旧版/xiaozhen-moments/provenance/AGENTS.md.txt",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选03-小真-朋友圈文案师旧版/xiaozhen-moments/provenance/legacy/同步飞书灵感.py.txt",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选03-小真-朋友圈文案师旧版/xiaozhen-moments/provenance/朋友圈运营SOP.md.txt",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选03-小真-朋友圈文案师旧版/xiaozhen-moments/provenance/栋哥朋友圈自动化完整SOP（讲解版）.md.txt",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选03-小真-朋友圈文案师旧版/xiaozhen-moments/provenance/采集配置.md.txt",
+    "action": "excluded",
+    "reason": "个人档案或私人配置，改为使用者自填"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选03-小真-朋友圈文案师旧版/xiaozhen-moments/provenance/飞书AI员工配置.md.txt",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/阿朱-备选03-小真-朋友圈文案师旧版/文件清单.md",
+    "action": "excluded",
+    "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/风清扬-备选01-万米-深度复盘官/文件清单.json",
+    "action": "excluded",
+    "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/风清扬-备选01-万米-深度复盘官/文件清单.md",
+    "action": "excluded",
+    "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/风清扬-备选02-观澜-峰会复盘主编/00-AI员工使用说明.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/风清扬-备选02-观澜-峰会复盘主编/06-主人偏好与人格（脱敏版）.md",
+    "action": "excluded",
+    "reason": "个人档案或私人配置，改为使用者自填"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/风清扬-备选02-观澜-峰会复盘主编/SHA256SUMS.txt",
+    "action": "excluded",
+    "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/风清扬-备选02-观澜-峰会复盘主编/references/05-权威样本获取说明.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/风清扬-备选02-观澜-峰会复盘主编/references/06-深圳峰会复盘-样本全文.md",
+    "action": "excluded",
+    "reason": "课程原始材料或对标样本，未确认公开再分发许可"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/风清扬-备选02-观澜-峰会复盘主编/skills/峰会复盘报告制作官/SKILL.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/风清扬-备选02-观澜-峰会复盘主编/文件清单.md",
+    "action": "excluded",
+    "reason": "旧清单或哈希已过期，统一使用仓库 manifest.json"
+  },
+  {
+    "path": "archive/05-同岗旧版备选（不计入18人）/风清扬-备选02-观澜-峰会复盘主编/观澜·峰会复盘主编-SKILL.md",
+    "action": "sanitized",
+    "reason": "本机路径、内部文档链接、账号标识或疑似凭据已泛化"
+  }
+]

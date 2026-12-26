@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>知识星球开头（可复制）</title>
+</head>
+<body style="margin:0;padding:24px;background:#f6f7f8;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Noto Sans SC',sans-serif;">
+<div style="max-width:680px;margin:0 auto 16px;">
+  <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+    <button id="copyBtn" type="button" style="appearance:none;border:0;background:#C41D1D;color:#fff;font-size:15px;font-weight:700;line-height:1;padding:12px 20px;border-radius:8px;cursor:pointer;">一键复制正文</button>
+    <span id="copyStatus" style="font-size:13px;color:#8c8c8c;">用浏览器打开本页，点按钮后即可粘贴到知识星球编辑器。</span>
+  </div>
+  <p style="margin:10px 0 0;font-size:13px;color:#8c8c8c;">按钮和这行提示不会被复制。复制范围从下面标题开始，到文末结束句为止。</p>
+</div>
+<div id="copy" style="max-width:680px;margin:0 auto;background:#fff;padding:32px 28px;line-height:1.9;font-size:16px;color:#1f1f1f;">
+
+<p style="margin:0;font-size:18px;font-weight:700;line-height:1.5;">这里放推荐标题</p>
+<p style="margin:0;">&nbsp;</p>
+<p style="margin:0;">这里放正文第一段。心法用<span style="font-weight:700;background:#FFF2A8;">黄底加粗</span>。</p>
+<p style="margin:0;">&nbsp;</p>
+<p style="margin:0;">这里放正文第二段。关键动作用<span style="font-weight:700;color:#C41D1D;">朱红加粗</span>，流程整句用<span style="font-weight:700;background:#FFE8D0;">浅橙底加粗</span>，其余关键名只加粗。</p>
+<p style="margin:0;">&nbsp;</p>
+<p style="margin:0;"><a href="这里换成真实飞书链接" style="color:#2F54EB;font-weight:700;">这里换成真实飞书链接</a></p>
+<p style="margin:0;">&nbsp;</p>
+<p style="margin:0;">轻行动那一句。</p>
+<p style="margin:0;">&nbsp;</p>
+<p style="margin:0;">栋哥，企业AI培训与咨询顾问，近15年创业经验深耕To B领域，IP操盘手，栋见会OPC超级个体孵化主理人，近一年约50场企业AI落地服务经验，正在帮助多家企业做FDE陪跑服务。不只会教工具：结合商业场景与商业思维，把AI赋能到日常工作流与产品设计中，帮用户变现。</p>
+<p style="margin:0;">&nbsp;</p>
+<p style="margin:0;">知识创作不容易。如果觉得有收获，欢迎点个赞，也欢迎在评论区留言、收藏，鼓励我继续创作，把更多干货分享给大家。</p>
+
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("copyBtn");
+  var status = document.getElementById("copyStatus");
+  var source = document.getElementById("copy");
+  function setState(ok, msg) {
+    status.textContent = msg;
+    status.style.color = ok ? "#167C3B" : "#C41D1D";
+    btn.textContent = ok ? "已复制" : "一键复制正文";
+    if (ok) {
+      setTimeout(function () { btn.textContent = "一键复制正文"; }, 2000);
+    }
+  }
+  function fallback() {
+    var sel = window.getSelection();
+    var range = document.createRange();
+    range.selectNodeContents(source);
+    sel.removeAllRanges();
+    sel.addRange(range);
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    sel.removeAllRanges();
+    setState(ok, ok ? "已复制，可以直接粘贴到知识星球编辑器。" : "复制没有成功，请手动全选下面正文。");
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.clipboard && window.ClipboardItem) {
+      var item = new ClipboardItem({
+        "text/html": new Blob([source.innerHTML], { type: "text/html" }),
+        "text/plain": new Blob([source.innerText], { type: "text/plain" })
+      });
+      navigator.clipboard.write([item]).then(function () {
+        setState(true, "已复制，可以直接粘贴到知识星球编辑器。");
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+{
+  "example_only": true,
+  "duration": 60,
+  "size": [
+    3840,
+    2160
+  ],
+  "bilingual": true,
+  "subtitle_style": {
+    "background": "#FFD84D",
+    "foreground": "#111111",
+    "opacity": 1
+  },
+  "events": [
+    {
+      "id": "step1",
+      "type": "list_item",
+      "start": 1,
+      "end": 7,
+      "anchor": {
+        "time": 1.2,
+        "text": "第一步，拆成简单任务"
+      },
+      "entry_seconds": 0.3,
+      "exit_seconds": 0.25,
+      "text": "先拆解任务",
+      "box": [
+        0.03,
+        0.27,
+        0.3,
+        0.1
+      ]
+    },
+    {
+      "id": "identity_opening",
+      "type": "semantic_card",
+      "role": "personal_identity",
+      "start": 0.5,
+      "end": 6.55,
+      "anchor": {
+        "time": 0.5,
+        "text": "开头进入观点，肩胸侧留白"
+      },
+      "entry_seconds": 0.3,
+      "exit_seconds": 0.25,
+      "hold_seconds": 5.5,
+      "name": "栋哥",
+      "lines": [
+        "超级个体孵化营主理人",
+        "企业 AI 培训与落地顾问"
+      ],
+      "layout_note": "独立肩胸侧空位，不与step1或字幕相交；按真实人物构图测量",
+      "placement": "opening",
+      "placement_reason": "开头进入观点，肩胸侧留白"
+    },
+    {
+      "id": "identity_middle",
+      "type": "semantic_card",
+      "role": "personal_identity",
+      "start": 28,
+      "end": 34.05,
+      "anchor": {
+        "time": 28,
+        "text": "中段章节转换，避开重要图表"
+      },
+      "entry_seconds": 0.3,
+      "exit_seconds": 0.25,
+      "hold_seconds": 5.5,
+      "name": "栋哥",
+      "lines": [
+        "超级个体孵化营主理人",
+        "企业 AI 培训与落地顾问"
+      ],
+      "layout_note": "独立肩胸侧空位，不与step1或字幕相交；按真实人物构图测量",
+      "placement": "middle",
+      "placement_reason": "中段章节转换，避开重要图表"
+    },
+    {
+      "id": "identity_ending",
+      "type": "semantic_card",
+      "role": "personal_identity",
+      "start": 52,
+      "end": 58.05,
+      "anchor": {
+        "time": 52,
+        "text": "结尾总结，完整退出后视频结束"
+      },
+      "entry_seconds": 0.3,
+      "exit_seconds": 0.25,
+      "hold_seconds": 5.5,
+      "name": "栋哥",
+      "lines": [
+        "超级个体孵化营主理人",
+        "企业 AI 培训与落地顾问"
+      ],
+      "layout_note": "独立肩胸侧空位，不与step1或字幕相交；按真实人物构图测量",
+      "placement": "ending",
+      "placement_reason": "结尾总结，完整退出后视频结束"
+    }
+  ],
+  "captions": [
+    {
+      "id": "c1",
+      "start": 1,
+      "end": 4,
+      "zh": "先把复杂任务拆开",
+      "en": "Break the complex task into smaller steps."
+    }
+  ],
+  "cover_size": [
+    3840,
+    2160
+  ],
+  "audio": {
+    "source_gain_state": "unprocessed",
+    "denoise": "assess_before_processing",
+    "master_gain": 2.0,
+    "master_gain_applied": false,
+    "master_gain_application_count": 0,
+    "limiter": "alimiter=limit=0.89:level=false:latency=true"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "owner_name": "主人",
+  "greeting": "大佬主人",
+  "timezone": "Asia/Shanghai",
+  "lark_cli": "lark-cli",
+  "daily": {
+    "start": "08:30",
+    "check_minute": 30,
+    "source_day": "yesterday",
+    "topic_limit": 15,
+    "selected_count": 3,
+    "suggested_times": [
+      "09:30",
+      "12:30",
+      "18:30"
+    ]
+  },
+  "collection": {
+    "minutes_enabled": false,
+    "minutes_owner_me": true,
+    "chats": [],
+    "inspiration": {
+      "chat_id": "",
+      "owner_open_id": "",
+      "receipt_enabled": false,
+      "receipt_authorization": ""
+    }
+  },
+  "feishu": {
+    "enabled": false,
+    "target_chat_id": "",
+    "app_id": "",
+    "authorization": ""
+  }
+}

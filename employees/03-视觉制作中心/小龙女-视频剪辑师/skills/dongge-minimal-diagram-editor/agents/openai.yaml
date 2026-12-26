@@ -1,0 +1,4 @@
+interface:
+  display_name: "栋哥极简图解剪辑"
+  short_description: "浅灰卡片语义动效，黄底黑字字幕，蓝色大字封面加个人圆形照片"
+  default_prompt: "用 $dongge-minimal-diagram-editor 将我的视频剪成对标图解风格，封面加入我的圆形照片，逐字稿字幕使用黄底黑字。"

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{账号名}} · {{报告类型}}</title>
+<style>
+:root{
+  --paper:#FAF8F4; --ink:#141414; --crimson:#F22C46; --yellow:#FFF159;
+  --warm:#EFEBE7; --deep:#1A1A1A; --gray:#8A8580; --line:#DDD8D1;
+  --blue:#4A7C9E; --green:#5C8A6B; --amber:#B8842E; --purple:#7B6A9B;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--paper); color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  line-height:1.75; font-size:15px; position:relative; padding-bottom:60px;
+}
+body::before{
+  content:""; position:fixed; inset:0; pointer-events:none; z-index:9999;
+  opacity:.035;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.wrap{max-width:1080px;margin:0 auto;padding:0 32px}
+
+/* 跑马灯 */
+.ticker{background:var(--crimson);color:#fff;overflow:hidden;border-bottom:2px solid var(--ink);white-space:nowrap}
+.ticker-in{display:inline-block;padding:9px 0;font-size:12px;font-weight:700;letter-spacing:.16em;animation:tick 34s linear infinite}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* 页头 */
+.hero{position:relative;padding:64px 0 44px;border-bottom:3px solid var(--ink)}
+.hero-tag{display:inline-block;background:var(--crimson);color:#fff;font-size:11px;font-weight:700;letter-spacing:.22em;padding:6px 14px 5px;margin-bottom:22px}
+.hero h1{font-size:clamp(38px,6.2vw,74px);line-height:1.02;font-weight:900;letter-spacing:-.02em;margin-bottom:6px}
+.hero h1 em{font-style:normal;color:var(--crimson)}
+.hero-sub{font-size:13px;color:var(--gray);letter-spacing:.06em;font-family:"Space Grotesk","Courier New",monospace;margin-bottom:26px}
+.hero-desc{max-width:660px;font-size:16px;color:#3a3733;margin-bottom:26px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:1.5px solid var(--ink);padding:6px 13px;font-size:12px;font-weight:600;background:#fff}
+.chip.red{background:var(--crimson);color:#fff;border-color:var(--crimson)}
+.chip.yellow{background:var(--yellow)}
+.share-tip{margin-top:24px;background:var(--warm);border-left:4px solid var(--crimson);padding:14px 18px;font-size:13px;color:#4a4642;line-height:1.7}
+.share-tip b{display:block;color:var(--crimson);font-size:12px;letter-spacing:.12em;margin-bottom:6px}
+.share-tip span b{display:inline;color:var(--ink);font-weight:700}
+
+/* 目录 */
+.toc{background:var(--deep);color:#fff;padding:44px 0;margin-bottom:0}
+.toc h2{font-size:13px;letter-spacing:.2em;color:var(--yellow);margin-bottom:26px;font-weight:700}
+.toc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;background:#333}
+.toc a{display:block;background:#111;color:#ddd;text-decoration:none;padding:17px 19px;font-size:13.5px;font-weight:600;transition:.18s;border-left:3px solid transparent}
+.toc a:hover{background:#1e1e1e;color:#fff;border-left-color:var(--crimson);padding-left:24px}
+.toc a b{color:var(--yellow);font-family:"Space Grotesk",monospace;margin-right:9px;font-size:12px}
+
+/* 章节 */
+section{padding:60px 0;border-bottom:1px solid var(--line)}
+.sec-head{margin-bottom:38px;position:relative}
+.sec-num{font-family:"Space Grotesk",monospace;font-size:64px;font-weight:700;color:transparent;-webkit-text-stroke:1.6px var(--crimson);line-height:.9;position:absolute;right:0;top:-14px;opacity:.42}
+.sec-head h2{font-size:clamp(26px,3.6vw,40px);font-weight:900;letter-spacing:-.01em;margin-bottom:8px}
+.sec-head p{color:var(--gray);font-size:14px;max-width:660px}
+.sec-head .src{display:inline-block;margin-top:12px;font-size:11px;font-family:"Space Grotesk",monospace;background:var(--warm);border-left:3px solid var(--crimson);padding:5px 11px;color:#555}
+
+/* 卡片 */
+.card{background:#fff;border:1px solid var(--line);padding:24px 26px;margin-bottom:16px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.card h3{font-size:17px;font-weight:800;margin-bottom:12px;display:flex;align-items:baseline;gap:10px}
+.card h3 .no{font-family:"Space Grotesk",monospace;color:var(--crimson);font-size:13px;font-weight:700;flex-shrink:0}
+.card p{color:#3d3a36;font-size:14px}
+.card ul{margin:10px 0 0 0;padding-left:0;list-style:none}
+.card li{position:relative;padding-left:19px;margin-bottom:7px;font-size:14px;color:#3d3a36}
+.card li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;background:var(--crimson)}
+.card li b{color:var(--ink)}
+.card.tint{background:var(--warm);border-color:#d5cfc7}
+.card.dark{background:var(--deep);color:#e8e4df;border-color:var(--deep)}
+.card.dark h3,.card.dark li b{color:#fff}
+.card.dark li,.card.dark p{color:#c9c4bd}
+.card.dark li::before{background:var(--yellow)}
+
+/* 公式条 */
+.formula{background:var(--yellow);border:2px solid var(--ink);padding:18px 22px;font-size:16px;font-weight:800;margin:14px 0;text-align:center}
+.formula small{display:block;font-size:11.5px;font-weight:500;color:#6a6154;margin-top:7px}
+
+/* 表格 */
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:16px 0;background:#fff}
+th{background:var(--deep);color:#fff;padding:12px 14px;text-align:left;font-weight:700;font-size:12.5px;letter-spacing:.04em}
+td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top;color:#3d3a36}
+tr:nth-child(even) td{background:#FCFBF9}
+td b{color:var(--ink)}
+tr.hl td{background:var(--yellow);font-weight:600}
+
+/* 标签 */
+.tag{display:inline-block;background:var(--crimson);color:#fff;font-size:10.5px;font-weight:700;padding:3px 8px;letter-spacing:.06em;vertical-align:middle}
+.tag.g{background:var(--green)} .tag.b{background:var(--blue)} .tag.a{background:var(--amber)} .tag.p{background:var(--purple)}
+.pill{display:inline-block;border:1.5px solid var(--ink);padding:2px 9px;font-size:11.5px;font-weight:600;margin:2px 4px 2px 0;background:#fff}
+.pill.r{border-color:var(--crimson);color:var(--crimson)}
+
+/* 折叠 */
+details{border:1px solid var(--line);background:#fff;margin-bottom:11px}
+summary{cursor:pointer;padding:15px 20px;font-weight:700;font-size:14.5px;list-style:none;display:flex;align-items:center;gap:11px}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";font-family:"Space Grotesk",monospace;color:var(--crimson);font-weight:700;font-size:17px;width:14px}
+details[open] summary::before{content:"−"}
+summary:hover{background:var(--warm)}
+.dbody{padding:4px 20px 20px 45px;font-size:13.8px;color:#3d3a36}
+.dbody ul{list-style:none;padding:0}
+.dbody li{position:relative;padding-left:17px;margin-bottom:7px}
+.dbody li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;background:var(--crimson)}
+
+/* 检查清单 */
+.check{background:var(--warm);border:1px solid var(--line);padding:20px 22px;margin-bottom:14px}
+.check h4{font-size:14.5px;font-weight:800;margin-bottom:12px;display:flex;align-items:center;gap:9px}
+.check h4 .cb{width:19px;height:19px;border:2px solid var(--crimson);flex-shrink:0}
+.check ul{list-style:none;padding:0}
+.check li{position:relative;padding-left:26px;margin-bottom:8px;font-size:13.5px;color:#3d3a36}
+.check li::before{content:"";position:absolute;left:0;top:2px;width:15px;height:15px;border:1.5px solid var(--ink);background:#fff}
+.check li em{font-style:normal;color:var(--crimson);font-weight:700}
+
+/* SOP */
+.sop{position:relative;padding-left:56px}
+.sop::before{content:"";position:absolute;left:17px;top:8px;bottom:8px;width:2px;background:var(--ink)}
+.sop-step{position:relative;margin-bottom:22px}
+.sop-step::before{content:attr(data-n);position:absolute;left:-56px;top:0;width:36px;height:36px;background:var(--crimson);color:#fff;font-family:"Space Grotesk",monospace;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.sop-step h4{font-size:16px;font-weight:800;margin-bottom:8px}
+.sop-step .io{font-size:11.5px;font-family:"Space Grotesk",monospace;background:var(--warm);padding:4px 10px;display:inline-block;margin-bottom:9px;color:#666}
+.sop-step p{font-size:14px;color:#3d3a36;margin-bottom:8px}
+.sop-step ul{list-style:none;padding:0;margin-top:8px}
+.sop-step li{position:relative;padding-left:18px;margin-bottom:6px;font-size:13.5px;color:#45413c}
+.sop-step li::before{content:"›";position:absolute;left:4px;color:var(--crimson);font-weight:800;font-size:15px}
+
+/* 金句墙 */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin:18px 0}
+.quote{background:#fff;border:1px solid var(--line);border-left:4px solid var(--crimson);padding:16px 18px;font-size:14.5px;font-weight:700;color:var(--ink)}
+.quote small{display:block;font-weight:400;font-size:11.5px;color:var(--gray);margin-top:7px;font-family:"Space Grotesk",monospace}
+
+/* 警示 */
+.warn{background:#FFF4F5;border:1.5px solid var(--crimson);border-left:5px solid var(--crimson);padding:17px 20px;margin:16px 0}
+.warn h4{font-size:14px;font-weight:800;color:var(--crimson);margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.warn p,.warn li{font-size:13.5px;color:#3d3a36}
+.warn ul{padding-left:18px;margin-top:6px}
+
+/* 双/三栏 */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+
+/* 流程条 */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:22px 0;border:2px solid var(--ink)}
+.flow-step{background:#fff;border-right:1.5px solid var(--ink);padding:20px 18px;position:relative}
+.flow-step:last-child{border-right:none;background:var(--warm)}
+.flow-step .fnum{font-family:"Space Grotesk",monospace;font-size:11px;color:#fff;background:var(--crimson);display:inline-block;padding:2px 8px;margin-bottom:11px;font-weight:700}
+.flow-step h4{font-size:15px;font-weight:800;margin-bottom:7px;line-height:1.35}
+.flow-step .ftime{font-size:11px;color:var(--crimson);font-weight:700;font-family:"Space Grotesk",monospace;margin-bottom:8px}
+.flow-step p{font-size:12.8px;color:#4a4642;line-height:1.65}
+
+/* ===== 数据报告专用 ===== */
+.kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;border:2px solid var(--ink);margin:18px 0}
+.kpi{background:#fff;border-right:1.5px solid var(--ink);padding:18px 16px;text-align:center}
+.kpi:last-child{border-right:none}
+.kpi .kv{font-family:"Space Grotesk",monospace;font-size:34px;font-weight:700;line-height:1}
+.kpi .kv.up{color:var(--green)} .kpi .kv.down{color:var(--crimson)} .kpi .kv.mid{color:var(--amber)}
+.kpi .kl{font-size:11.5px;color:var(--gray);margin-top:7px;letter-spacing:.04em}
+.kpi .kd{font-size:11px;margin-top:4px;font-weight:700;color:var(--gray)}
+.kpi.hl{background:var(--yellow)}
+
+.bar-row{margin-bottom:11px}
+.bar-lab{display:flex;justify-content:space-between;font-size:12.5px;font-weight:700;margin-bottom:4px}
+.bar-lab span:last-child{font-family:"Space Grotesk",monospace;color:var(--crimson)}
+.bar-track{height:10px;background:var(--warm);border:1px solid var(--line);position:relative}
+.bar-fill{height:100%;background:var(--crimson)}
+.bar-fill.ok{background:var(--green)} .bar-fill.mid{background:var(--amber)}
+.bar-mark{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+
+.mini{width:100%;border-collapse:collapse;font-size:12.5px;margin:8px 0}
+.mini th{background:var(--warm);color:var(--ink);padding:7px 9px;font-size:11.5px;border-bottom:1.5px solid var(--ink);letter-spacing:0}
+.mini td{padding:7px 9px;border-bottom:1px solid var(--line)}
+.mini td.n{font-family:"Space Grotesk",monospace;font-weight:700;color:var(--ink)}
+
+footer{background:var(--deep);color:#8a8580;padding:38px 0;font-size:12.5px;text-align:center}
+footer b{color:var(--yellow)}
+.kbd{border:1px solid var(--line);background:#fff;padding:1px 6px;font-size:12px;font-family:"Space Grotesk",monospace}
+
+@media(max-width:860px){
+  .cols,.cols3{grid-template-columns:1fr}
+  .flow{grid-template-columns:1fr}
+  .flow-step{border-right:none;border-bottom:1.5px solid var(--ink)}
+  .wrap{padding:0 18px}
+  .sec-num{font-size:44px}
+}
+</style>
+</head>
+<body>
+
+<!-- ① 跑马灯：一句核心结论 -->
+<div class="ticker"><div class="ticker-in">
+  {{核心结论横滚①}} &nbsp;·&nbsp; {{核心结论横滚②}} &nbsp;·&nbsp; {{核心结论横滚③}} &nbsp;·&nbsp; {{核心结论横滚①}} &nbsp;·&nbsp; {{核心结论横滚②}} &nbsp;·&nbsp; {{核心结论横滚③}}
+</div></div>
+
+<!-- ② 页头 -->
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-tag">{{报告定位标签}}</div>
+    <h1>{{主标题上行}}<br><em>{{主标题强调行}}</em></h1>
+    <div class="hero-sub">SOURCE · {{数据来源英文}} · {{样本量与时间跨度}}</div>
+    <p class="hero-desc">{{一句话说清这份报告回答什么问题、给谁看、看完能做什么}}</p>
+    <div class="hero-meta">
+      <span class="chip red">{{最重的标签}}</span>
+      <span class="chip yellow">{{本期焦点}}</span>
+      <span class="chip">{{账号名}}</span>
+      <span class="chip">{{日期}}</span>
+    </div>
+    <div class="share-tip">
+      <b>数据声明</b>
+      <span>本报告全部数字来自<b>{{采集方式}}</b>，采集区间 <b>{{起}} ~ {{止}}</b>，样本 <b>{{N}} 条</b>。抓不到的字段标注「未获取」，无一项估算数字。阈值为行业经验值，非平台官方口径。</span>
+    </div>
+  </header>
+</div>
+
+<!-- ③ 目录 -->
+<nav class="toc">
+  <div class="wrap">
+    <h2>目录 / CONTENTS</h2>
+    <div class="toc-grid">
+      <a href="#s1"><b>01</b>{{章节标题}}</a>
+      <a href="#s2"><b>02</b>{{章节标题}}</a>
+      <a href="#s3"><b>03</b>{{章节标题}}</a>
+      <a href="#s4"><b>04</b>{{章节标题}}</a>
+      <a href="#s5"><b>05</b>{{章节标题}}</a>
+      <a href="#s6"><b>06</b>{{章节标题}}</a>
+      <a href="#s7"><b>07</b>{{章节标题}}</a>
+      <a href="#s8"><b>08</b>{{章节标题}}</a>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap">
+
+<!-- ===== 01 ===== -->
+<section id="s1">
+  <div class="sec-head">
+    <div class="sec-num">01</div>
+    <h2>{{本章判断式标题}}</h2>
+    <p>{{一句话结论导语}}</p>
+    <span class="src">数据 · {{出处与区间}}</span>
+  </div>
+
+  <div class="kpi-row">
+    <div class="kpi hl"><div class="kv">{{总值}}</div><div class="kl">总播放</div><div class="kd">{{批注}}</div></div>
+    <div class="kpi"><div class="kv">{{中位数}}</div><div class="kl">中位播放</div><div class="kd">{{批注}}</div></div>
+    <div class="kpi"><div class="kv {{up|down|mid}}">{{最高}}</div><div class="kl">单条最高</div><div class="kd">{{批注}}</div></div>
+    <div class="kpi"><div class="kv">{{条数}}</div><div class="kl">样本条数</div><div class="kd">{{批注}}</div></div>
+  </div>
+
+  <div class="card dark">
+    <h3><span class="no">1.1</span>{{全章核心结论}}</h3>
+    <p>{{三句话说透}}</p>
+  </div>
+
+  <div class="card">
+    <h3><span class="no">1.2</span>{{子结论}}</h3>
+    <p>{{正文含具体数字}}</p>
+    <table>
+      <tr><th>列1</th><th>列2</th><th>列3</th></tr>
+      <tr class="hl"><td><b>最优行刷黄</b></td><td>数据</td><td>判断</td></tr>
+      <tr><td>常规行</td><td>数据</td><td>判断</td></tr>
+    </table>
+  </div>
+
+  <div class="warn">
+    <h4>⚠ {{风险或误区标题}}</h4>
+    <p>{{必须停下来看的一句话}}</p>
+  </div>
+</section>
+
+<!-- ===== 02+ ===== 按同一结构复制 section，编号递增，toc 同步 -->
+
+<!-- 末章：行动计划 -->
+<section id="s8">
+  <div class="sec-head">
+    <div class="sec-num">08</div>
+    <h2>接下来 7 天具体怎么做</h2>
+    <p>不看数据看动作：这一周只改三件事，每件都有验收标准。</p>
+    <span class="src">依据 · 本期四维结论 + 栋哥短视频方法论</span>
+  </div>
+
+  <div class="sop">
+    <div class="sop-step" data-n="1">
+      <h4>{{动作标题}}</h4>
+      <div class="io">{{投入 / 产出}}</div>
+      <p>{{怎么做}}</p>
+      <ul><li>{{做到什么算完成}}</li></ul>
+    </div>
+    <div class="sop-step" data-n="2">
+      <h4>{{动作标题}}</h4>
+      <div class="io">{{投入 / 产出}}</div>
+      <p>{{怎么做}}</p>
+      <ul><li>{{验收标准}}</li></ul>
+    </div>
+  </div>
+
+  <div class="check">
+    <h4><span class="cb"></span>发布前自检清单</h4>
+    <ul>
+      <li>{{可勾选项，含 <em>关键阈值</em>}}</li>
+      <li>{{可勾选项}}</li>
+    </ul>
+  </div>
+
+  <div class="quotes">
+    <div class="quote">{{可转发金句①}}<small>{{副注}}</small></div>
+    <div class="quote">{{可转发金句②}}<small>{{副注}}</small></div>
+  </div>
+</section>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <p><b>{{账号名}}</b> · {{报告类型}}</p>
+    <p style="margin-top:8px">数据来源：{{采集方式}} ｜ 区间 {{起}} ~ {{止}} ｜ 样本 {{N}} 条 ｜ 生成于 {{YYYY-MM-DD}}</p>
+    <p style="margin-top:8px;color:#5f5b56">阈值为行业经验值非平台官方；缺失字段标注「未获取」，无估算数字冒充实测</p>
+  </div>
+</footer>
+
+</body>
+</html>

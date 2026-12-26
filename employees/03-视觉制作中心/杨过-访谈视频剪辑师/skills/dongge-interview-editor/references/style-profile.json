@@ -1,0 +1,284 @@
+{
+  "profile_id": "landscape-interview-semantic-cards-20261208",
+  "source": "/Users/YOUR_NAME/Downloads/mmexport1796703717496.mp4",
+  "status": "reference_analysis_not_matched_render",
+  "report": "剪辑风格学习档案.md",
+  "measured": {
+    "canvas": [
+      1280,
+      720
+    ],
+    "duration_seconds": 374.723,
+    "fps_nominal": 24,
+    "fps_average": 23.961405170129492,
+    "frames": 8978,
+    "loudness_lufs": -15.6,
+    "loudness_range_lu": 5.2,
+    "true_peak_dbfs": 0.5
+  },
+  "observed": {
+    "layout": "interview_right_cards_left_bilingual_captions_bottom",
+    "chapter_labels": [
+      "COLD OPEN",
+      "THE METHOD",
+      "FIGHT ENTROPY",
+      "NO WISHING",
+      "THE REAL GAP",
+      "TRAIN YOUR AI"
+    ],
+    "speech_font_style": "light_or_regular_sans",
+    "card_font_style": "semibold_sans",
+    "english_labels": "uppercase_tracked",
+    "motion": [
+      "semantic_staggered_reveal",
+      "opacity_fade",
+      "negative_positive_stamps",
+      "sequential_comparison_numbers",
+      "layered_fullscreen_chapter_crossfade"
+    ],
+    "fullscreen_regions_approx_seconds": [
+      [
+        126.35,
+        129.9
+      ],
+      [
+        284,
+        287.3
+      ]
+    ],
+    "ocr_subtitle_bounds_at_74_seconds": {
+      "zh": [
+        0.134375,
+        0.811111,
+        0.732812,
+        0.083333
+      ],
+      "en": [
+        0.35625,
+        0.930556,
+        0.285937,
+        0.038889
+      ]
+    }
+  },
+  "reconstruction_initial_values_not_original_settings": {
+    "font_zh_candidates": [
+      "PingFang SC Light",
+      "PingFang SC Regular"
+    ],
+    "card_font_candidate": "PingFang SC Semibold",
+    "font_en_candidates": [
+      "Helvetica",
+      "Arial"
+    ],
+    "font_px": {
+      "zh_caption": 56,
+      "en_caption": 27,
+      "card": 26,
+      "chapter_en": 20,
+      "hero": 72
+    },
+    "palette": {
+      "panel": "#101820",
+      "white": "#F2F4F5",
+      "muted": "#A8ADB4",
+      "blue": "#4B8DE4",
+      "green": "#49C994",
+      "red": "#E65E68",
+      "yellow": "#D5BE70"
+    },
+    "card_x_ratio": 0.03,
+    "card_width_ratio": [
+      0.25,
+      0.35
+    ],
+    "entry_seconds": 0.3,
+    "exit_seconds": 0.25,
+    "optional_entry_offset_y_px": 10,
+    "easing": "ease-out",
+    "stamp_seconds": 0.2,
+    "stamp_rotation_deg": -4,
+    "chapter_seconds": 3.5,
+    "stagger": "speech_anchor_driven_not_fixed"
+  },
+  "verification": {
+    "visual_contact_sheets_reviewed": true,
+    "full_realtime_audiovisual_review": false,
+    "source_font_identified": false,
+    "music_identified": false,
+    "sfx_verified": false,
+    "exact_easing_recovered": false,
+    "new_footage_rendered": false,
+    "user_match_approved": false
+  },
+  "rules": [
+    "Keep actual measurements separate from reconstruction guesses.",
+    "Do not inherit prior portrait style or sound assets.",
+    "Synchronize events to new speech, not reference absolute timestamps.",
+    "Maintain bilingual subtitles through title cards.",
+    "Do not claim rolling counters; observed numbers reveal sequentially.",
+    "Never use mixed reference voice as new background music."
+  ],
+  "user_overrides": {
+    "date": "2026-12-08",
+    "priority": "overrides_reference_caption_colors",
+    "scope": [
+      "Chinese speech captions",
+      "English speech captions",
+      "cover caption block when present"
+    ],
+    "background": "#FFD84D",
+    "foreground": "#111111",
+    "background_opacity": 1,
+    "color_precision": "implementation choices; user specified yellow background and black text, not exact hex",
+    "other_components": "delivery_overrides bright high contrast palette"
+  },
+  "delivery_overrides": {
+    "video_size": [
+      3840,
+      2160
+    ],
+    "cover_size": [
+      3840,
+      2160
+    ],
+    "portrait_size": [
+      2160,
+      3840
+    ],
+    "render_overlays_at_native_output_size": true,
+    "all_added_panels": "bright_high_contrast_no_black_background_white_text",
+    "theme_palette": [
+      "#38E8FF",
+      "#B6FF45",
+      "#B9A0FF"
+    ],
+    "text": "#101422",
+    "progress_current": {
+      "background": "#FFD84D",
+      "text": "#111111"
+    },
+    "progress_complete": "#38E8FF",
+    "progress_remaining": "#B9A0FF",
+    "cover_theme": "content_driven_not_fixed_blue",
+    "motion": "reference_behavior_with_new_palette",
+    "semantic_cleanup": "references/semantic-cleanup.md",
+    "bot": "original_vector_semantic_diagram",
+    "audio": {
+      "denoise": "gentle_source_dependent",
+      "master_gain": 2.0,
+      "master_gain_application_count": 1,
+      "limiter": "alimiter=limit=0.89:level=false:latency=true",
+      "encoded_peak_and_listening_check_required": true,
+      "default_enabled": true,
+      "requires_repeat_confirmation": false,
+      "execution_evidence_required": true
+    },
+    "logo_bot": {
+      "transparent": true,
+      "backplate": false,
+      "border": false,
+      "size_policy": "visible_bounds_normalized_optical_size_and_stable_anchor",
+      "preserve_aspect_ratio": true
+    },
+    "publishing": {
+      "title_skill": "标题生成",
+      "moments_skill": "朋友圈文案生成",
+      "per_video": true,
+      "auto_publish": false
+    },
+    "personal_identity": {
+      "required_per_video": true,
+      "name": "栋哥",
+      "lines": [
+        "超级个体孵化营主理人",
+        "企业 AI 培训与落地顾问"
+      ],
+      "hold_seconds": 5.5,
+      "name_background": "#FFD84D",
+      "name_foreground": "#111111",
+      "font_family": "same_as_video",
+      "title_weight": "Regular or Medium",
+      "timing": [
+        "opening",
+        "middle",
+        "ending"
+      ],
+      "avoid_overlap": true,
+      "occurrences_per_video": 3,
+      "placement_policy": "semantic_transitions_in_opening_middle_ending_not_equal_spacing",
+      "hold_range_seconds": [
+        5,
+        6
+      ],
+      "cover_counts_as_occurrence": false,
+      "rendered_frame_check_each_occurrence": true
+    }
+  },
+  "latest_palette_override": {
+    "date": "2026-12-14",
+    "priority": "supersedes_previous_upper_panel_palette",
+    "reason": "Select one upper-panel palette for the entire video",
+    "panel": "#7841E9",
+    "panel_text": "#FFFFFF",
+    "accent": "#D7C5FF",
+    "captions_background": "#FFD84D",
+    "captions_foreground": "#111111",
+    "logo_backplate": false,
+    "identity_name": {
+      "background": "#FFD84D",
+      "foreground": "#111111",
+      "same_as_captions": true,
+      "opacity": 1
+    },
+    "identity_titles": {
+      "background": "#7841E9",
+      "foreground": "#FFFFFF"
+    },
+    "progress_active": "#7841E9",
+    "progress_inactive": "#D7C5FF",
+    "selection_scope": "whole_video",
+    "default_theme": "violet",
+    "themes": {
+      "violet": {
+        "panel": "#7841E9",
+        "panel_text": "#FFFFFF",
+        "accent": "#D7C5FF",
+        "progress_active": "#7841E9",
+        "progress_inactive": "#D7C5FF"
+      },
+      "orange": {
+        "panel": "#EB7A4E",
+        "panel_text": "#FFFFFF",
+        "accent": "#FFD6C6",
+        "progress_active": "#EB7A4E",
+        "progress_inactive": "#FFD6C6"
+      }
+    },
+    "allow_per_chapter_override": false,
+    "identity_layout": "horizontal_name_left_two_titles_right"
+  },
+  "display_name": "栋哥黄标访谈剪辑",
+  "aliases": [
+    "栋哥访谈风剪辑"
+  ],
+  "final_delivery_gate": {
+    "video_and_cover_4k_required": true,
+    "landscape": [
+      3840,
+      2160
+    ],
+    "portrait": [
+      2160,
+      3840
+    ],
+    "verify_actual_export_dimensions": true
+  },
+  "brand_asset_policy": {
+    "default_enabled": false,
+    "automatic_search": false,
+    "automatic_insertion": false,
+    "requires_explicit_current_user_request": true,
+    "missing_brand_images_block_delivery": false
+  }
+}

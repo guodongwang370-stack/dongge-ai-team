@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "owner_name": "<主人的名字>",
+  "greeting": "<希望AI怎么称呼你>",
+  "timezone": "Asia/Shanghai",
+  "lark_cli": "lark-cli",
+  "daily": {
+    "start": "08:30",
+    "check_minute": 30,
+    "source_day": "yesterday",
+    "topic_limit": 15,
+    "selected_count": 3,
+    "suggested_times": [
+      "09:30",
+      "12:30",
+      "18:30"
+    ]
+  },
+  "collection": {
+    "minutes_enabled": false,
+    "minutes_owner_me": true,
+    "chats": [
+      "<填入你自己的飞书群 chat_id，可多个>"
+    ],
+    "inspiration": {
+      "chat_id": "<灵感收件群 chat_id>",
+      "owner_open_id": "<你自己的 open_id>",
+      "receipt_enabled": false,
+      "receipt_authorization": ""
+    }
+  },
+  "feishu": {
+    "enabled": false,
+    "target_chat_id": "<推送目标群 chat_id>",
+    "app_id": "<你的飞书应用 app_id>",
+    "authorization": ""
+  }
+}
